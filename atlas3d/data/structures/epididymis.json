@@ -1,0 +1,250 @@
+{
+ "id": "epididymis",
+ "ta2": 3603,
+ "synonyms": [
+  "épididyme"
+ ],
+ "description": [
+  {
+   "text": "Organe allongé, collé au bord postérieur du testicule, avec une tête en haut, un corps et une queue en bas.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "367",
+     "page": 396
+    },
+    {
+     "type": "atlas",
+     "plate": "370",
+     "page": 399
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "testis"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "tête, limite supérieure de référence (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33244893",
+     "doi": "10.1111/andr.12951",
+     "read": "abstract"
+    }
+   ],
+   "value": 12.0,
+   "sex": "male",
+   "population": "248 hommes sains et fertiles"
+  },
+  {
+   "label": "queue, limite supérieure de référence (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33244893",
+     "doi": "10.1111/andr.12951",
+     "read": "abstract"
+    }
+   ],
+   "value": 6.0,
+   "sex": "male",
+   "population": "248 hommes sains et fertiles"
+  }
+ ],
+ "origin": [
+  {
+   "text": "La tête reçoit les conduits efférents du testicule.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "370",
+     "page": 399
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "testis"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Le corps descend le long du bord postérieur du testicule.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "370",
+     "page": 399
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "testis"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "La queue se continue par le conduit déférent.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "370",
+     "page": 399
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ductus-deferens"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Tête et queue attachées, corps en anse",
+   "frequency": "83,9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8308996",
+     "doi": "10.1016/s0022-5347(17)35072-3",
+     "read": "abstract"
+    }
+   ],
+   "population": "112 épididymes de garçons sans cryptorchidie"
+  },
+  {
+   "name": "Attache complète au testicule",
+   "frequency": "12,5 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8308996",
+     "doi": "10.1016/s0022-5347(17)35072-3",
+     "read": "abstract"
+    }
+   ],
+   "population": "112 épididymes de garçons sans cryptorchidie"
+  },
+  {
+   "name": "Tête seule attachée",
+   "frequency": "2,7 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8308996",
+     "doi": "10.1016/s0022-5347(17)35072-3",
+     "read": "abstract"
+    }
+   ],
+   "population": "112 épididymes de garçons sans cryptorchidie"
+  },
+  {
+   "name": "Absence de fusion",
+   "frequency": "0,9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8308996",
+     "doi": "10.1016/s0022-5347(17)35072-3",
+     "read": "abstract"
+    }
+   ],
+   "population": "112 épididymes de garçons sans cryptorchidie"
+  },
+  {
+   "name": "Anomalie de l'épididyme en cas de testicule non descendu",
+   "frequency": "65,4 % (13,5 % en cas d'hydrocèle)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26497933",
+     "doi": "10.1186/s12894-015-0099-1",
+     "read": "abstract"
+    }
+   ],
+   "population": "garçons opérés"
+  }
+ ],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "testis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "367",
+      "page": 396
+     },
+     {
+      "type": "atlas",
+      "plate": "370",
+      "page": 399
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "ductus-deferens",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "370",
+      "page": 399
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "367",
+   "page": 396
+  },
+  {
+   "plate": "370",
+   "page": 399
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right epididymis"
+    ],
+    "L": [
+     "left epididymis"
+    ]
+   },
+   "note": "Côté droit grossier (76 faces)."
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "surgicalRisks"
+ ],
+ "notApplicable": []
+}

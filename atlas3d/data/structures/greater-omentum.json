@@ -1,0 +1,323 @@
+{
+ "id": "greater-omentum",
+ "ta2": 3757,
+ "synonyms": [
+  "Grand épiploon"
+ ],
+ "description": [
+  {
+   "text": "Tablier péritonéal graisseux qui pend de la grande courbure, devant le côlon transverse et le grêle.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "261",
+     "page": 285
+    },
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    }
+   ],
+   "targets": [
+    "stomach",
+    "transverse-colon",
+    "jejunum",
+    "ileum"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "rectus-abdominis",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "parietal-peritoneum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "transverse-colon",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "jejunum",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     }
+    ]
+   },
+   {
+    "target": "ileum",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "stomach",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     },
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Grande courbure de l'estomac.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    }
+   ],
+   "targets": [
+    "stomach"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend devant le côlon transverse, auquel il est relié (ligament gastro-colique).",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "261",
+     "page": 285
+    },
+    {
+     "type": "atlas",
+     "plate": "264",
+     "page": 288
+    }
+   ],
+   "targets": [
+    "transverse-colon"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Bord inférieur libre devant les anses grêles.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "261",
+     "page": 285
+    }
+   ],
+   "targets": [
+    "jejunum",
+    "ileum"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artères gastro-omentales gauche et droite, le long de la grande courbure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    }
+   ],
+   "targets": [
+    "splenic-artery",
+    "gastroduodenal-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines gastro-omentales, vers la splénique à gauche et la mésentérique supérieure à droite.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    }
+   ],
+   "targets": [
+    "splenic-vein",
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds gastro-omentaux, puis cœliaques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "293",
+     "page": 317
+    }
+   ],
+   "targets": [
+    "coeliac-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "La mobilisation colo-épiploïque pendant la néphrectomie gauche a été associée à moins de plaies spléniques : 1,3 % contre 8 % auparavant.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11880070",
+     "doi": "10.1016/s0090-4295(01)01549-7",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "spleen",
+    "kidney"
+   ],
+   "side": "L",
+   "evidence": "text"
+  },
+  {
+   "text": "Lambeau d'interposition possible dans la cure de fistule vésico-vaginale ; il peut manquer après omentectomie.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27844120",
+     "doi": "10.1007/s00192-016-3194-2",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "28743109",
+     "doi": "10.1159/000475887",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "urinary-bladder",
+    "vagina"
+   ],
+   "sex": "female",
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "261",
+   "page": 285
+  },
+  {
+   "plate": "264",
+   "page": 288
+  },
+  {
+   "plate": "267",
+   "page": 291
+  },
+  {
+   "plate": "283",
+   "page": 307
+  },
+  {
+   "plate": "289",
+   "page": 313
+  },
+  {
+   "plate": "293",
+   "page": 317
+  },
+  {
+   "plate": "330",
+   "page": 355
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Greater omentum"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à bp3d : recalage nécessaire."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "nerve",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Pas de maillage féminin dans HuBMAP."
+ ]
+}

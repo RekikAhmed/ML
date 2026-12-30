@@ -1,0 +1,162 @@
+{
+ "id": "transversalis-fascia",
+ "ta2": 2389,
+ "synonyms": [
+  "Fascia transversalis"
+ ],
+ "description": [
+  {
+   "text": "Lame fibreuse à la face profonde du transverse, devant le fascia extrapéritonéal et le péritoine.",
+   "targets": [
+    "transversus-abdominis",
+    "parietal-peritoneum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "173",
+     "page": 190
+    },
+    {
+     "type": "atlas",
+     "plate": "245",
+     "page": 269
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Il s'invagine à l'anneau profond pour former le fascia spermatique interne.",
+   "sex": "male",
+   "targets": [
+    "deep-inguinal-ring",
+    "spermatic-cord"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "245",
+     "page": 269
+    },
+    {
+     "type": "atlas",
+     "plate": "253",
+     "page": 277
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "rectus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "246",
+      "page": 270
+     }
+    ],
+    "evidence": "label",
+    "note": "sous la ligne arquée"
+   },
+   {
+    "target": "transversus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "245",
+      "page": 269
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "parietal-peritoneum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "median-umbilical-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "246",
+      "page": 270
+     }
+    ],
+    "evidence": "label"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "173",
+   "page": 190
+  },
+  {
+   "plate": "245",
+   "page": 269
+  },
+  {
+   "plate": "246",
+   "page": 270
+  },
+  {
+   "plate": "253",
+   "page": 277
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Transversalis fascia"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à BodyParts3D : recalage nécessaire avant affichage."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage."
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "id": "inguinal-canal",
+ "ta2": 2381,
+ "synonyms": [
+  "Canal inguinal"
+ ],
+ "description": [
+  {
+   "text": "Trajet oblique dans la paroi, entre anneau profond et anneau superficiel.",
+   "targets": [
+    "deep-inguinal-ring",
+    "superficial-inguinal-ring"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "253",
+     "page": 277
+    },
+    {
+     "type": "atlas",
+     "plate": "254",
+     "page": 278
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Contenu : cordon spermatique et nerf ilio-inguinal.",
+   "sex": "male",
+   "targets": [
+    "spermatic-cord",
+    "ilioinguinal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "254",
+     "page": 278
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Anneau inguinal profond, dans le fascia transversalis.",
+   "targets": [
+    "deep-inguinal-ring",
+    "transversalis-fascia"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "253",
+     "page": 277
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Sous les bords inférieurs du transverse et de l'oblique interne, puis derrière l'aponévrose de l'oblique externe.",
+   "targets": [
+    "transversus-abdominis",
+    "internal-oblique",
+    "external-oblique"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "254",
+     "page": 278
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Anneau inguinal superficiel.",
+   "targets": [
+    "superficial-inguinal-ring"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "253",
+     "page": 277
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Le nerf ilio-inguinal parcourt le canal et sort par l'anneau superficiel.",
+   "targets": [
+    "ilioinguinal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "251",
+     "page": 275
+    },
+    {
+     "type": "atlas",
+     "plate": "254",
+     "page": 278
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Cure de hernie : après ouverture de l'aponévrose de l'oblique externe, écarter l'ilio-inguinal vers le haut, loin du cordon.",
+   "targets": [
+    "ilioinguinal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "2969627",
+     "read": "abstract",
+     "doi": "10.1007/BF02307823"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8997902",
+     "read": "abstract"
+    }
+   ],
+   "value": 47,
+   "population": "78 patients avec hernie inguinale"
+  },
+  {
+   "label": "Distance tubercule pubien–anneau profond",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29643962",
+     "read": "abstract",
+     "doi": "10.5114/wiitm.2018.72579"
+    }
+   ],
+   "value": 51,
+   "sex": "male",
+   "population": "45 hommes caucasiens"
+  },
+  {
+   "label": "Distance tubercule pubien–anneau profond",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29643962",
+     "read": "abstract",
+     "doi": "10.5114/wiitm.2018.72579"
+    }
+   ],
+   "value": 38,
+   "sex": "male",
+   "population": "44 hommes d'Afrique centrale"
+  }
+ ],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "external-oblique",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "253",
+      "page": 277
+     },
+     {
+      "type": "atlas",
+      "plate": "254",
+      "page": 278
+     }
+    ],
+    "evidence": "image",
+    "note": "aponévrose"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "transversalis-fascia",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "253",
+      "page": 277
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "internal-oblique",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "254",
+      "page": 278
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "transversus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "254",
+      "page": 278
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "inguinal-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "253",
+      "page": 277
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "251",
+   "page": 275
+  },
+  {
+   "plate": "253",
+   "page": 277
+  },
+  {
+   "plate": "254",
+   "page": 278
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "notes": [
+  "Aucun maillage masculin ni féminin disponible dans les sources.",
+  "Longueur mesurée chez des patients herniaires, non chez des sujets sains."
+ ]
+}

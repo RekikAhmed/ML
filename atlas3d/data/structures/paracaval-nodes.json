@@ -1,0 +1,105 @@
+{
+ "id": "paracaval-nodes",
+ "ta2": 5276,
+ "synonyms": [
+  "Nœuds latérocaves",
+  "Nœuds caves latéraux"
+ ],
+ "description": [
+  {
+   "text": "Nœuds situés le long du bord droit de la veine cave inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "386",
+     "page": 415
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "inferior-vena-cava",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "386",
+      "page": 415
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Site métastatique initial des tumeurs du pyélon droit, avec les nœuds hilaires et rétrocaves.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17320661",
+     "read": "abstract",
+     "doi": "10.1016/j.urology.2006.10.014"
+    }
+   ],
+   "evidence": "text",
+   "side": "R",
+   "targets": [
+    "renal-pelvis"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Compris, avec les nœuds hilaires et précaves, dans le curage le plus souvent réalisé pour un cancer du rein droit.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30619877",
+     "read": "abstract",
+     "doi": "10.3389/fsurg.2018.00076"
+    }
+   ],
+   "evidence": "text",
+   "side": "R"
+  }
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "nerve",
+  "variants"
+ ],
+ "plates": [
+  {
+   "plate": "386",
+   "page": 415
+  }
+ ],
+ "notes": [
+  "Le maillage zanatomy « Lateral caval nodes » (x de −9 à −5 mm) est devant la veine cave (x de −19 à −1 mm) et non sur son bord droit : écarté.",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

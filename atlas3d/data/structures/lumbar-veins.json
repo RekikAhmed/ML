@@ -1,0 +1,194 @@
+{
+ "id": "lumbar-veins",
+ "ta2": 4993,
+ "synonyms": [
+  "Veines lombaires"
+ ],
+ "description": [
+  {
+   "text": "Veines pariétales étagées, satellites des artères lombaires.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Se forment dans la paroi abdominale postérieure.",
+   "evidence": "image",
+   "targets": [
+    "quadratus-lumborum",
+    "psoas-major"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Passent derrière le muscle grand psoas et croisent la veine lombaire ascendante.",
+   "evidence": "image",
+   "targets": [
+    "psoas-major",
+    "ascending-lumbar-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Rejoignent la veine cave inférieure et communiquent avec la veine lombaire ascendante.",
+   "evidence": "image",
+   "targets": [
+    "inferior-vena-cava",
+    "ascending-lumbar-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Elles sont rarement appariées et s'abouchent surtout au bord gauche de la veine cave : risque de plaie en chirurgie rétropéritonéale.",
+   "evidence": "text",
+   "targets": [
+    "inferior-vena-cava"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25644404",
+     "doi": "10.1002/ca.22504",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "text": "Une avulsion de veine lombaire est décrite en urologie laparoscopique (1 patient sur 274 interventions).",
+   "evidence": "text",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8618277",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "psoas-major",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "258",
+      "page": 282
+     }
+    ]
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Veine lombaire vers la veine rénale gauche",
+   "frequency": "30 donneurs sur 55",
+   "population": "donneurs vivants",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21620097",
+     "doi": "10.1016/j.transproceed.2011.03.069",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Valvules présentes",
+   "frequency": "56,60 %",
+   "population": "30 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26251022",
+     "doi": "10.1007/s00276-015-1527-3",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Lumbar veins.r"
+    ],
+    "L": [
+     "Lumbar veins.l"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "310",
+   "page": 335
+  }
+ ],
+ "notes": [
+  "bp3d « lumbar vein » réunit les deux côtés : zanatomy utilisé.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

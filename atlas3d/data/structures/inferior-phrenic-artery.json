@@ -1,0 +1,260 @@
+{
+ "id": "inferior-phrenic-artery",
+ "ta2": 4206,
+ "synonyms": [
+  "Artère diaphragmatique inférieure"
+ ],
+ "description": [
+  {
+   "text": "Artère destinée à la face inférieure du diaphragme, qui donne aussi les artères surrénales supérieures.",
+   "evidence": "image",
+   "targets": [
+    "diaphragm",
+    "superior-suprarenal-arteries"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît en haut de l'aorte abdominale, au niveau du tronc cœliaque.",
+   "evidence": "image",
+   "targets": [
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Monte en dehors, longe le bord supéro-médial de la glande surrénale et lui donne plusieurs rameaux.",
+   "evidence": "image",
+   "targets": [
+    "adrenal-gland"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  },
+  {
+   "text": "L'artère gauche donne un rameau récurrent à l'œsophage.",
+   "side": "L",
+   "evidence": "label",
+   "targets": [
+    "abdominal-oesophagus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se ramifie sous le diaphragme.",
+   "evidence": "image",
+   "targets": [
+    "diaphragm"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "diaphragm",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     },
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "adrenal-gland",
+    "evidence": "image",
+    "note": "partie proximale seulement ; les branches diaphragmatiques passent au-dessus et en dehors",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Origines séparées droite et gauche",
+   "frequency": "75,8 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33516785",
+     "doi": "10.1016/j.aanat.2021.151679",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Tronc commun aux deux artères",
+   "frequency": "24,2 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33516785",
+     "doi": "10.1016/j.aanat.2021.151679",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Artère droite : aorte 49,6 %, tronc cœliaque 35,7 %, artère rénale droite 10,3 %",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33516785",
+     "doi": "10.1016/j.aanat.2021.151679",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Artère gauche : aorte 46,8 %, tronc cœliaque 46,1 %, artère rénale gauche 1,47 %",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33516785",
+     "doi": "10.1016/j.aanat.2021.151679",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Origine aortique, tous côtés confondus",
+   "frequency": "64,53 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "40585717",
+     "doi": "10.7759/cureus.84960",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right inferior phrenic artery"
+    ],
+    "L": [
+     "left inferior phrenic artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "283",
+   "page": 307
+  },
+  {
+   "plate": "310",
+   "page": 335
+  }
+ ],
+ "notes": [
+  "La planche 284 (p. 308) montre un tronc commun ; les planches 257 (p. 281) et 310 (p. 335) montrent deux origines aortiques séparées. Les deux dispositions sont décrites (PMID 33516785).",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

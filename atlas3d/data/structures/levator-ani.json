@@ -1,0 +1,400 @@
+{
+ "id": "levator-ani",
+ "ta2": 2403,
+ "synonyms": [
+  "Élévateur de l'anus"
+ ],
+ "description": [
+  {
+   "text": "Trois parties : pubo-rectal, pubo-coccygien et ilio-coccygien.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    },
+    {
+     "type": "atlas",
+     "plate": "339",
+     "page": 368
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Il ferme le bassin et laisse passer l'urètre, le canal anal et, chez la femme, le vagin.",
+   "targets": [
+    "anal-canal"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    },
+    {
+     "type": "atlas",
+     "plate": "341",
+     "page": 370
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Pubis, arc tendineux du fascia obturateur, épine ischiatique.",
+   "targets": [
+    "hip-bone",
+    "obturator-internus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    },
+    {
+     "type": "atlas",
+     "plate": "339",
+     "page": 368
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Fibres dirigées en arrière et en dedans ; le pubo-rectal forme une sangle derrière le rectum.",
+   "targets": [
+    "rectum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    },
+    {
+     "type": "atlas",
+     "plate": "339",
+     "page": 368
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Raphé ano-coccygien et coccyx.",
+   "targets": [
+    "coccyx"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    },
+    {
+     "type": "atlas",
+     "plate": "339",
+     "page": 368
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerf de l'élévateur (S3, S4), à sa face pelvienne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "487",
+     "page": 522
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Origine S3 à S5 : le nerf croise le coccygien 3,0 ± 1,4 cm en dedans de l'épine ischiatique.",
+   "sex": "female",
+   "targets": [
+    "coccygeus"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12114890",
+     "read": "abstract",
+     "doi": "10.1067/mob.2002.124844"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Participation pudendale discutée.",
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18036724",
+     "read": "abstract",
+     "doi": "10.1016/j.eururo.2007.11.015"
+    },
+    {
+     "type": "article",
+     "pmid": "17565421",
+     "read": "abstract",
+     "doi": "10.1007/s00192-007-0395-8"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Avulsion chez la primipare : prévalence globale 24 % (IC 95 % 18–30), plus élevée en cas de lésion du sphincter anal.",
+   "sex": "female",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38523161",
+     "read": "abstract",
+     "doi": "10.1007/s00192-024-05756-w"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Les forceps multiplient le risque d'avulsion par rapport à la voie basse spontanée (OR 6,94).",
+   "sex": "female",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30649566",
+     "read": "abstract",
+     "doi": "10.1007/s00192-018-3827-8"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Près de l'épine ischiatique, son nerf n'est qu'à 6 mm environ du nerf pudendal.",
+   "sex": "female",
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16946211",
+     "read": "abstract",
+     "doi": "10.1097/01.AOG.0000228510.08019.77"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [
+  {
+   "name": "Nerf de l'élévateur issu de S4 et S5",
+   "frequency": "50 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26579995",
+     "read": "abstract",
+     "doi": "10.1002/ca.22668"
+    }
+   ],
+   "population": "200 hémi-bassins féminins"
+  },
+  {
+   "name": "Nerf passant sous le muscle après avoir percé le coccygien",
+   "frequency": "42 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26579995",
+     "read": "abstract",
+     "doi": "10.1002/ca.22668"
+    }
+   ],
+   "population": "200 hémi-bassins féminins"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "coccygeus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "external-anal-sphincter",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "373",
+      "page": 402
+     }
+    ],
+    "evidence": "label"
+   },
+   {
+    "target": "perineal-membrane",
+    "sex": "female",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "18310372",
+      "read": "abstract",
+      "doi": "10.1097/AOG.0b013e318163a9a5"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "medial": [
+   {
+    "target": "rectum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "vagina",
+    "sex": "female",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "prostate",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "341",
+      "page": 370
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "urethra-female",
+    "sex": "female",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "obturator-internus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     },
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "337",
+   "page": 366
+  },
+  {
+   "plate": "339",
+   "page": 368
+  },
+  {
+   "plate": "341",
+   "page": 370
+  },
+  {
+   "plate": "363",
+   "page": 392
+  },
+  {
+   "plate": "373",
+   "page": 402
+  },
+  {
+   "plate": "487",
+   "page": 522
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "FJ2549",
+     "FJ2550",
+     "FJ2551"
+    ],
+    "L": [
+     "FJ2544",
+     "FJ2545",
+     "FJ2546"
+    ]
+   },
+   "note": "Côté droit : quelques petits fragments parasites passent à gauche, à nettoyer. Doublons gauches écartés (FJ1453M, FJ1457M, FJ1458M)."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "Contradiction sur l'innervation : pas de rameau pudendal retrouvé (PMID 12114890), contribution dans 56 % des hémi-bassins fœtaux (PMID 18036724), ou dans 88 % des cadavres (PMID 17565421)."
+ ]
+}

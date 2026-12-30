@@ -1,0 +1,197 @@
+{
+ "id": "vertebra-l5",
+ "ta2": null,
+ "synonyms": [
+  "L5"
+ ],
+ "description": [
+  {
+   "text": "Vertèbre lombaire : corps en avant, pédicules, lames, processus transverses, articulaires et épineux ; s'y ajoutent les processus mamillaires et accessoires.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "152",
+     "page": 169
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Les corps sont séparés par les disques et reliés par les ligaments longitudinaux, antérieur devant les corps et postérieur derrière eux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "155",
+     "page": 172
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Dernière lombaire : elle repose sur le sacrum ; ses processus transverses et ceux de L4 donnent les ligaments ilio-lombaires vers la crête iliaque.",
+   "targets": [
+    "sacrum",
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "155",
+     "page": 172
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Une vertèbre transitionnelle expose à une erreur de numérotation, donc d'étage opéré ; compléter l'imagerie avant le geste.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38123916",
+     "read": "abstract",
+     "doi": "10.3174/ajnr.A8071"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [
+  {
+   "name": "Vertèbre transitionnelle lombo-sacrée",
+   "frequency": "24,9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36208322",
+     "read": "abstract",
+     "doi": "10.1007/s00586-022-07415-4"
+    }
+   ],
+   "population": "Europe du Sud, TDM thoraco-abdomino-pelviennes"
+  },
+  {
+   "name": "Vertèbre transitionnelle lombo-sacrée",
+   "frequency": "26,4 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38123916",
+     "read": "abstract",
+     "doi": "10.3174/ajnr.A8071"
+    }
+   ],
+   "population": "450 jeunes adultes asymptomatiques, TDM"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "median-sacral-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "vertebra-l4",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "sacrum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "152",
+      "page": 169
+     }
+    ],
+    "evidence": "label",
+    "note": "articulation avec les facettes inférieures de L5"
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "152",
+   "page": 169
+  },
+  {
+   "plate": "155",
+   "page": 172
+  },
+  {
+   "plate": "241",
+   "page": 265
+  },
+  {
+   "plate": "257",
+   "page": 281
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "fifth lumbar vertebra"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Vertebrae/VH_F_lumbar_vertebra_5"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Le modèle féminin HuBMAP possède six vertèbres lombaires (L1 à L6) au-dessus du sacrum : numérotation à trancher (variante transitionnelle possible).",
+  "Pas d'entrée TA2 propre à cette vertèbre retenue.",
+  "Morphométrie lombaire détaillée publiée (PMID 1566168, 11956922) mais valeurs non accessibles dans les résumés : dimensions laissées vides."
+ ]
+}

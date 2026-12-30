@@ -1,0 +1,286 @@
+{
+ "id": "pancreatic-duct",
+ "ta2": 3129,
+ "synonyms": [
+  "Conduit de Wirsung"
+ ],
+ "description": [
+  {
+   "text": "Conduit principal, sur la longueur de la glande.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "281",
+     "page": 305
+    }
+   ],
+   "targets": [
+    "pancreas"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Un conduit accessoire (Santorini) s'ouvre à la papille mineure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    },
+    {
+     "type": "atlas",
+     "plate": "281",
+     "page": 305
+    }
+   ],
+   "targets": [
+    "duodenum"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "9094863",
+     "read": "abstract"
+    }
+   ],
+   "value": 182,
+   "sd": 30,
+   "population": "93 pancréatographies normales, Inde du Nord"
+  },
+  {
+   "label": "Diamètre maximal, tête",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "9094863",
+     "read": "abstract"
+    }
+   ],
+   "value": 3.7,
+   "sd": 0.8,
+   "population": "93 pancréatographies, Inde du Nord"
+  },
+  {
+   "label": "Diamètre maximal, corps",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "9094863",
+     "read": "abstract"
+    }
+   ],
+   "value": 2.7,
+   "sd": 0.6,
+   "population": "93 pancréatographies, Inde du Nord"
+  },
+  {
+   "label": "Diamètre maximal, queue",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "9094863",
+     "read": "abstract"
+    }
+   ],
+   "value": 1.7,
+   "sd": 0.4,
+   "population": "93 pancréatographies, Inde du Nord"
+  },
+  {
+   "label": "Diamètre, 95e percentile avant 65 ans, cholangio-IRM",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36828626",
+     "doi": "10.1136/gutjnl-2021-326106",
+     "read": "abstract"
+    }
+   ],
+   "value": 3,
+   "population": "774 sujets sains, Poméranie"
+  },
+  {
+   "label": "Diamètre, 95e percentile dès 65 ans, cholangio-IRM",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36828626",
+     "doi": "10.1136/gutjnl-2021-326106",
+     "read": "abstract"
+    }
+   ],
+   "value": 4,
+   "population": "774 sujets sains, Poméranie"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Queue du pancréas.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "281",
+     "page": 305
+    }
+   ],
+   "targets": [
+    "pancreas"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Traverse le corps, le col puis la tête.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "281",
+     "page": 305
+    }
+   ],
+   "targets": [
+    "pancreas"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Ampoule hépato-pancréatique, avec le cholédoque, à la papille majeure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    }
+   ],
+   "targets": [
+    "common-bile-duct",
+    "duodenum"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Sphincter propre du conduit pancréatique inconstant",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    }
+   ]
+  },
+  {
+   "name": "Pancreas divisum",
+   "frequency": "18 % (IC 95 % 15–21)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37629567",
+     "doi": "10.3390/life13081710",
+     "read": "abstract"
+    }
+   ],
+   "population": "Méta-analyse, 55 études"
+  },
+  {
+   "name": "Pancreas divisum",
+   "frequency": "5,2 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18592141",
+     "doi": "10.1007/s11547-008-0298-x",
+     "read": "abstract"
+    }
+   ],
+   "population": "350 patients"
+  },
+  {
+   "name": "Pancreas divisum",
+   "frequency": "0,6 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32461381",
+     "doi": "10.4103/sjg.SJG_573_19",
+     "read": "abstract"
+    }
+   ],
+   "population": "325 patients"
+  }
+ ],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "280",
+   "page": 304
+  },
+  {
+   "plate": "281",
+   "page": 305
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "pancreatic duct"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Biliary_Tree/VH_F_ventral_pancreatic_duct"
+    ]
+   },
+   "note": "Nommé conduit « ventral » dans la source ; il parcourt toute la glande."
+  }
+ ],
+ "undocumented": [
+  "relations",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Rapports : conduit intraglandulaire, ses voisins sont ceux du pancréas.",
+  "Fréquence du pancreas divisum discordante selon les séries. Non tranché."
+ ]
+}

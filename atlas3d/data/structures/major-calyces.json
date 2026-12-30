@@ -1,0 +1,200 @@
+{
+ "id": "major-calyces",
+ "ta2": 3385,
+ "synonyms": [
+  "grands calices"
+ ],
+ "description": [
+  {
+   "text": "Conduits qui réunissent les calices mineurs et s'ouvrent dans le pelvis rénal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "minor-calyces",
+    "renal-pelvis"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Ils naissent de la réunion des calices mineurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "minor-calyces"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Ils traversent le sinus rénal, entourés de graisse, vers le pelvis.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "renal-pelvis"
+   ]
+  }
+ ],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Système à deux calices majeurs",
+   "frequency": "32,9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33899205",
+     "doi": "10.5603/FM.a2021.0041",
+     "read": "abstract"
+    }
+   ],
+   "population": "82 reins d'autopsie, Turquie"
+  },
+  {
+   "name": "Système à trois calices majeurs",
+   "frequency": "26,8 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33899205",
+     "doi": "10.5603/FM.a2021.0041",
+     "read": "abstract"
+    }
+   ],
+   "population": "82 reins d'autopsie, Turquie"
+  },
+  {
+   "name": "Système à calices multiples",
+   "frequency": "20,7 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33899205",
+     "doi": "10.5603/FM.a2021.0041",
+     "read": "abstract"
+    }
+   ],
+   "population": "82 reins d'autopsie, Turquie"
+  },
+  {
+   "name": "Système non classé",
+   "frequency": "19,5 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33899205",
+     "doi": "10.5603/FM.a2021.0041",
+     "read": "abstract"
+    }
+   ],
+   "population": "82 reins d'autopsie, Turquie"
+  }
+ ],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "renal-pelvis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "minor-calyces",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "311",
+   "page": 336
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "hubmap_m",
+   "objects": {
+    "R": [
+     "VH_M_Ureter_R/VH_M_major_calyx_R_a",
+     "VH_M_Ureter_R/VH_M_major_calyx_R_b"
+    ],
+    "L": [
+     "VH_M_Ureter_L/VH_M_major_calyx_L_a",
+     "VH_M_Ureter_L/VH_M_major_calyx_L_b",
+     "VH_M_Ureter_L/VH_M_major_calyx_L_c"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Ureter_R/VH_F_major_calyx_R_a",
+     "VH_F_Ureter_R/VH_F_major_calyx_R_b",
+     "VH_F_Ureter_R/VH_F_major_calyx_R_c"
+    ],
+    "L": [
+     "VH_F_Ureter_L/VH_F_major_calyx_L_a",
+     "VH_F_Ureter_L/VH_F_major_calyx_L_b",
+     "VH_F_Ureter_L/VH_F_major_calyx_L_c",
+     "VH_F_Ureter_L/VH_F_major_calyx_L_d"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "termination"
+ ]
+}

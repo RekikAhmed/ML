@@ -1,0 +1,287 @@
+{
+ "id": "diaphragm",
+ "ta2": 2327,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Cloison musculaire à trois parties, sternale, costale et lombaire, autour d'un centre tendineux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "189",
+     "page": 208
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Foramen de la veine cave dans le centre tendineux, à droite ; hiatus œsophagien entouré par le pilier droit ; hiatus aortique sous le ligament arqué médian.",
+   "targets": [
+    "inferior-vena-cava",
+    "abdominal-oesophagus",
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "189",
+     "page": 208
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Sternum, dernières côtes, et piliers sur la colonne lombaire.",
+   "targets": [
+    "rib-10",
+    "rib-11",
+    "rib-12"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "189",
+     "page": 208
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Ligament arqué médial au-dessus du psoas, latéral au-dessus du carré des lombes jusqu'à la 12e côte.",
+   "targets": [
+    "psoas-major",
+    "quadratus-lumborum",
+    "rib-12"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "189",
+     "page": 208
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Les fibres convergent en coupole vers le centre.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "189",
+     "page": 208
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Centre tendineux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "189",
+     "page": 208
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artères phréniques inférieures à sa face abdominale.",
+   "targets": [
+    "inferior-phrenic-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "189",
+     "page": 208
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerf phrénique, dont les rameaux se voient à la face abdominale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "189",
+     "page": 208
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Laparoscopie urologique transpéritonéale : 6 plaies du diaphragme sur 786 gestes ; suture intracorporelle possible.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17626648",
+     "read": "abstract",
+     "doi": "10.1590/s1677-55382007000300004"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Lombotomie : libérer ses insertions sur la 12e côte garde la voie extrapleurale.",
+   "targets": [
+    "rib-12"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "2930910",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Le grand nerf splanchnique traverse les piliers.",
+   "targets": [
+    "greater-splanchnic-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "189",
+     "page": 208
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image",
+    "note": "devant les piliers"
+   },
+   {
+    "target": "inferior-vena-cava",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image",
+    "note": "à droite"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "vertebra-l2",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image",
+    "note": "piliers"
+   }
+  ],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "kidney",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "189",
+      "page": 208
+     }
+    ],
+    "evidence": "image",
+    "note": "sous l'arcade médiale"
+   },
+   {
+    "target": "quadratus-lumborum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "189",
+      "page": 208
+     }
+    ],
+    "evidence": "image",
+    "note": "sous l'arcade latérale"
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "173",
+   "page": 190
+  },
+  {
+   "plate": "189",
+   "page": 208
+  },
+  {
+   "plate": "257",
+   "page": 281
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "diaphragm"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "Rapports avec foie, estomac et rate non relevés sur les planches étudiées."
+ ]
+}

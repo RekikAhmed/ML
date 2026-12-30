@@ -1,0 +1,204 @@
+{
+ "id": "mesorectum",
+ "ta2": null,
+ "synonyms": [
+  "méso du rectum",
+  "tissu cellulo-graisseux périrectal"
+ ],
+ "description": [
+  {
+   "text": "Tissu graisseux qui entoure le rectum, enveloppé par le fascia propre du rectum.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20706076",
+     "doi": "10.1007/DCR.0b013e3181e74525",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "11244927",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "rectum"
+   ]
+  },
+  {
+   "text": "Il a une partie postérieure et latérale, couverte par le fascia propre, et une partie antérieure, couverte par la couche postérieure du fascia de Denonvilliers.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20706076",
+     "doi": "10.1007/DCR.0b013e3181e74525",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male",
+   "targets": [
+    "rectoprostatic-fascia"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "En haut, il prolonge le mésosigmoïde, au point où naît le rectum.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22230129",
+     "doi": "10.1111/j.1463-1318.2012.02935.x",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "sigmoid-mesocolon",
+    "rectum"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il descend dans le pelvis avec le rectum ; l'espace rétrorectal, entre son enveloppe et le fascia présacral, le sépare du sacrum.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20706076",
+     "doi": "10.1007/DCR.0b013e3181e74525",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "rectum",
+    "sacrum"
+   ]
+  }
+ ],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Ses nœuds suivent surtout l'artère rectale supérieure ; 17,7 nœuds en moyenne par pièce opératoire.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17443720",
+     "doi": "10.1002/jso.20826",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "superior-rectal-artery"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Laisser du mésorectum en place expose à la récidive : des foyers tumoraux existent plusieurs centimètres sous la tumeur.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "6751457",
+     "doi": "10.1002/bjs.1800691019",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "rectum"
+   ]
+  },
+  {
+   "text": "Une dissection trop latérale blesse le plexus pelvien et la bandelette neurovasculaire ; trop médiale, elle laisse du mésorectum.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33878817",
+     "doi": "10.3760/cma.j.cn.441530-20210121-00035",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "inferior-hypogastric-plexus",
+    "neurovascular-bundle-prostate"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "rectoprostatic-fascia",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "20706076",
+      "doi": "10.1007/DCR.0b013e3181e74525",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text",
+    "sex": "male"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "sacrum",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "20706076",
+      "doi": "10.1007/DCR.0b013e3181e74525",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "superior": [
+   {
+    "target": "sigmoid-mesocolon",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "22230129",
+      "doi": "10.1111/j.1463-1318.2012.02935.x",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [],
+ "meshes": [],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "termination",
+  "arterial",
+  "venous",
+  "variants"
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "notes": [
+  "L'atlas ne nomme pas le mésorectum ; il légende le fascia rectal, l'espace et le fascia présacraux (planche 376).",
+  "Terme contesté dans la littérature (PMID 11244927).",
+  "Aucun maillage retenu pour le modèle masculin ni pour le modèle féminin."
+ ]
+}

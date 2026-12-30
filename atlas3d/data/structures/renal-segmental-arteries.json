@@ -1,0 +1,136 @@
+{
+ "id": "renal-segmental-arteries",
+ "ta2": null,
+ "synonyms": [
+  "Artères segmentaires du rein"
+ ],
+ "description": [
+  {
+   "text": "Artères des cinq segments du rein : supérieur, antérosupérieur, antéro-inférieur, inférieur et postérieur.",
+   "evidence": "label",
+   "targets": [
+    "renal-segments"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Quatre naissent de la branche antérieure, une prolonge la branche postérieure.",
+   "evidence": "image",
+   "targets": [
+    "renal-artery-anterior-division",
+    "renal-artery-posterior-division"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Donnent les artères interlobaires, puis arquées, puis interlobulaires.",
+   "evidence": "label",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    },
+    {
+     "type": "atlas",
+     "plate": "314",
+     "page": 339
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Chacune se distribue à son segment rénal.",
+   "evidence": "image",
+   "targets": [
+    "renal-segments",
+    "kidney"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "superior segmental branch of right renal artery",
+     "inferior segmental branch of right renal artery",
+     "posterior segmental branch of right renal artery"
+    ],
+    "L": [
+     "superior segmental branch of left renal artery",
+     "inferior segmental branch of left renal artery",
+     "posterior segmental branch of left renal artery"
+    ]
+   },
+   "note": "Artères supérieure, inférieure et postérieure seulement : pas d'objet distinct pour les deux segments antérieurs."
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "relations",
+  "surgicalRisks",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "312",
+   "page": 337
+  },
+  {
+   "plate": "314",
+   "page": 339
+  }
+ ],
+ "notes": [
+  "TA2 décrit chaque artère segmentaire séparément ; pas d'identifiant unique pour le groupe.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

@@ -1,0 +1,458 @@
+{
+ "id": "descending-colon",
+ "ta2": 2986,
+ "synonyms": [
+  "Côlon gauche"
+ ],
+ "description": [
+  {
+   "text": "Segment vertical gauche, accolé à la paroi postérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    },
+    {
+     "type": "atlas",
+     "plate": "330",
+     "page": 355
+    }
+   ],
+   "targets": [
+    "retroperitoneal-space"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur colorectale totale",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19670134",
+     "doi": "10.1055/s-0029-1214899",
+     "read": "abstract"
+    }
+   ],
+   "value": 1895,
+   "sd": 263,
+   "population": "505 adultes asymptomatiques, coloscanner"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "jejunum",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "quadratus-lumborum",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     },
+     {
+      "type": "atlas",
+      "plate": "347",
+      "page": 376
+     }
+    ]
+   },
+   {
+    "target": "psoas-major",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     },
+     {
+      "type": "atlas",
+      "plate": "347",
+      "page": 376
+     }
+    ]
+   },
+   {
+    "target": "retroperitoneal-space",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "kidney",
+    "side": "L",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "note": "le côlon est devant et en dehors du rein"
+   }
+  ],
+  "superior": [
+   {
+    "target": "spleen",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "282",
+      "page": 306
+     },
+     {
+      "type": "atlas",
+      "plate": "328",
+      "page": 353
+     }
+    ],
+    "note": "par l'angle colique gauche"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "ureter",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "kidney",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   }
+  ],
+  "lateral": [
+   {
+    "target": "paracolic-gutter",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   }
+  ]
+ },
+ "origin": [
+  {
+   "text": "Angle colique gauche, sous la rate.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    },
+    {
+     "type": "atlas",
+     "plate": "282",
+     "page": 306
+    }
+   ],
+   "targets": [
+    "transverse-colon",
+    "spleen"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend dans le flanc gauche, en dehors du rein et de l'uretère gauches.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    },
+    {
+     "type": "atlas",
+     "plate": "330",
+     "page": 355
+    }
+   ],
+   "targets": [
+    "kidney",
+    "ureter"
+   ],
+   "evidence": "image",
+   "side": "L"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se poursuit par le côlon sigmoïde.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "276",
+     "page": 300
+    }
+   ],
+   "targets": [
+    "sigmoid-colon"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère colique gauche, branche de la mésentérique inférieure ; arcade marginale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ],
+   "targets": [
+    "left-colic-artery",
+    "inferior-mesenteric-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veine colique gauche, vers la mésentérique inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ],
+   "targets": [
+    "inferior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds épicoliques, paracoliques et coliques gauches, puis mésentériques inférieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "targets": [
+    "inferior-mesenteric-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus mésentérique inférieur, le long de l'artère colique gauche.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "302",
+     "page": 326
+    }
+   ],
+   "targets": [
+    "left-colic-artery"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Nerfs montant des plexus hypogastriques inférieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "302",
+     "page": 326
+    }
+   ],
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Côlon rétrorénal au scanner : 6,9 % de 394 patients (4,6 % à gauche, 1,0 % à droite, 1,3 % des deux côtés) ; perforation 0,3 % lors de la chirurgie percutanée.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26005968",
+     "doi": "10.1590/S1677-5538.IBJU.2015.02.13",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney"
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Côlon postérolatéral ou rétrorénal : 15,7 % en décubitus dorsal, 24,5 % en décubitus ventral (102 patients). Risque accru après 68 ans, si IMC bas et graisse périrénale mince.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "34057536",
+     "doi": "10.1007/s00240-021-01272-4",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney",
+    "perirenal-fat"
+   ],
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "261",
+   "page": 285
+  },
+  {
+   "plate": "263",
+   "page": 287
+  },
+  {
+   "plate": "266",
+   "page": 290
+  },
+  {
+   "plate": "267",
+   "page": 291
+  },
+  {
+   "plate": "276",
+   "page": 300
+  },
+  {
+   "plate": "282",
+   "page": 306
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "296",
+   "page": 320
+  },
+  {
+   "plate": "302",
+   "page": 326
+  },
+  {
+   "plate": "308",
+   "page": 333
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "328",
+   "page": 353
+  },
+  {
+   "plate": "330",
+   "page": 355
+  },
+  {
+   "plate": "347",
+   "page": 376
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "descending colon"
+    ]
+   },
+   "note": "Inclut très probablement le côlon sigmoïde : le maillage descend à z 822, passe la ligne médiane et rejoint le haut du rectum. À couper."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "SBU_F_Intestine_Large/VH_F_splenic_flexure_of_colon",
+     "SBU_F_Intestine_Large/VH_F_descending_colon"
+    ]
+   },
+   "note": "Descend aussi jusqu'à la ligne médiane (z 27) : limite avec le sigmoïde à contrôler."
+  }
+ ],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": []
+}

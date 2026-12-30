@@ -1,0 +1,236 @@
+{
+ "id": "inferior-vesical-artery",
+ "ta2": 4328,
+ "synonyms": [
+  "Artère vésicale inférieure"
+ ],
+ "description": [
+  {
+   "text": "Artère de la base de la vessie et de la prostate.",
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder",
+    "prostate"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ],
+   "sex": "male"
+  },
+  {
+   "text": "Nommée aussi chez la femme, à la base de la vessie.",
+   "sex": "female",
+   "evidence": "label",
+   "targets": [
+    "urinary-bladder"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    },
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la division antérieure de l'artère iliaque interne.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Donne des branches prostatiques, capsulaires et urétrales.",
+   "evidence": "label",
+   "targets": [
+    "prostate"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ],
+   "sex": "male"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se termine sur la base de la vessie et la prostate.",
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder",
+    "prostate"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ],
+   "sex": "male"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Une ligature non sélective peut dévasculariser la vessie.",
+   "evidence": "text",
+   "targets": [
+    "urinary-bladder"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28229186",
+     "doi": "10.1007/s00276-017-1828-9",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "urinary-bladder",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "383",
+      "page": 412
+     }
+    ]
+   },
+   {
+    "target": "prostate",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "383",
+      "page": 412
+     }
+    ],
+    "sex": "male"
+   }
+  ],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Présente chez l'homme",
+   "frequency": "92 %",
+   "population": "cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28229186",
+     "doi": "10.1007/s00276-017-1828-9",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Origine sur l'artère iliaque interne",
+   "frequency": "72,7 %",
+   "population": "hommes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28229186",
+     "doi": "10.1007/s00276-017-1828-9",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Origine sur l'artère ombilicale",
+   "frequency": "27,3 %",
+   "population": "hommes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28229186",
+     "doi": "10.1007/s00276-017-1828-9",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "383",
+   "page": 412
+  },
+  {
+   "plate": "316",
+   "page": 341
+  },
+  {
+   "plate": "380",
+   "page": 409
+  },
+  {
+   "plate": "382",
+   "page": 411
+  }
+ ],
+ "notes": [
+  "Fréquence chez la femme : 47,4 % des cas (PMID 28229186), alors que l'atlas la nomme sans réserve sur trois planches."
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "id": "umbilical-artery",
+ "ta2": 4316,
+ "synonyms": [
+  "Artère ombilicale"
+ ],
+ "description": [
+  {
+   "text": "Artère fœtale dont seule la partie proximale reste perméable chez l'adulte.",
+   "evidence": "label",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la division antérieure de l'artère iliaque interne.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "La partie perméable longe la paroi pelvienne et donne les artères vésicales supérieures.",
+   "evidence": "image",
+   "targets": [
+    "superior-vesical-arteries"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Sa partie perméable se termine en donnant les artères vésicales supérieures.",
+   "evidence": "label",
+   "targets": [
+    "superior-vesical-arteries"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  },
+  {
+   "text": "Se prolonge par un cordon oblitéré, le ligament ombilical médial.",
+   "evidence": "label",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "urinary-bladder",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "383",
+      "page": 412
+     }
+    ]
+   }
+  ],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "surgicalRisks",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "382",
+   "page": 411
+  },
+  {
+   "plate": "383",
+   "page": 412
+  }
+ ],
+ "notes": [
+  "Le ligament ombilical médial n'est pas au registre (seul le médian y figure).",
+  "Aucun maillage masculin exploitable dans bp3d ni zanatomy.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

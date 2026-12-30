@@ -1,0 +1,269 @@
+{
+ "id": "lesser-omentum",
+ "ta2": 3750,
+ "synonyms": [
+  "Petit épiploon"
+ ],
+ "description": [
+  {
+   "text": "Lame entre le foie et l'estomac et le duodénum : ligaments hépato-gastrique et hépato-duodénal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    }
+   ],
+   "targets": [
+    "liver",
+    "stomach",
+    "duodenum"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Son bord droit contient le conduit biliaire à droite, l'artère hépatique propre à gauche et la veine porte en arrière.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "265",
+     "page": 289
+    },
+    {
+     "type": "atlas",
+     "plate": "278",
+     "page": 302
+    }
+   ],
+   "targets": [
+    "common-bile-duct",
+    "proper-hepatic-artery",
+    "portal-vein"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "omental-bursa",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   },
+   {
+    "target": "inferior-vena-cava",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     }
+    ],
+    "note": "derrière le foramen omental"
+   }
+  ],
+  "superior": [
+   {
+    "target": "liver",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     },
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     }
+    ]
+   }
+  ],
+  "inferior": [
+   {
+    "target": "stomach",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     }
+    ],
+    "note": "petite courbure"
+   },
+   {
+    "target": "duodenum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     }
+    ],
+    "note": "partie supérieure"
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Face viscérale du foie.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    },
+    {
+     "type": "atlas",
+     "plate": "277",
+     "page": 301
+    }
+   ],
+   "targets": [
+    "liver"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Petite courbure de l'estomac et partie supérieure du duodénum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    }
+   ],
+   "targets": [
+    "stomach",
+    "duodenum"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Le long de la petite courbure : artères gastriques gauche et droite.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    }
+   ],
+   "targets": [
+    "left-gastric-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines gastriques gauche et droite, vers la veine porte.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    }
+   ],
+   "targets": [
+    "portal-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "264",
+   "page": 288
+  },
+  {
+   "plate": "265",
+   "page": 289
+  },
+  {
+   "plate": "267",
+   "page": 291
+  },
+  {
+   "plate": "277",
+   "page": 301
+  },
+  {
+   "plate": "278",
+   "page": 302
+  },
+  {
+   "plate": "283",
+   "page": 307
+  },
+  {
+   "plate": "289",
+   "page": 313
+  },
+  {
+   "plate": "323",
+   "page": 348
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Lesser omentum"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à bp3d : recalage nécessaire."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "path",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "HuBMAP femme n'a que le ligament hépato-duodénal : non retenu, car partiel."
+ ]
+}

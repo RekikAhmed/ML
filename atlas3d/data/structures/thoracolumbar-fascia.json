@@ -1,0 +1,195 @@
+{
+ "id": "thoracolumbar-fascia",
+ "ta2": 2242,
+ "synonyms": [
+  "Aponévrose thoraco-lombaire"
+ ],
+ "description": [
+  {
+   "text": "Trois feuillets : antérieur devant le carré des lombes, moyen entre lui et les érecteurs, postérieur derrière les érecteurs.",
+   "targets": [
+    "quadratus-lumborum",
+    "erector-spinae"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "173",
+     "page": 190
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Le feuillet postérieur superficiel est surtout formé par les aponévroses du grand dorsal et du dentelé postéro-inférieur.",
+   "targets": [
+    "latissimus-dorsi",
+    "serratus-posterior-inferior"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22630613",
+     "read": "abstract",
+     "doi": "10.1111/j.1469-7580.2012.01511.x"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Au bord latéral, un raphé l'unit à l'aponévrose du transverse.",
+   "targets": [
+    "transversus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22630613",
+     "read": "abstract",
+     "doi": "10.1111/j.1469-7580.2012.01511.x"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [
+  {
+   "text": "En bas, les feuillets fusionnent et s'attachent à l'épine iliaque postéro-supérieure et au ligament sacro-tubéral.",
+   "targets": [
+    "hip-bone",
+    "sacrotuberous-ligament"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22630613",
+     "read": "abstract",
+     "doi": "10.1111/j.1469-7580.2012.01511.x"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [
+  {
+   "label": "Aponévrose vertébrale (partie du feuillet postérieur) : longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18087664",
+     "read": "abstract",
+     "doi": "10.1007/s00276-007-0291-4"
+    }
+   ],
+   "value": 380,
+   "population": "40 cadavres"
+  },
+  {
+   "label": "Aponévrose vertébrale : largeur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18087664",
+     "read": "abstract",
+     "doi": "10.1007/s00276-007-0291-4"
+    }
+   ],
+   "value": 240,
+   "population": "40 cadavres"
+  },
+  {
+   "label": "Aponévrose vertébrale : épaisseur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18087664",
+     "read": "abstract",
+     "doi": "10.1007/s00276-007-0291-4"
+    }
+   ],
+   "value": 3,
+   "population": "40 cadavres"
+  }
+ ],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "kidney",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image",
+    "note": "en avant du feuillet antérieur"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "transversus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "173",
+   "page": 190
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Anterior layer of thoracolumbar fascia.l",
+     "Anterior layer of thoracolumbar fascia.r",
+     "Middle layer of thoracolumbar fascia.l",
+     "Middle layer of thoracolumbar fascia.r",
+     "Posterior layer of thoracolumbar fascia.l",
+     "Posterior layer of thoracolumbar fascia.r"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à BodyParts3D : recalage nécessaire avant affichage."
+  }
+ ],
+ "undocumented": [
+  "origin",
+  "path",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage."
+ ]
+}

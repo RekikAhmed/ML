@@ -1,0 +1,352 @@
+{
+ "id": "quadratus-lumborum",
+ "ta2": 2382,
+ "synonyms": [
+  "Carré des lombes"
+ ],
+ "description": [
+  {
+   "text": "Muscle quadrilatère de la paroi postérieure, latéral aux processus transverses.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "170",
+     "page": 187
+    },
+    {
+     "type": "atlas",
+     "plate": "256",
+     "page": 280
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Trois couches décrites : lombo-costale, ilio-costale (la plus épaisse) et ilio-lombaire (la plus large).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42457976",
+     "read": "abstract",
+     "doi": "10.1007/s00276-026-03936-5"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Crête iliaque.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "170",
+     "page": 187
+    },
+    {
+     "type": "atlas",
+     "plate": "256",
+     "page": 280
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Vertical, entre feuillets antérieur et moyen du fascia thoraco-lombaire.",
+   "targets": [
+    "thoracolumbar-fascia"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "173",
+     "page": 190
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "termination": [
+  {
+   "text": "12e côte et processus transverses lombaires.",
+   "targets": [
+    "rib-12"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "170",
+     "page": 187
+    },
+    {
+     "type": "atlas",
+     "plate": "256",
+     "page": 280
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Rameaux ventraux T12 à L4, entrant par ses faces antérieure et latérale.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42457976",
+     "read": "abstract",
+     "doi": "10.1007/s00276-026-03936-5"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Néphrectomie lombaire : le nerf ilio-hypogastrique se trouve au tiers moyen du bord latéral du muscle ; le refouler vers le bas.",
+   "targets": [
+    "iliohypogastric-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "2969627",
+     "read": "abstract",
+     "doi": "10.1007/BF02307823"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "kidney",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     },
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "iliohypogastric-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "ilioinguinal-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "subcostal-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "ascending-colon",
+    "side": "R",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "descending-colon",
+    "side": "L",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "erector-spinae",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "rib-12",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "170",
+      "page": 187
+     },
+     {
+      "type": "atlas",
+      "plate": "256",
+      "page": 280
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "diaphragm",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "189",
+      "page": 208
+     }
+    ],
+    "evidence": "image",
+    "note": "arcade latérale"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "iliacus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "256",
+      "page": 280
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     },
+     {
+      "type": "atlas",
+      "plate": "256",
+      "page": 280
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "transversus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "170",
+   "page": 187
+  },
+  {
+   "plate": "173",
+   "page": 190
+  },
+  {
+   "plate": "189",
+   "page": 208
+  },
+  {
+   "plate": "256",
+   "page": 280
+  },
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "330",
+   "page": 355
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Quadratus lumborum muscle.r"
+    ],
+    "L": [
+     "Quadratus lumborum muscle.l"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à BodyParts3D : recalage nécessaire avant affichage."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "Absent de BodyParts3D."
+ ]
+}

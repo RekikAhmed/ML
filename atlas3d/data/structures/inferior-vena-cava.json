@@ -1,0 +1,434 @@
+{
+ "id": "inferior-vena-cava",
+ "ta2": 4991,
+ "synonyms": [
+  "VCI"
+ ],
+ "description": [
+  {
+   "text": "Tronc veineux qui ramène le sang des membres inférieurs, du pelvis et des reins.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Se forme par la réunion des veines iliaques communes, à droite de la bifurcation aortique.",
+   "evidence": "image",
+   "targets": [
+    "common-iliac-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Monte à droite de l'aorte, devant la colonne ; elle reçoit les veines lombaires, gonadique droite, rénales, surrénale droite, phréniques inférieures et hépatiques.",
+   "evidence": "image",
+   "targets": [
+    "abdominal-aorta",
+    "lumbar-veins",
+    "renal-vein",
+    "suprarenal-vein",
+    "inferior-phrenic-vein",
+    "hepatic-veins"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Traverse le centre tendineux du diaphragme vers le cœur.",
+   "evidence": "image",
+   "targets": [
+    "diaphragm"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "256",
+     "page": 280
+    },
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Sur 274 interventions urologiques laparoscopiques, les plaies veineuses ont touché 5 patients (1,7 %), avec 4 plaies de la veine cave.",
+   "evidence": "text",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8618277",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur infrarénale (angio-IRM)",
+   "value": 94,
+   "unit": "mm",
+   "sex": "female",
+   "population": "150 patients",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7648590",
+     "doi": "10.1007/BF00204141",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "label": "Longueur infrarénale (angio-IRM)",
+   "value": 110,
+   "unit": "mm",
+   "sex": "male",
+   "population": "150 patients",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7648590",
+     "doi": "10.1007/BF00204141",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "label": "Diamètre maximal (angio-IRM)",
+   "value": 23.5,
+   "unit": "mm",
+   "population": "150 patients",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7648590",
+     "doi": "10.1007/BF00204141",
+     "read": "abstract"
+    }
+   ],
+   "sd": 4
+  },
+  {
+   "label": "Largeur infrarénale, incidence antéropostérieure",
+   "value": 20,
+   "unit": "mm",
+   "population": "108 patients",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8541675",
+     "doi": "10.1016/s1051-0443(95)71174-5",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "label": "Largeur infrarénale, incidence latérale",
+   "value": 17,
+   "unit": "mm",
+   "population": "108 patients",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8541675",
+     "doi": "10.1016/s1051-0443(95)71174-5",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "testicular-artery",
+    "side": "R",
+    "sex": "male",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "258",
+      "page": 282
+     },
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   },
+   {
+    "target": "ovarian-artery",
+    "side": "R",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "380",
+      "page": 409
+     }
+    ]
+   },
+   {
+    "target": "portal-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "283",
+      "page": 307
+     },
+     {
+      "type": "atlas",
+      "plate": "289",
+      "page": 313
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "renal-artery",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   },
+   {
+    "target": "lumbar-arteries",
+    "side": "R",
+    "evidence": "text",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "32530478",
+      "doi": "10.5137/1019-5149.JTN.29021-20.1",
+      "read": "abstract"
+     }
+    ]
+   },
+   {
+    "target": "vertebra-l3",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "347",
+      "page": 376
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "abdominal-aorta",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     },
+     {
+      "type": "atlas",
+      "plate": "258",
+      "page": 282
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   }
+  ],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Veine cave inférieure double",
+   "frequency": "0,7 %",
+   "population": "méta-analyse",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "31068277",
+     "doi": "10.1016/j.jvsv.2019.01.063",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Veine cave inférieure transposée à gauche",
+   "frequency": "0,3 %",
+   "population": "méta-analyse",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "31068277",
+     "doi": "10.1016/j.jvsv.2019.01.063",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Veine cave inférieure double",
+   "frequency": "0,7 %",
+   "population": "150 patients, angio-IRM",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7648590",
+     "doi": "10.1007/BF00204141",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "inferior vena cava"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Blood_Vasculature/VH_F_inferior_vena_cava_a",
+     "VH_F_Blood_Vasculature/VH_F_inferior_vena_cava_b"
+    ]
+   },
+   "note": "Deux segments jointifs : _b (z 155 à 381) et _a (z 372 à 423), où arrivent les veines hépatiques ; le haut de _a peut dépasser le diaphragme."
+  }
+ ],
+ "undocumented": [],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "256",
+   "page": 280
+  },
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "283",
+   "page": 307
+  },
+  {
+   "plate": "289",
+   "page": 313
+  },
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "316",
+   "page": 341
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "347",
+   "page": 376
+  },
+  {
+   "plate": "379",
+   "page": 408
+  },
+  {
+   "plate": "380",
+   "page": 409
+  }
+ ],
+ "notes": [
+  "L'atrium droit n'est pas au registre : la cible terminale est le diaphragme."
+ ]
+}

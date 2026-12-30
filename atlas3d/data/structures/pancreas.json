@@ -1,0 +1,616 @@
+{
+ "id": "pancreas",
+ "ta2": 3114,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Tête avec processus unciné, col, corps et queue ; la tête est dans le cadre duodénal, la queue atteint le hile splénique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "281",
+     "page": 305
+    }
+   ],
+   "targets": [
+    "duodenum",
+    "spleen"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Volume au scanner",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22434256",
+     "doi": "10.1007/s00276-012-0962-7",
+     "read": "abstract"
+    }
+   ],
+   "value": 79.2,
+   "sd": 24.1,
+   "population": "220 patients, Serbie"
+  },
+  {
+   "label": "Volume au scanner",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22434256",
+     "doi": "10.1007/s00276-012-0962-7",
+     "read": "abstract"
+    }
+   ],
+   "value": 86.1,
+   "population": "118 hommes, Serbie",
+   "sex": "male"
+  },
+  {
+   "label": "Volume au scanner",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22434256",
+     "doi": "10.1007/s00276-012-0962-7",
+     "read": "abstract"
+    }
+   ],
+   "value": 72.8,
+   "population": "102 femmes, Serbie",
+   "sex": "female"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "stomach",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     }
+    ]
+   },
+   {
+    "target": "omental-bursa",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   },
+   {
+    "target": "transverse-mesocolon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     },
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     }
+    ],
+    "note": "attaché au bord antérieur"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "abdominal-aorta",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   },
+   {
+    "target": "inferior-vena-cava",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "286",
+      "page": 310
+     }
+    ],
+    "note": "derrière la tête"
+   },
+   {
+    "target": "splenic-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "294",
+      "page": 318
+     }
+    ]
+   },
+   {
+    "target": "portal-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "294",
+      "page": 318
+     },
+     {
+      "type": "atlas",
+      "plate": "328",
+      "page": 353
+     }
+    ]
+   },
+   {
+    "target": "superior-mesenteric-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     },
+     {
+      "type": "atlas",
+      "plate": "294",
+      "page": 318
+     }
+    ],
+    "note": "derrière le col"
+   },
+   {
+    "target": "superior-mesenteric-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     }
+    ]
+   },
+   {
+    "target": "common-bile-duct",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "286",
+      "page": 310
+     }
+    ]
+   },
+   {
+    "target": "kidney",
+    "side": "L",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     },
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "note": "queue et corps"
+   },
+   {
+    "target": "adrenal-gland",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "splenic-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     },
+     {
+      "type": "atlas",
+      "plate": "283",
+      "page": 307
+     }
+    ]
+   },
+   {
+    "target": "coeliac-trunk",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     }
+    ]
+   }
+  ],
+  "inferior": [
+   {
+    "target": "jejunum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     }
+    ]
+   },
+   {
+    "target": "duodenum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "duodenum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     },
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     }
+    ],
+    "note": "partie descendante, en dehors de la tête"
+   },
+   {
+    "target": "spleen",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     },
+     {
+      "type": "atlas",
+      "plate": "282",
+      "page": 306
+     }
+    ],
+    "note": "au bout de la queue"
+   }
+  ]
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Tête : artères pancréatico-duodénales supérieures et inférieures.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "286",
+     "page": 310
+    }
+   ],
+   "targets": [
+    "gastroduodenal-artery",
+    "superior-mesenteric-artery"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Corps et queue : branches de l'artère splénique (dorsale, inférieure, grande pancréatique).",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "286",
+     "page": 310
+    }
+   ],
+   "targets": [
+    "splenic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines pancréatiques vers la veine splénique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    }
+   ],
+   "targets": [
+    "splenic-vein"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Veines pancréatico-duodénales vers la mésentérique supérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds pancréatiques, pancréatico-duodénaux et spléniques, puis cœliaques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "294",
+     "page": 318
+    }
+   ],
+   "targets": [
+    "coeliac-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus cœliaque et mésentérique supérieur, nerfs grands splanchniques et vagues.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "307",
+     "page": 332
+    }
+   ],
+   "targets": [
+    "coeliac-plexus",
+    "greater-splanchnic-nerve"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pancreas divisum",
+   "frequency": "18 % (IC 95 % 15–21)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37629567",
+     "doi": "10.3390/life13081710",
+     "read": "abstract"
+    }
+   ],
+   "population": "Méta-analyse, 55 études"
+  },
+  {
+   "name": "Pancreas divisum",
+   "frequency": "5,2 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18592141",
+     "doi": "10.1007/s11547-008-0298-x",
+     "read": "abstract"
+    }
+   ],
+   "population": "350 patients, cholangio-IRM"
+  },
+  {
+   "name": "Pancreas divisum",
+   "frequency": "0,6 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32461381",
+     "doi": "10.4103/sjg.SJG_573_19",
+     "read": "abstract"
+    }
+   ],
+   "population": "325 patients, cholangio-IRM"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Plaie du pancréas pendant une néphrectomie radicale, 30 cas : fistule chez 6 patients sur 16 traités sans réparation et 2 sur 14 traités chirurgicalement.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "40656369",
+     "doi": "10.7759/cureus.85895",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney"
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Après prélèvement laparoscopique d'un rein de donneur, une reprise lente du transit peut révéler une pancréatite.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "14665841",
+     "doi": "10.1097/01.ju.0000100221.20410.4a",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney"
+   ],
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "264",
+   "page": 288
+  },
+  {
+   "plate": "265",
+   "page": 289
+  },
+  {
+   "plate": "266",
+   "page": 290
+  },
+  {
+   "plate": "270",
+   "page": 294
+  },
+  {
+   "plate": "281",
+   "page": 305
+  },
+  {
+   "plate": "282",
+   "page": 306
+  },
+  {
+   "plate": "283",
+   "page": 307
+  },
+  {
+   "plate": "286",
+   "page": 310
+  },
+  {
+   "plate": "289",
+   "page": 313
+  },
+  {
+   "plate": "294",
+   "page": 318
+  },
+  {
+   "plate": "307",
+   "page": 332
+  },
+  {
+   "plate": "308",
+   "page": 333
+  },
+  {
+   "plate": "323",
+   "page": 348
+  },
+  {
+   "plate": "328",
+   "page": 353
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "pancreas [isa]"
+    ]
+   },
+   "note": "FJ1895 seul ; le concept « pancreas » ajoute conduit et doublons."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Pancreas/VH_F_head_of_pancreas",
+     "VH_F_Pancreas/VH_F_uncinate_process",
+     "VH_F_Pancreas/VH_F_neck_of_pancreas",
+     "VH_F_Pancreas/VH_F_body_of_pancreas",
+     "VH_F_Pancreas/VH_F_tail_of_pancreas"
+    ]
+   }
+  }
+ ],
+ "undocumented": [],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Queue : légendée intrapéritonéale (dans le ligament spléno-rénal) et tête rétropéritonéale, planche 264.",
+  "Fréquence du pancreas divisum discordante : 0,6 %, 5,2 % ou 18 %. Non tranché."
+ ]
+}

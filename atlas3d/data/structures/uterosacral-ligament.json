@@ -1,0 +1,231 @@
+{
+ "id": "uterosacral-ligament",
+ "ta2": 3840,
+ "synonyms": [
+  "ligament utérosacré"
+ ],
+ "description": [
+  {
+   "text": "Bande qui va du col de l'utérus vers le sacrum en passant à côté du rectum ; elle a une partie superficielle et une partie profonde.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "article",
+     "pmid": "22618209",
+     "doi": "10.1007/s00192-012-1819-7",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterine-cervix",
+    "sacrum",
+    "rectum"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Il s'attache à la face postérieure du col et au tiers supérieur de la paroi vaginale postérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "355",
+     "page": 384
+    },
+    {
+     "type": "article",
+     "pmid": "22618209",
+     "doi": "10.1007/s00192-012-1819-7",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterine-cervix",
+    "vagina"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il se dirige en arrière, de chaque côté du rectum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "rectum"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il atteint la région des vertèbres S2 à S4.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22618209",
+     "doi": "10.1007/s00192-012-1819-7",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "sacrum"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Sa partie profonde contient beaucoup de fibres autonomes ; elle touche le plexus hypogastrique inférieur.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22618209",
+     "doi": "10.1007/s00192-012-1819-7",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Les points de suspension passent en moyenne à 14 mm de l'uretère et à 10 à 13 mm de la lumière du rectum ; un point sur 48 a pris le nerf S3.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18060977",
+     "doi": "10.1016/j.ajog.2007.08.065",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "ureter",
+    "rectum",
+    "sacral-plexus"
+   ]
+  },
+  {
+   "text": "Le nerf autonome le plus proche est à 0,5 mm (droite) et 0 mm (gauche) du milieu du ligament, en médiane.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27956200",
+     "doi": "10.1016/j.ajog.2016.12.002",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "hypogastric-nerve",
+    "inferior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "uterine-cervix",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "sacrum",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "22618209",
+      "doi": "10.1007/s00192-012-1819-7",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "rectum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "345",
+   "page": 374
+  },
+  {
+   "plate": "355",
+   "page": 384
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Ligaments_Uterus_Ovaries/VH_F_right_uterosacral_ligament"
+    ],
+    "L": [
+     "VH_F_Ligaments_Uterus_Ovaries/VH_F_left_uterosacral_ligament"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "lymphatic"
+ ]
+}

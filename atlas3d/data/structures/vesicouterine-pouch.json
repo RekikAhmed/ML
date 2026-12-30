@@ -1,0 +1,136 @@
+{
+ "id": "vesicouterine-pouch",
+ "ta2": 3724,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Repli péritonéal entre la vessie et l'utérus.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "342",
+     "page": 371
+    },
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "348",
+     "page": 377
+    }
+   ],
+   "targets": [
+    "urinary-bladder",
+    "uterus"
+   ],
+   "evidence": "label",
+   "sex": "female"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "urinary-bladder",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     },
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     },
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "uterus",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     },
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     },
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "342",
+   "page": 371
+  },
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "348",
+   "page": 377
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Ligaments_Uterus_Ovaries/VH_F_uterovesical_pouch"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ]
+}

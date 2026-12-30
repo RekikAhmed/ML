@@ -1,0 +1,230 @@
+{
+ "id": "rectouterine-pouch",
+ "ta2": 3726,
+ "synonyms": [
+  "Cul-de-sac de Douglas"
+ ],
+ "description": [
+  {
+   "text": "Point bas du péritoine pelvien chez la femme, entre utérus et fornix postérieur en avant, rectum en arrière.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "342",
+     "page": 371
+    },
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    }
+   ],
+   "targets": [
+    "uterus",
+    "vagina",
+    "rectum"
+   ],
+   "evidence": "label",
+   "sex": "female"
+  },
+  {
+   "text": "Bordé de chaque côté par les plis recto-utérins.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    }
+   ],
+   "targets": [
+    "uterosacral-ligament"
+   ],
+   "evidence": "label",
+   "sex": "female"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Profondeur sous les ligaments utéro-sacrés",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "10785236",
+     "doi": "10.1016/s0015-0282(00)00420-9",
+     "read": "abstract"
+    }
+   ],
+   "value": 55,
+   "sd": 8,
+   "population": "26 femmes au bassin normal, cœlioscopie",
+   "sex": "female"
+  },
+  {
+   "label": "Volume",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "10785236",
+     "doi": "10.1016/s0015-0282(00)00420-9",
+     "read": "abstract"
+    }
+   ],
+   "value": 65.8,
+   "sd": 10.9,
+   "population": "26 femmes au bassin normal, cœlioscopie",
+   "sex": "female"
+  },
+  {
+   "label": "Marge anale – réflexion péritonéale antérieure",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15657658",
+     "doi": "10.1007/s10350-004-0740-7",
+     "read": "abstract"
+    }
+   ],
+   "value": 90,
+   "population": "50 patients opérés, États-Unis",
+   "sex": "female"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "uterus",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     },
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ]
+   },
+   {
+    "target": "vagina",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     }
+    ],
+    "note": "fornix postérieur"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "rectum",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     },
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "sigmoid-colon",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "uterosacral-ligament",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ]
+   }
+  ]
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "En cas d'endométriose profonde, le cul-de-sac paraît moins profond (3,6 cm contre 5,5 cm) : des adhérences du rectum peuvent créer un faux fond.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "10785236",
+     "doi": "10.1016/s0015-0282(00)00420-9",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "rectum"
+   ],
+   "sex": "female",
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "342",
+   "page": 371
+  },
+  {
+   "plate": "344",
+   "page": 373
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "Aucun maillage : espace virtuel, à définir par ses parois."
+ ]
+}

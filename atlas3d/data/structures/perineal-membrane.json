@@ -1,0 +1,204 @@
+{
+ "id": "perineal-membrane",
+ "ta2": 2444,
+ "synonyms": [
+  "Membrane périnéale"
+ ],
+ "description": [
+  {
+   "text": "Lame fibreuse tendue entre les branches ischio-pubiennes, traversée par l'urètre.",
+   "sex": "male",
+   "targets": [
+    "hip-bone",
+    "urethra-male"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "363",
+     "page": 392
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Son bord antérieur épaissi forme le ligament transverse du périnée.",
+   "sex": "male",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "363",
+     "page": 392
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Chez la femme, deux régions : dorsale, du vagin et du corps périnéal à la branche ischio-pubienne ; ventrale, unie au compresseur de l'urètre.",
+   "sex": "female",
+   "targets": [
+    "vagina",
+    "perineal-body",
+    "external-urethral-sphincter"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18310372",
+     "read": "abstract",
+     "doi": "10.1097/AOG.0b013e318163a9a5"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "external-urethral-sphincter",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "deep-transverse-perineal",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "358",
+      "page": 387
+     },
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "levator-ani",
+    "sex": "female",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "18310372",
+      "read": "abstract",
+      "doi": "10.1097/AOG.0b013e318163a9a5"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "corpus-spongiosum",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image",
+    "note": "bulbe"
+   },
+   {
+    "target": "bulbospongiosus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "ischiocavernosus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "hip-bone",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "358",
+   "page": 387
+  },
+  {
+   "plate": "361",
+   "page": 390
+  },
+  {
+   "plate": "363",
+   "page": 392
+  },
+  {
+   "plate": "385",
+   "page": 414
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Aucun maillage masculin ni féminin disponible dans les sources."
+ ]
+}

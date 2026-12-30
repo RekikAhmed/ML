@@ -1,0 +1,127 @@
+{
+ "id": "superficial-inguinal-ring",
+ "ta2": 2369,
+ "synonyms": [
+  "Anneau inguinal superficiel"
+ ],
+ "description": [
+  {
+   "text": "Fente de l'aponévrose de l'oblique externe, entre pilier médial et pilier latéral.",
+   "targets": [
+    "external-oblique"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "253",
+     "page": 277
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Il est plus long que l'anneau profond ; chez l'adulte, les deux anneaux ne se superposent pas.",
+   "sex": "male",
+   "targets": [
+    "deep-inguinal-ring"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20076926",
+     "read": "abstract",
+     "doi": "10.1590/s0100-69912009000400013"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Le nerf ilio-inguinal sort par l'anneau avec le cordon.",
+   "sex": "male",
+   "targets": [
+    "ilioinguinal-nerve",
+    "spermatic-cord"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "251",
+     "page": 275
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "spermatic-cord",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "253",
+      "page": 277
+     }
+    ],
+    "evidence": "image",
+    "note": "sortie du cordon"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "deep-inguinal-ring",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "253",
+      "page": 277
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "251",
+   "page": 275
+  },
+  {
+   "plate": "253",
+   "page": 277
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "Aucun maillage masculin ni féminin disponible dans les sources."
+ ]
+}

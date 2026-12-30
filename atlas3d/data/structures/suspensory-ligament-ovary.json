@@ -1,0 +1,207 @@
+{
+ "id": "suspensory-ligament-ovary",
+ "ta2": 3805,
+ "synonyms": [
+  "ligament lombo-ovarique",
+  "ligament infundibulopelvien"
+ ],
+ "description": [
+  {
+   "text": "Repli péritonéal qui contient les vaisseaux ovariques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "354",
+     "page": 383
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ovarian-artery",
+    "ovarian-vein",
+    "parietal-peritoneum"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Il part de la paroi du pelvis, là où les vaisseaux ovariques croisent les vaisseaux iliaques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "external-iliac-artery"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il descend vers l'ovaire, à côté du pli de l'uretère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ureter"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il atteint l'ovaire et le ligament large.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "354",
+     "page": 383
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ovary",
+    "broad-ligament"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère ovarique, qu'il contient.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ovarian-artery"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veine ovarique, qu'il contient.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ovarian-vein"
+   ]
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "L'uretère est proche au détroit supérieur : cas publié de section de l'uretère gauche près du moignon de ce ligament après annexectomie.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "9050585",
+     "doi": "10.1016/s1074-3804(05)80124-0",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "ureter"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "ovary",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "354",
+   "page": 383
+  },
+  {
+   "plate": "384",
+   "page": 413
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Ligaments_Uterus_Ovaries/VH_F_suspensory_ligament_of_ovary_R"
+    ],
+    "L": [
+     "VH_F_Ligaments_Uterus_Ovaries/VH_F_suspensory_ligament_of_ovary_L"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "lymphatic",
+  "nerve",
+  "variants"
+ ],
+ "notApplicable": [
+  "dimensions"
+ ],
+ "notes": [
+  "Le risque urétéral repose ici sur un cas clinique, sans fréquence."
+ ]
+}

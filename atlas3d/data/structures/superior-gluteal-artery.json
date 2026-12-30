@@ -1,0 +1,155 @@
+{
+ "id": "superior-gluteal-artery",
+ "ta2": 4310,
+ "synonyms": [
+  "Artère glutéale supérieure",
+  "Artère fessière supérieure"
+ ],
+ "description": [
+  {
+   "text": "Grosse branche pariétale pour la région glutéale.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Prolonge la division postérieure de l'artère iliaque interne.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Passe entre les racines du plexus sacral.",
+   "evidence": "image",
+   "targets": [
+    "sacral-plexus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Quitte le pelvis au-dessus du muscle piriforme.",
+   "evidence": "image",
+   "targets": [
+    "piriformis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Le trajet d'une vis transsacrée S2 passait assez près de l'artère pour la léser dans 10 % des simulations ; aucun cas pour les vis S1 et S3.",
+   "evidence": "text",
+   "targets": [
+    "sacrum"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "34226952",
+     "doi": "10.1007/s00590-021-03073-2",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "piriformis",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "382",
+      "page": 411
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Superior gluteal artery.r"
+    ],
+    "L": [
+     "Superior gluteal artery.l"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "382",
+   "page": 411
+  }
+ ],
+ "notes": [
+  "Planche 382 (p. 411) : une seconde légende « artère glutéale supérieure » semble pointer une autre structure plus bas ; non utilisée.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

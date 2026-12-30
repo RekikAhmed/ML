@@ -1,0 +1,336 @@
+{
+ "id": "jejunum",
+ "ta2": 2958,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Première partie mobile de l'intestin grêle, suspendue au mésentère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    }
+   ],
+   "targets": [
+    "mesentery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur jéjunum + iléum",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24861190",
+     "doi": "10.1111/den.12309",
+     "read": "abstract"
+    }
+   ],
+   "value": 9985.2,
+   "population": "91 opérés par laparotomie, États-Unis"
+  },
+  {
+   "label": "Longueur jéjunum + iléum, extrêmes",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24861190",
+     "doi": "10.1111/den.12309",
+     "read": "abstract"
+    }
+   ],
+   "min": 6300,
+   "max": 15100,
+   "population": "91 opérés par laparotomie, États-Unis"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "greater-omentum",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "descending-colon",
+    "side": "L",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     }
+    ],
+    "note": "les anses grêles recouvrent le côlon descendant"
+   },
+   {
+    "target": "kidney",
+    "side": "L",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "note": "aire grêle de la face antérieure du rein gauche"
+   }
+  ],
+  "superior": [
+   {
+    "target": "transverse-mesocolon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     }
+    ]
+   },
+   {
+    "target": "pancreas",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     }
+    ],
+    "note": "l'angle duodéno-jéjunal est sous le corps"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Angle duodéno-jéjunal, à gauche de l'aorte.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "262",
+     "page": 286
+    },
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "targets": [
+    "duodenum",
+    "abdominal-aorta"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Anses disposées au bord libre du mésentère, dont la racine descend de gauche à droite.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    }
+   ],
+   "targets": [
+    "mesentery"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se poursuit par l'iléum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "287",
+     "page": 311
+    }
+   ],
+   "targets": [
+    "ileum"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artères jéjunales, branches de la mésentérique supérieure ; arcades puis vaisseaux droits.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "287",
+     "page": 311
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines jéjunales vers la veine mésentérique supérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds juxta-intestinaux, puis mésentériques supérieurs, tronc intestinal et citerne du chyle.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "295",
+     "page": 319
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-nodes",
+    "cisterna-chyli"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus cœliaque et mésentérique supérieur, avec des fibres vagales.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "301",
+     "page": 325
+    }
+   ],
+   "targets": [
+    "coeliac-plexus"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Séries urologiques laparoscopiques : plaie digestive dans 0,65 % de 14 447 procédures ; 46,7 % méconnues pendant l'opération.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20639022",
+     "doi": "10.1016/j.juro.2010.03.133",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Revue des plaies digestives laparoscopiques : 58 % touchent l'intestin grêle ; 50 % sont dues à l'électrocoagulation.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "10022706",
+     "doi": "10.1016/s0022-5347(01)61797-x",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "261",
+   "page": 285
+  },
+  {
+   "plate": "262",
+   "page": 286
+  },
+  {
+   "plate": "263",
+   "page": 287
+  },
+  {
+   "plate": "281",
+   "page": 305
+  },
+  {
+   "plate": "287",
+   "page": 311
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "295",
+   "page": 319
+  },
+  {
+   "plate": "301",
+   "page": 325
+  },
+  {
+   "plate": "308",
+   "page": 333
+  },
+  {
+   "plate": "317",
+   "page": 342
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "jejunum"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Small_Intestine/VH_F_jejenum"
+    ]
+   },
+   "note": "Nom mal orthographié dans la source (« jejenum »)."
+  }
+ ],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": []
+}

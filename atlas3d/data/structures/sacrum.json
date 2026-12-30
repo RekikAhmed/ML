@@ -1,0 +1,325 @@
+{
+ "id": "sacrum",
+ "ta2": 1071,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Os unique : base portant la surface lombo-sacrée et le promontoire, ailes, quatre paires de foramens pelviens et dorsaux, crêtes dorsales, canal et hiatus sacrés.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "154",
+     "page": 171
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Sa surface auriculaire s'articule avec l'ilium.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "155",
+     "page": 172
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Une vertèbre transitionnelle expose à une erreur de numérotation, donc d'étage opéré ; compléter l'imagerie avant le geste.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38123916",
+     "read": "abstract",
+     "doi": "10.3174/ajnr.A8071"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur droite",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30487484",
+     "read": "abstract"
+    }
+   ],
+   "value": 104.27,
+   "sd": 5.76,
+   "sex": "male",
+   "population": "Bangladesh, 59 os"
+  },
+  {
+   "label": "Longueur droite",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30487484",
+     "read": "abstract"
+    }
+   ],
+   "value": 92.82,
+   "sd": 7.59,
+   "sex": "female",
+   "population": "Bangladesh, 91 os"
+  },
+  {
+   "label": "Largeur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30487484",
+     "read": "abstract"
+    }
+   ],
+   "value": 99.51,
+   "sd": 5.8,
+   "sex": "male",
+   "population": "Bangladesh, 59 os"
+  },
+  {
+   "label": "Largeur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30487484",
+     "read": "abstract"
+    }
+   ],
+   "value": 102.98,
+   "sd": 6.69,
+   "sex": "female",
+   "population": "Bangladesh, 91 os"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Vertèbre transitionnelle lombo-sacrée",
+   "frequency": "24,9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36208322",
+     "read": "abstract",
+     "doi": "10.1007/s00586-022-07415-4"
+    }
+   ],
+   "population": "Europe du Sud, TDM thoraco-abdomino-pelviennes"
+  },
+  {
+   "name": "Vertèbre transitionnelle lombo-sacrée",
+   "frequency": "26,4 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38123916",
+     "read": "abstract",
+     "doi": "10.3174/ajnr.A8071"
+    }
+   ],
+   "population": "450 jeunes adultes asymptomatiques, TDM"
+  },
+  {
+   "name": "Fusion sacro-coccygienne",
+   "frequency": "57 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23192732",
+     "read": "abstract",
+     "doi": "10.1007/s00586-012-2595-2"
+    }
+   ],
+   "population": "112 adultes, TDM"
+  },
+  {
+   "name": "Fusion sacro-coccygienne",
+   "frequency": "20,0 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "43070109",
+     "read": "abstract",
+     "doi": "10.5603/fm.114333"
+    }
+   ],
+   "population": "Turquie, 225 adultes, TDM"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "piriformis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "sacral-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "487",
+      "page": 522
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "median-sacral-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "erector-spinae",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "170",
+      "page": 187
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "vertebra-l5",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "152",
+      "page": 169
+     }
+    ],
+    "evidence": "label"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "coccyx",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "154",
+      "page": 171
+     }
+    ],
+    "evidence": "label"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "hip-bone",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "155",
+      "page": 172
+     }
+    ],
+    "evidence": "label"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "152",
+   "page": 169
+  },
+  {
+   "plate": "154",
+   "page": 171
+  },
+  {
+   "plate": "155",
+   "page": 172
+  },
+  {
+   "plate": "170",
+   "page": 187
+  },
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "337",
+   "page": 366
+  },
+  {
+   "plate": "487",
+   "page": 522
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Sacrum"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à BodyParts3D : recalage nécessaire avant affichage."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Pelvis/VH_F_sacrum"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Dans BodyParts3D, le concept « sacrum » (FJ3393) englobe le coccyx : Z-Anatomy est préféré pour les séparer.",
+  "Le modèle féminin HuBMAP possède six vertèbres lombaires (L1 à L6) au-dessus du sacrum : numérotation à trancher (variante transitionnelle possible)."
+ ]
+}

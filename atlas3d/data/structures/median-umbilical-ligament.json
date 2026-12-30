@@ -1,0 +1,236 @@
+{
+ "id": "median-umbilical-ligament",
+ "ta2": null,
+ "synonyms": [
+  "Ouraque oblitéré"
+ ],
+ "description": [
+  {
+   "text": "Cordon médian, vestige de l'ouraque, du sommet de la vessie à l'ombilic, dans le pli ombilical médian.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "247",
+     "page": 271
+    },
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    }
+   ],
+   "targets": [
+    "urinary-bladder"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "transversalis-fascia",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "247",
+      "page": 271
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "parietal-peritoneum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "247",
+      "page": 271
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "urinary-bladder",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "247",
+      "page": 271
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "347",
+      "page": 376
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "umbilical-artery",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "247",
+      "page": 271
+     }
+    ],
+    "note": "parties oblitérées (ligaments ombilicaux médiaux)"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "text": "Sommet de la vessie.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "323",
+     "page": 348
+    },
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "atlas",
+     "plate": "347",
+     "page": 376
+    }
+   ],
+   "targets": [
+    "urinary-bladder"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Monte sur la ligne médiane, entre fascia transversalis et péritoine.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "323",
+     "page": 348
+    },
+    {
+     "type": "atlas",
+     "plate": "348",
+     "page": 377
+    }
+   ],
+   "targets": [
+    "transversalis-fascia",
+    "parietal-peritoneum"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Ombilic.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "247",
+     "page": 271
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [
+  {
+   "text": "Des veines para-ombilicales l'accompagnent.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "247",
+     "page": 271
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "247",
+   "page": 271
+  },
+  {
+   "plate": "266",
+   "page": 290
+  },
+  {
+   "plate": "323",
+   "page": 348
+  },
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "347",
+   "page": 376
+  },
+  {
+   "plate": "348",
+   "page": 377
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "TA2 : pas d'entrée exacte trouvée ; 3791 désigne le pli ombilical médian et 4322 le ligament médial.",
+  "Aucun maillage dans les sources examinées."
+ ]
+}

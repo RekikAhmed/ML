@@ -1,0 +1,333 @@
+{
+ "id": "cardinal-ligament",
+ "ta2": 3839,
+ "synonyms": [
+  "ligament cervical transverse",
+  "ligament de Mackenrodt"
+ ],
+ "description": [
+  {
+   "text": "Structure de soutien à la base du ligament large, entre le col, le haut vagin et la paroi du pelvis ; elle contient les vaisseaux utérins.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "article",
+     "pmid": "23754258",
+     "doi": "10.1002/nau.22421",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "30140597",
+     "doi": "10.7759/cureus.2846",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "uterine-cervix",
+    "vagina",
+    "broad-ligament",
+    "uterine-artery"
+   ]
+  },
+  {
+   "text": "L'histologie montre surtout des vaisseaux, sans bande conjonctive distincte.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22618209",
+     "doi": "10.1007/s00192-012-1819-7",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "longueur totale",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24170225",
+     "doi": "10.1007/s00192-013-2248-y",
+     "read": "abstract"
+    }
+   ],
+   "value": 100.0,
+   "sex": "female",
+   "population": "28 hémibassins fixés et 10 non embaumés"
+  },
+  {
+   "label": "segment cervical, longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24170225",
+     "doi": "10.1007/s00192-013-2248-y",
+     "read": "abstract"
+    }
+   ],
+   "value": 21.0,
+   "sex": "female",
+   "population": "même série"
+  },
+  {
+   "label": "segment intermédiaire, longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24170225",
+     "doi": "10.1007/s00192-013-2248-y",
+     "read": "abstract"
+    }
+   ],
+   "value": 34.0,
+   "sex": "female",
+   "population": "même série"
+  },
+  {
+   "label": "segment pelvien, longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24170225",
+     "doi": "10.1007/s00192-013-2248-y",
+     "read": "abstract"
+    }
+   ],
+   "value": 46.0,
+   "sex": "female",
+   "population": "même série"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Il s'attache au bord latéral du col, où il rejoint le ligament utérosacral.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24170225",
+     "doi": "10.1007/s00192-013-2248-y",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "uterine-cervix",
+    "uterosacral-ligament"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il se dirige en dehors et un peu en arrière ; l'uretère croise son segment intermédiaire.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24170225",
+     "doi": "10.1007/s00192-013-2248-y",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "ureter"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il atteint la paroi latérale du pelvis, à la première division de l'artère iliaque interne.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24170225",
+     "doi": "10.1007/s00192-013-2248-y",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "22618209",
+     "doi": "10.1007/s00192-012-1819-7",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "internal-iliac-artery"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Il contient l'artère utérine.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "article",
+     "pmid": "23754258",
+     "doi": "10.1002/nau.22421",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterine-artery"
+   ]
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Des branches du plexus hypogastrique inférieur le parcourent, surtout dans sa partie caudale.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30140597",
+     "doi": "10.7759/cureus.2846",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "22618209",
+     "doi": "10.1007/s00192-012-1819-7",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Seul le segment proche du col (21 mm) est libre de vaisseaux, de nerfs et de l'uretère : la prise chirurgicale sûre se fait là.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24170225",
+     "doi": "10.1007/s00192-013-2248-y",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "ureter",
+    "uterine-artery"
+   ]
+  },
+  {
+   "text": "L'hystérectomie élargie coupe des nerfs autonomes dans ses segments moyen et distal ; la technique qui les épargne raccourcit le retour de la miction.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22209773",
+     "doi": "10.1016/j.ygyno.2011.12.448",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "broad-ligament",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "23754258",
+      "doi": "10.1002/nau.22421",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "uterine-cervix",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     },
+     {
+      "type": "article",
+      "pmid": "24170225",
+      "doi": "10.1007/s00192-013-2248-y",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "internal-iliac-artery",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "24170225",
+      "doi": "10.1007/s00192-013-2248-y",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "344",
+   "page": 373
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Ligaments_Uterus_Ovaries/VH_F_right_cardinal_ligament_of_uterus"
+    ],
+    "L": [
+     "VH_F_Ligaments_Uterus_Ovaries/VH_F_left_cardinal_ligament_of_uterus"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Contenu nerveux discuté : le ligament ne contient pas les nerfs splanchniques pelviens selon le PMID 12422408."
+ ]
+}

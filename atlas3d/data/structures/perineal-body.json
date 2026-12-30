@@ -1,0 +1,255 @@
+{
+ "id": "perineal-body",
+ "ta2": 2398,
+ "synonyms": [
+  "Centre tendineux du périnée"
+ ],
+ "description": [
+  {
+   "text": "Nœud fibro-musculaire entre vagin et canal anal.",
+   "sex": "female",
+   "targets": [
+    "vagina",
+    "anal-canal"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "357",
+     "page": 386
+    },
+    {
+     "type": "atlas",
+     "plate": "342",
+     "page": 371
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Entre bulbe et canal anal chez l'homme.",
+   "sex": "male",
+   "targets": [
+    "corpus-spongiosum",
+    "anal-canal"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Il est nettement plus développé chez la femme.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "31639237",
+     "read": "abstract",
+     "doi": "10.1002/ca.23508"
+    },
+    {
+     "type": "article",
+     "pmid": "30051458",
+     "read": "abstract",
+     "doi": "10.1111/joa.12864"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Longueur inférieure à 3 cm : déchirure du sphincter anal plus fréquente au premier accouchement (40,0 % contre 11,1 %).",
+   "sex": "female",
+   "targets": [
+    "external-anal-sphincter"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24337585",
+     "read": "abstract",
+     "doi": "10.1007/s00192-013-2273-x"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur avant l'accouchement, femmes sans déchirure ultérieure",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24337585",
+     "read": "abstract",
+     "doi": "10.1007/s00192-013-2273-x"
+    }
+   ],
+   "value": 37,
+   "sex": "female",
+   "population": "73 nullipares enceintes"
+  },
+  {
+   "label": "Longueur avant l'accouchement, femmes avec déchirure ultérieure",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24337585",
+     "read": "abstract",
+     "doi": "10.1007/s00192-013-2273-x"
+    }
+   ],
+   "value": 31,
+   "sex": "female",
+   "population": "73 nullipares enceintes"
+  },
+  {
+   "label": "Longueur, dissection opératoire",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23819818",
+     "read": "abstract",
+     "doi": "10.1111/codi.12333"
+    }
+   ],
+   "min": 35,
+   "max": 55,
+   "sex": "female",
+   "population": "30 patientes avec rectocèle"
+  }
+ ],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "vagina",
+    "sex": "female",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     },
+     {
+      "type": "atlas",
+      "plate": "357",
+      "page": 386
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "bulbospongiosus",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "external-anal-sphincter",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "357",
+      "page": 386
+     },
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "levator-ani",
+    "sex": "female",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "38995424",
+      "read": "abstract",
+      "doi": "10.1007/s00192-024-05851-y"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "superficial-transverse-perineal",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "357",
+      "page": 386
+     },
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "342",
+   "page": 371
+  },
+  {
+   "plate": "357",
+   "page": 386
+  },
+  {
+   "plate": "361",
+   "page": 390
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Aucun maillage masculin ni féminin disponible dans les sources.",
+  "Contradiction : point d'insertion musculaire (atlas) ou simple lieu de passage des fibres d'un côté à l'autre (PMID 17909903). Cette étude n'y trouve pas l'élévateur, contrairement au PMID 38995424."
+ ]
+}

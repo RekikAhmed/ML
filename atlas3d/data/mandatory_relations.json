@@ -1,0 +1,213 @@
+[
+ {
+  "id": "M1",
+  "label": "Artère rénale droite en arrière de la VCI",
+  "kind": "order",
+  "a": "inferior-vena-cava",
+  "b": "renal-artery",
+  "sideB": "R",
+  "direction": "posterior",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "310",
+    "page": 335
+   }
+  ]
+ },
+ {
+  "id": "M2a",
+  "label": "Veine rénale gauche en avant de l'aorte",
+  "kind": "order",
+  "a": "abdominal-aorta",
+  "b": "renal-vein",
+  "sideB": "L",
+  "direction": "anterior",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "310",
+    "page": 335
+   }
+  ]
+ },
+ {
+  "id": "M2b",
+  "label": "Veine rénale gauche en arrière de l'AMS",
+  "kind": "order",
+  "a": "superior-mesenteric-artery",
+  "b": "renal-vein",
+  "sideB": "L",
+  "direction": "posterior",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "310",
+    "page": 335
+   }
+  ]
+ },
+ {
+  "id": "M3a",
+  "label": "Veine gonadique gauche vers la veine rénale gauche",
+  "kind": "contact",
+  "a": "testicular-vein|ovarian-vein",
+  "sideA": "L",
+  "b": "renal-vein",
+  "sideB": "L",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "310",
+    "page": 335
+   }
+  ]
+ },
+ {
+  "id": "M3b",
+  "label": "Veine gonadique droite vers la VCI",
+  "kind": "contact",
+  "a": "testicular-vein|ovarian-vein",
+  "sideA": "R",
+  "b": "inferior-vena-cava",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "310",
+    "page": 335
+   }
+  ]
+ },
+ {
+  "id": "M4a",
+  "label": "Hile : artère rénale en arrière de la veine",
+  "kind": "hilum",
+  "a": "renal-vein",
+  "b": "renal-artery",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "317",
+    "page": 342
+   },
+   {
+    "type": "article",
+    "pmid": "37602117",
+    "doi": "10.7759/cureus.42165",
+    "read": "fulltext"
+   }
+  ],
+  "note": "Ordre strict veine, artère, pelvis dans 9,3 % des 205 reins étudiés ; 19 à 46 % dans d'autres séries. Test informatif : affichage classique avec avertissement (décision D9)."
+ },
+ {
+  "id": "M4b",
+  "label": "Hile : pelvis rénal en arrière de l'artère",
+  "kind": "hilum",
+  "a": "renal-artery",
+  "b": "renal-pelvis",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "329",
+    "page": 354
+   },
+   {
+    "type": "article",
+    "pmid": "37602117",
+    "doi": "10.7759/cureus.42165",
+    "read": "fulltext"
+   }
+  ],
+  "note": "Voir M4a."
+ },
+ {
+  "id": "M5a",
+  "label": "Uretère en arrière des vaisseaux gonadiques (artère)",
+  "kind": "order",
+  "a": "testicular-artery|ovarian-artery",
+  "b": "ureter",
+  "direction": "posterior",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "316",
+    "page": 341
+   },
+   {
+    "type": "atlas",
+    "plate": "381",
+    "page": 410
+   }
+  ]
+ },
+ {
+  "id": "M5b",
+  "label": "Uretère en arrière des vaisseaux gonadiques (veine)",
+  "kind": "order",
+  "a": "testicular-vein|ovarian-vein",
+  "b": "ureter",
+  "direction": "posterior",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "316",
+    "page": 341
+   },
+   {
+    "type": "atlas",
+    "plate": "381",
+    "page": 410
+   }
+  ]
+ },
+ {
+  "id": "M5c",
+  "label": "Uretère en avant des artères iliaques au croisement",
+  "kind": "crossing",
+  "a": "common-iliac-artery+external-iliac-artery",
+  "b": "ureter",
+  "direction": "anterior",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "316",
+    "page": 341
+   }
+  ]
+ },
+ {
+  "id": "M5d",
+  "label": "Uretère en avant des veines iliaques au croisement",
+  "kind": "crossing",
+  "a": "common-iliac-vein+external-iliac-vein",
+  "b": "ureter",
+  "direction": "anterior",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "316",
+    "page": 341
+   }
+  ]
+ },
+ {
+  "id": "M6",
+  "label": "Uretère sous l'artère utérine",
+  "kind": "crossing",
+  "a": "uterine-artery",
+  "b": "ureter",
+  "direction": "inferior",
+  "refs": [
+   {
+    "type": "atlas",
+    "plate": "315",
+    "page": 340
+   },
+   {
+    "type": "atlas",
+    "plate": "316",
+    "page": 341
+   }
+  ]
+ }
+]

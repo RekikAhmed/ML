@@ -1,0 +1,281 @@
+{
+ "id": "external-oblique",
+ "ta2": 2364,
+ "synonyms": [
+  "Grand oblique"
+ ],
+ "description": [
+  {
+   "text": "Muscle le plus superficiel des trois muscles larges.",
+   "targets": [
+    "internal-oblique"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "173",
+     "page": 190
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Son bord inférieur forme le ligament inguinal et son aponévrose s'ouvre par l'anneau inguinal superficiel.",
+   "targets": [
+    "inguinal-ligament",
+    "superficial-inguinal-ring"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "244",
+     "page": 268
+    },
+    {
+     "type": "atlas",
+     "plate": "253",
+     "page": 277
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Digitations sur les dernières côtes, au contact de celles du grand dorsal.",
+   "targets": [
+    "rib-10",
+    "rib-11",
+    "rib-12",
+    "latissimus-dorsi"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "248",
+     "page": 272
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Fibres dirigées en bas et en avant, vers une large aponévrose.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "248",
+     "page": 272
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Ligne blanche par le feuillet antérieur de la gaine des droits ; crête iliaque.",
+   "targets": [
+    "linea-alba",
+    "rectus-sheath",
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "246",
+     "page": 270
+    },
+    {
+     "type": "atlas",
+     "plate": "248",
+     "page": 272
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Réseau du plan du transverse : intercostales, subcostale et lombaires, anastomosées avec les épigastriques et la circonflexe iliaque profonde.",
+   "targets": [
+    "lumbar-arteries",
+    "deep-circumflex-iliac-artery",
+    "inferior-epigastric-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerfs thoraco-abdominaux et subcostal, qui donnent aussi les rameaux cutanés traversant la paroi.",
+   "targets": [
+    "subcostal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "251",
+     "page": 275
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Nerfs intercostaux, subcostal et ilio-hypogastrique dans le plan entre oblique interne et transverse : leur section dénerve la paroi.",
+   "targets": [
+    "subcostal-nerve",
+    "iliohypogastric-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "251",
+     "page": 275
+    },
+    {
+     "type": "article",
+     "pmid": "22841228",
+     "read": "abstract",
+     "doi": "10.1016/j.transproceed.2012.04.017"
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Trocart ou incision sous le niveau de l'épine iliaque antéro-supérieure : risque pour les nerfs ilio-inguinal et ilio-hypogastrique.",
+   "targets": [
+    "ilioinguinal-nerve",
+    "iliohypogastric-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "14710069",
+     "read": "abstract",
+     "doi": "10.1016/s0002-9378(03)00934-7"
+    },
+    {
+     "type": "article",
+     "pmid": "19617174",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "latissimus-dorsi",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "168",
+      "page": 185
+     },
+     {
+      "type": "atlas",
+      "plate": "248",
+      "page": 272
+     }
+    ],
+    "evidence": "image",
+    "note": "triangle lombaire de Petit au-dessus de la crête"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "internal-oblique",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     },
+     {
+      "type": "atlas",
+      "plate": "244",
+      "page": 268
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "168",
+   "page": 185
+  },
+  {
+   "plate": "173",
+   "page": 190
+  },
+  {
+   "plate": "244",
+   "page": 268
+  },
+  {
+   "plate": "246",
+   "page": 270
+  },
+  {
+   "plate": "248",
+   "page": 272
+  },
+  {
+   "plate": "249",
+   "page": 273
+  },
+  {
+   "plate": "251",
+   "page": 275
+  },
+  {
+   "plate": "253",
+   "page": 277
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right external oblique"
+    ],
+    "L": [
+     "left external oblique"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage."
+ ]
+}

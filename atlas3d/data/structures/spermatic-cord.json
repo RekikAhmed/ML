@@ -1,0 +1,240 @@
+{
+ "id": "spermatic-cord",
+ "ta2": 3615,
+ "synonyms": [
+  "cordon testiculaire",
+  "funicule spermatique"
+ ],
+ "description": [
+  {
+   "text": "Faisceau qui réunit le déférent, son artère, l'artère testiculaire, le plexus veineux pampiniforme et le rameau génital du nerf génitofémoral.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "367",
+     "page": 396
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "ductus-deferens",
+    "artery-ductus-deferens",
+    "testicular-artery",
+    "testicular-vein",
+    "genitofemoral-nerve"
+   ]
+  },
+  {
+   "text": "Ses enveloppes sont, de dehors en dedans, le fascia spermatique externe, le crémaster et son fascia, le fascia spermatique interne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "367",
+     "page": 396
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Ses éléments se réunissent à l'anneau inguinal profond.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "347",
+     "page": 376
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "deep-inguinal-ring"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il sort par l'anneau inguinal superficiel et descend dans le scrotum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    },
+    {
+     "type": "atlas",
+     "plate": "367",
+     "page": 396
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "superficial-inguinal-ring"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il finit au testicule et à l'épididyme.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "367",
+     "page": 396
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "testis",
+    "epididymis"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère testiculaire et artère du conduit déférent.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "367",
+     "page": 396
+    },
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "testicular-artery",
+    "artery-ductus-deferens"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "Plexus pampiniforme, tributaire de la veine testiculaire.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "367",
+     "page": 396
+    },
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "testicular-vein"
+   ]
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Les vaisseaux du testicule remontent le long des vaisseaux testiculaires.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "testicular-artery",
+    "preaortic-nodes"
+   ]
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Rameau génital du nerf génitofémoral.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "367",
+     "page": 396
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "genitofemoral-nerve"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "La cure de varicocèle expose à une lésion de l'artère testiculaire, à une hydrocèle et à une récidive ; la technique microchirurgicale les réduit.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12532185",
+     "doi": "10.1358/dot.2002.38.1.677133",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "testicular-artery",
+    "testicular-vein"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "testis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "367",
+      "page": 396
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "347",
+   "page": 376
+  },
+  {
+   "plate": "361",
+   "page": 390
+  },
+  {
+   "plate": "367",
+   "page": 396
+  },
+  {
+   "plate": "381",
+   "page": 410
+  },
+  {
+   "plate": "388",
+   "page": 417
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Aucun maillage retenu pour le modèle masculin."
+ ]
+}

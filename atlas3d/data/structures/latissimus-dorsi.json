@@ -1,0 +1,179 @@
+{
+ "id": "latissimus-dorsi",
+ "ta2": 2231,
+ "synonyms": [
+  "Grand dorsal"
+ ],
+ "description": [
+  {
+   "text": "Muscle large et superficiel du dos, dont le bord latéral limite en arrière le triangle de Petit.",
+   "targets": [
+    "external-oblique"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "168",
+     "page": 185
+    },
+    {
+     "type": "atlas",
+     "plate": "248",
+     "page": 272
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Processus épineux et crête iliaque par le fascia thoraco-lombaire ; digitations sur les dernières côtes.",
+   "targets": [
+    "thoracolumbar-fascia",
+    "hip-bone",
+    "rib-10",
+    "rib-11",
+    "rib-12"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "168",
+     "page": 185
+    },
+    {
+     "type": "atlas",
+     "plate": "248",
+     "page": 272
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Fibres montant en dehors vers l'aisselle.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "168",
+     "page": 185
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "serratus-posterior-inferior",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "168",
+      "page": 185
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "erector-spinae",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "168",
+      "page": 185
+     },
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "external-oblique",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "248",
+      "page": 272
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "hip-bone",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "168",
+      "page": 185
+     }
+    ],
+    "evidence": "image",
+    "note": "crête iliaque"
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "168",
+   "page": 185
+  },
+  {
+   "plate": "173",
+   "page": 190
+  },
+  {
+   "plate": "248",
+   "page": 272
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Latissimus dorsi muscle.r"
+    ],
+    "L": [
+     "Latissimus dorsi muscle.l"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à BodyParts3D : recalage nécessaire avant affichage."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "Absent de BodyParts3D.",
+  "Terminaison humérale non relevée : hors du champ des planches étudiées."
+ ]
+}

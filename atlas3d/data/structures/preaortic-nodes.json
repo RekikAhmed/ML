@@ -1,0 +1,152 @@
+{
+ "id": "preaortic-nodes",
+ "ta2": 5272,
+ "synonyms": [
+  "Nœuds préaortiques"
+ ],
+ "description": [
+  {
+   "text": "Nœuds placés à la face antérieure de l'aorte, le long de l'origine des artères digestives.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    },
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    },
+    {
+     "type": "atlas",
+     "plate": "386",
+     "page": 415
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "259",
+      "page": 283
+     },
+     {
+      "type": "atlas",
+      "plate": "296",
+      "page": 320
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "La planche y fait aboutir les lymphatiques du testicule, qui suivent les vaisseaux testiculaires.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "testis",
+    "testicular-artery"
+   ],
+   "sex": "male"
+  },
+  {
+   "text": "Reçoivent la lymphe des nœuds mésentériques inférieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "inferior-mesenteric-nodes"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Le curage lomboaortique expose à une ascite chyleuse et à une perte de l'éjaculation antégrade par lésion des fibres sympathiques.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8411415",
+     "read": "abstract",
+     "doi": "10.1016/s0022-5347(17)35797-x"
+    },
+    {
+     "type": "article",
+     "pmid": "2165181",
+     "read": "abstract",
+     "doi": "10.1016/s0022-5347(17)39434-x"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "nerve",
+  "variants"
+ ],
+ "plates": [
+  {
+   "plate": "259",
+   "page": 283
+  },
+  {
+   "plate": "296",
+   "page": 320
+  },
+  {
+   "plate": "386",
+   "page": 415
+  },
+  {
+   "plate": "388",
+   "page": 417
+  }
+ ],
+ "notes": [
+  "Les relais cœliaques, mésentériques supérieurs et inférieurs, regroupés sous le terme « viscéraux (préaortiques) » à la planche 259, ont leurs propres fiches.",
+  "Drainage du testicule : la planche 388 indique les nœuds préaortiques, alors que les séries de séminomes placent la première zone en para-aortique à gauche et en inter-aortico-cave à droite (PMID 39977396). Sources non départagées.",
+  "Le maillage zanatomy « Pre-aortic nodes » (x de −10 à −3 mm) est devant la veine cave et non devant l'aorte (x de −2 à 19 mm) : écarté.",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

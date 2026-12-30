@@ -1,0 +1,326 @@
+{
+ "id": "lumbar-sympathetic-trunk",
+ "ta2": null,
+ "synonyms": [
+  "Chaîne sympathique lombaire"
+ ],
+ "description": [
+  {
+   "text": "Portion lombaire du tronc sympathique, avec ses ganglions, au flanc des corps vertébraux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "inferior-vena-cava",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "vertebra-l2",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "vertebra-l3",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     },
+     {
+      "type": "article",
+      "pmid": "22983730",
+      "read": "abstract",
+      "doi": "10.1007/s00276-012-1015-y"
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "meshes": [],
+ "dimensions": [
+  {
+   "label": "Distance au bord médial du psoas en L2-L3",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22983730",
+     "read": "abstract",
+     "doi": "10.1007/s00276-012-1015-y"
+    }
+   ],
+   "value": 0.3,
+   "population": "54 cadavres"
+  },
+  {
+   "label": "Distance au bord médial du psoas en L4-L5",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22983730",
+     "read": "abstract",
+     "doi": "10.1007/s00276-012-1015-y"
+    }
+   ],
+   "value": 4.6,
+   "population": "54 cadavres"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Continue le tronc sympathique thoracique, à travers le diaphragme.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "diaphragm"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend sur le côté des corps vertébraux, en dedans du psoas ; à droite en arrière de la veine cave, à gauche à côté de l'aorte.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "psoas-major",
+    "inferior-vena-cava",
+    "abdominal-aorta"
+   ]
+  },
+  {
+   "text": "Entre dans l'espace rétropéritonéal au niveau du corps de L2 sur 70 côtés sur 112.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21138903",
+     "read": "abstract",
+     "doi": "10.1093/bja/aeq345"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "vertebra-l2"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se poursuit par le tronc sympathique sacral.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "392",
+     "page": 421
+    },
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Donne les nerfs splanchniques lombaires vers les plexus intermésentérique et hypogastrique supérieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "intermesenteric-plexus",
+    "superior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Le plus souvent trois ganglions ; L2 et L3 constants",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "40198225",
+     "read": "abstract",
+     "doi": "10.1002/ca.24280"
+    }
+   ],
+   "population": "50 côtés de fœtus"
+  },
+  {
+   "name": "Deux nerfs splanchniques lombaires infrarénaux de chaque côté, un troisième à gauche",
+   "frequency": "48 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29159805",
+     "read": "abstract",
+     "doi": "10.1111/joa.12721"
+    }
+   ],
+   "population": "26 cadavres"
+  },
+  {
+   "name": "Un troisième nerf splanchnique lombaire infrarénal à droite",
+   "frequency": "33 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29159805",
+     "read": "abstract",
+     "doi": "10.1111/joa.12721"
+    }
+   ],
+   "population": "26 cadavres"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Après curage post-chimiothérapie, éjaculation antégrade conservée chez 93,3 % des patients si les nerfs splanchniques lombaires sont préservés des deux côtés, 74,3 % d'un seul côté.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19191930",
+     "read": "abstract",
+     "doi": "10.1111/j.1442-2042.2009.02251.x"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male"
+  },
+  {
+   "text": "Presque tous les nerfs splanchniques infrarénaux (98 %) naissent du tronc au-dessus de l'artère mésentérique inférieure.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29159805",
+     "read": "abstract",
+     "doi": "10.1111/joa.12721"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "inferior-mesenteric-artery"
+   ]
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "ta2"
+ ],
+ "plates": [
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "297",
+   "page": 321
+  },
+  {
+   "plate": "319",
+   "page": 344
+  },
+  {
+   "plate": "330",
+   "page": 355
+  },
+  {
+   "plate": "392",
+   "page": 421
+  }
+ ],
+ "notes": [
+  "zanatomy : « Sympathetic trunk » s'arrête à la partie thoracique (z minimal 1133 mm), donc inutilisable ici.",
+  "La TA2 nomme le tronc sympathique entier et les ganglions lombaires, pas la portion lombaire seule.",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

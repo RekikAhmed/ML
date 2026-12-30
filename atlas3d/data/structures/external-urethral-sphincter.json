@@ -1,0 +1,288 @@
+{
+ "id": "external-urethral-sphincter",
+ "ta2": null,
+ "synonyms": [
+  "Sphincter strié de l'urètre",
+  "Rhabdosphincter"
+ ],
+ "description": [
+  {
+   "text": "Homme : manchon strié autour de l'urètre membraneux, qui remonte devant la prostate.",
+   "sex": "male",
+   "targets": [
+    "urethra-male",
+    "prostate"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "341",
+     "page": 370
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Femme : il comprend le compresseur de l'urètre et le sphincter urétro-vaginal.",
+   "sex": "female",
+   "targets": [
+    "urethra-female"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Chez la femme, ces faisceaux sont noyés dans la membrane du périnée.",
+   "sex": "female",
+   "targets": [
+    "perineal-membrane"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24877147",
+     "read": "abstract",
+     "doi": "10.1155/2014/906921"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerf pudendal ; le nerf dorsal du pénis innerve les muscles au-dessus de la membrane du périnée.",
+   "sex": "male",
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "391",
+     "page": 420
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Branches du nerf pudendal chez la femme.",
+   "sex": "female",
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12114890",
+     "read": "abstract",
+     "doi": "10.1067/mob.2002.124844"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Prostatectomie : chaque millimètre d'urètre membraneux en plus augmente les chances de continence (OR 1,09).",
+   "sex": "male",
+   "targets": [
+    "prostate"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27394644",
+     "read": "abstract",
+     "doi": "10.1016/j.eururo.2016.06.023"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Un urètre membraneux long en IRM est associé à une meilleure continence à 12 mois (RR 1,30).",
+   "sex": "male",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "40055093",
+     "read": "abstract",
+     "doi": "10.1016/j.euf.2025.02.002"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur de l'urètre membraneux en IRM, étendue des médianes entre études",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "40055093",
+     "read": "abstract",
+     "doi": "10.1016/j.euf.2025.02.002"
+    }
+   ],
+   "min": 10.4,
+   "max": 17.3,
+   "sex": "male",
+   "population": "Avant prostatectomie, 30 études"
+  }
+ ],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "vagina",
+    "sex": "female",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "prostate",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "341",
+      "page": 370
+     },
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "perineal-membrane",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "urethra-male",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "urethra-female",
+    "sex": "female",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "levator-ani",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "deep-transverse-perineal",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "337",
+   "page": 366
+  },
+  {
+   "plate": "341",
+   "page": 370
+  },
+  {
+   "plate": "342",
+   "page": 371
+  },
+  {
+   "plate": "363",
+   "page": 392
+  },
+  {
+   "plate": "391",
+   "page": 420
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "ta2",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Aucun maillage masculin ni féminin disponible dans les sources.",
+  "TA2 sépare le sphincter masculin (2421) et le féminin (2422) : pas d'identifiant commun.",
+  "Contradiction interne de l'atlas : la planche 362 nomme « sphincter externe de l'urètre » le muscle situé derrière le corps périnéal, nommé « sphincter externe de l'anus » sur le même dessin planche 363 (erreur de légende probable)."
+ ]
+}

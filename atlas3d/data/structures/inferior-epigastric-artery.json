@@ -1,0 +1,283 @@
+{
+ "id": "inferior-epigastric-artery",
+ "ta2": 4358,
+ "synonyms": [
+  "Artère épigastrique inférieure"
+ ],
+ "description": [
+  {
+   "text": "Artère de la face profonde de la paroi abdominale antérieure.",
+   "evidence": "image",
+   "targets": [
+    "rectus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    },
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de l'artère iliaque externe, juste au-dessus du ligament inguinal.",
+   "evidence": "image",
+   "targets": [
+    "external-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    },
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Passe en dedans de l'anneau inguinal profond, puis monte derrière le muscle droit de l'abdomen.",
+   "evidence": "image",
+   "targets": [
+    "deep-inguinal-ring",
+    "rectus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    },
+    {
+     "type": "atlas",
+     "plate": "347",
+     "page": 376
+    }
+   ]
+  },
+  {
+   "text": "Donne des branches pubienne et crémastérique ; la branche pubienne rejoint les vaisseaux obturateurs.",
+   "evidence": "label",
+   "targets": [
+    "obturator-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "347",
+     "page": 376
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "S'anastomose avec l'artère épigastrique supérieure dans la gaine du droit.",
+   "evidence": "image",
+   "targets": [
+    "rectus-sheath",
+    "rectus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Lésion rapportée dans 0,2 à 2 % des cas en cœlioscopie.",
+   "evidence": "text",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26188502",
+     "doi": "10.1007/s00276-015-1513-9",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "text": "Dans une série, l'artère n'était jamais à plus de 6 cm de la ligne médiane, à l'ombilic comme au niveau des épines iliaques.",
+   "evidence": "text",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16859464",
+     "doi": "10.1089/end.2006.20.498",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Distance à la ligne médiane, mi-hauteur inguinale",
+   "value": 51.7,
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26188502",
+     "doi": "10.1007/s00276-015-1513-9",
+     "read": "abstract"
+    }
+   ],
+   "sd": 9.3
+  },
+  {
+   "label": "Distance à la ligne médiane, niveau des épines iliaques antérosupérieures",
+   "value": 45.7,
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26188502",
+     "doi": "10.1007/s00276-015-1513-9",
+     "read": "abstract"
+    }
+   ],
+   "sd": 10.5
+  },
+  {
+   "label": "Distance à la ligne médiane, niveau de l'ombilic",
+   "value": 52.7,
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26188502",
+     "doi": "10.1007/s00276-015-1513-9",
+     "read": "abstract"
+    }
+   ],
+   "sd": 11.7
+  },
+  {
+   "label": "Distance à la ligne médiane, niveau de l'ombilic",
+   "value": 47.5,
+   "unit": "mm",
+   "side": "R",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16859464",
+     "doi": "10.1089/end.2006.20.498",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "label": "Distance à la ligne médiane, niveau des épines iliaques antérosupérieures",
+   "value": 48.0,
+   "unit": "mm",
+   "side": "R",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16859464",
+     "doi": "10.1089/end.2006.20.498",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "rectus-abdominis",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "249",
+      "page": 273
+     }
+    ]
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "deep-inguinal-ring",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "347",
+      "page": 376
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right inferior epigastric artery"
+    ],
+    "L": [
+     "left inferior epigastric artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "249",
+   "page": 273
+  },
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "347",
+   "page": 376
+  }
+ ],
+ "notes": [
+  "Distance de sécurité pour un trocart latéral au niveau de l'ombilic : 9 cm (PMID 26188502) contre 6 cm au plus pour l'artère elle-même (PMID 16859464). Non tranché.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

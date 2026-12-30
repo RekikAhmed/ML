@@ -1,0 +1,85 @@
+{
+ "id": "retroaortic-nodes",
+ "ta2": 5273,
+ "synonyms": [
+  "Nœuds rétro-aortiques",
+  "Nœuds postaortiques"
+ ],
+ "description": [
+  {
+   "text": "Nœuds situés en arrière de l'aorte abdominale.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30619877",
+     "read": "abstract",
+     "doi": "10.3389/fsurg.2018.00076"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Retro-aortic nodes"
+    ]
+   },
+   "note": "Boîte vérifiée : en arrière et dans l'axe de l'aorte (z de 1049 à 1162 mm)."
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Rarement inclus de façon systématique dans les curages pour cancer du rein gauche.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30619877",
+     "read": "abstract",
+     "doi": "10.3389/fsurg.2018.00076"
+    }
+   ],
+   "evidence": "text",
+   "side": "L"
+  }
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "relations"
+ ],
+ "plates": [],
+ "notes": [
+  "Groupe non légendé sur les planches consultées : la définition vient de la terminologie et de l'article cité.",
+  "Aucun maillage féminin disponible."
+ ]
+}

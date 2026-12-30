@@ -1,0 +1,284 @@
+{
+ "id": "coccyx",
+ "ta2": 1092,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Petit os sous l'apex du sacrum, avec cornes et processus transverses sur sa première pièce.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "154",
+     "page": 171
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Quatre segments dans 76 % des scanners d'une série.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23192732",
+     "read": "abstract",
+     "doi": "10.1007/s00586-012-2595-2"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [
+  {
+   "label": "Longueur courbe",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23192732",
+     "read": "abstract",
+     "doi": "10.1007/s00586-012-2595-2"
+    }
+   ],
+   "value": 44,
+   "sd": 8,
+   "sex": "male",
+   "population": "50 hommes, TDM"
+  },
+  {
+   "label": "Longueur courbe",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23192732",
+     "read": "abstract",
+     "doi": "10.1007/s00586-012-2595-2"
+    }
+   ],
+   "value": 40,
+   "sd": 8,
+   "sex": "female",
+   "population": "62 femmes, TDM"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Quatre segments",
+   "frequency": "76 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23192732",
+     "read": "abstract",
+     "doi": "10.1007/s00586-012-2595-2"
+    }
+   ],
+   "population": "112 adultes, TDM"
+  },
+  {
+   "name": "Trois segments",
+   "frequency": "65,8 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "43070109",
+     "read": "abstract",
+     "doi": "10.5603/fm.114333"
+    }
+   ],
+   "population": "Turquie, 225 adultes, TDM"
+  },
+  {
+   "name": "Fusion avec le sacrum",
+   "frequency": "57 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23192732",
+     "read": "abstract",
+     "doi": "10.1007/s00586-012-2595-2"
+    }
+   ],
+   "population": "112 adultes, TDM"
+  },
+  {
+   "name": "Fusion avec le sacrum",
+   "frequency": "20,0 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "43070109",
+     "read": "abstract",
+     "doi": "10.5603/fm.114333"
+    }
+   ],
+   "population": "Turquie, 225 adultes, TDM"
+  },
+  {
+   "name": "Fusion avec le sacrum chez la femme, croissante avec l'âge",
+   "frequency": "24 à 47 % (3e à 8e décennie)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21541925",
+     "read": "abstract",
+     "doi": "10.1002/ajpa.21518"
+    }
+   ],
+   "population": "Squelettes américains"
+  },
+  {
+   "name": "Épine osseuse coccygienne",
+   "frequency": "23 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23192732",
+     "read": "abstract",
+     "doi": "10.1007/s00586-012-2595-2"
+    }
+   ],
+   "population": "112 adultes, TDM"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "rectum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "levator-ani",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "sacrum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "154",
+      "page": 171
+     }
+    ],
+    "evidence": "label"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "external-anal-sphincter",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "373",
+      "page": 402
+     }
+    ],
+    "evidence": "label",
+    "note": "fixé par le ligament ano-coccygien"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "coccygeus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     },
+     {
+      "type": "atlas",
+      "plate": "340",
+      "page": 369
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "154",
+   "page": 171
+  },
+  {
+   "plate": "337",
+   "page": 366
+  },
+  {
+   "plate": "340",
+   "page": 369
+  },
+  {
+   "plate": "342",
+   "page": 371
+  },
+  {
+   "plate": "373",
+   "page": 402
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Coccyx"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à BodyParts3D : recalage nécessaire avant affichage."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Pelvis/VH_F_coccyx"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Contradiction entre séries TDM : quatre segments majoritaires (PMID 23192732) ou trois (PMID 43070109).",
+  "Absent comme objet séparé de BodyParts3D."
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "serratus-posterior-inferior",
+ "ta2": 2235,
+ "synonyms": [
+  "Dentelé postéro-inférieur"
+ ],
+ "description": [
+  {
+   "text": "Muscle mince, sous le grand dorsal et sur les érecteurs.",
+   "targets": [
+    "latissimus-dorsi",
+    "erector-spinae"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "168",
+     "page": 185
+    },
+    {
+     "type": "article",
+     "pmid": "37270753",
+     "read": "abstract",
+     "doi": "10.1007/s00276-023-03174-z"
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Processus épineux thoraciques bas et lombaires hauts, par le fascia thoraco-lombaire.",
+   "targets": [
+    "thoracolumbar-fascia"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "169",
+     "page": 186
+    },
+    {
+     "type": "article",
+     "pmid": "22630613",
+     "read": "abstract",
+     "doi": "10.1111/j.1469-7580.2012.01511.x"
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Fibres montant en dehors.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "169",
+     "page": 186
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Dernières côtes.",
+   "targets": [
+    "rib-10",
+    "rib-11",
+    "rib-12"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "169",
+     "page": 186
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "variants": [
+  {
+   "name": "Muscle à deux chefs avec faisceau vers la 8e côte, sans digitation sur la 12e",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37270753",
+     "read": "abstract",
+     "doi": "10.1007/s00276-023-03174-z"
+    }
+   ],
+   "population": "Cas isolé"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "erector-spinae",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "168",
+      "page": 185
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "latissimus-dorsi",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "168",
+      "page": 185
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "168",
+   "page": 185
+  },
+  {
+   "plate": "169",
+   "page": 186
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right serratus posterior inferior"
+    ],
+    "L": [
+     "left serratus posterior inferior"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage."
+ ]
+}

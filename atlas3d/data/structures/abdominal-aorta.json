@@ -1,0 +1,420 @@
+{
+ "id": "abdominal-aorta",
+ "ta2": 4205,
+ "synonyms": [
+  "Aorte abdominale"
+ ],
+ "description": [
+  {
+   "text": "Tronc artériel de la paroi abdominale postérieure, d'où partent les branches viscérales, les artères rénales et gonadiques et les artères lombaires.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Fait suite à l'aorte thoracique en passant derrière le ligament arqué médian du diaphragme.",
+   "evidence": "image",
+   "targets": [
+    "diaphragm"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "256",
+     "page": 280
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend devant les corps vertébraux, à gauche de la veine cave inférieure.",
+   "evidence": "image",
+   "targets": [
+    "inferior-vena-cava"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    },
+    {
+     "type": "atlas",
+     "plate": "347",
+     "page": 376
+    }
+   ]
+  },
+  {
+   "text": "Donne de haut en bas les artères phréniques inférieures, le tronc cœliaque, les artères surrénales moyennes, la mésentérique supérieure, les rénales, les gonadiques et la mésentérique inférieure ; les lombaires partent en arrière.",
+   "evidence": "image",
+   "targets": [
+    "inferior-phrenic-artery",
+    "coeliac-trunk",
+    "middle-suprarenal-artery",
+    "superior-mesenteric-artery",
+    "renal-artery",
+    "testicular-artery",
+    "ovarian-artery",
+    "inferior-mesenteric-artery",
+    "lumbar-arteries"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se divise en artères iliaques communes droite et gauche ; l'artère sacrale médiane naît à la bifurcation.",
+   "evidence": "image",
+   "targets": [
+    "common-iliac-artery",
+    "median-sacral-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "L'aorte infrarénale est le siège le plus fréquent des anévrismes ; un diamètre de plus de 3 cm y est considéré comme anévrismal.",
+   "evidence": "text",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "14872146",
+     "doi": "10.1111/j.1524-6175.2004.02838.x",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "text": "La bifurcation se projette à une médiane de 8 mm sous l'ombilic, avec une forte dispersion : l'ombilic n'est pas un repère fiable pour l'accès cœlioscopique.",
+   "evidence": "text",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16859464",
+     "doi": "10.1089/end.2006.20.498",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Diamètre infrarénal moyen (échographie, IC 95 % 19,4-20,8)",
+   "value": 20.1,
+   "unit": "mm",
+   "sex": "male",
+   "population": "population générale, méta-analyse",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35483578",
+     "doi": "10.1016/j.ejvs.2022.04.014",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "label": "Diamètre infrarénal moyen (échographie, IC 95 % 16,5-19,1)",
+   "value": 17.8,
+   "unit": "mm",
+   "sex": "female",
+   "population": "population générale, méta-analyse",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35483578",
+     "doi": "10.1016/j.ejvs.2022.04.014",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "label": "Diamètre suprarénal, niveau T12 (TDM)",
+   "value": 19.0,
+   "unit": "mm",
+   "sex": "male",
+   "population": "Inde, 142 patients",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24625941",
+     "doi": "10.4103/0022-3859.128813",
+     "read": "abstract"
+    }
+   ],
+   "sd": 2.3
+  },
+  {
+   "label": "Diamètre suprarénal, niveau T12 (TDM)",
+   "value": 17.1,
+   "unit": "mm",
+   "sex": "female",
+   "population": "Inde, 142 patients",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24625941",
+     "doi": "10.4103/0022-3859.128813",
+     "read": "abstract"
+    }
+   ],
+   "sd": 2.3
+  },
+  {
+   "label": "Diamètre infrarénal, niveau L3 (TDM)",
+   "value": 13.8,
+   "unit": "mm",
+   "sex": "male",
+   "population": "Inde, 142 patients",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24625941",
+     "doi": "10.4103/0022-3859.128813",
+     "read": "abstract"
+    }
+   ],
+   "sd": 1.9
+  },
+  {
+   "label": "Diamètre infrarénal, niveau L3 (TDM)",
+   "value": 12.0,
+   "unit": "mm",
+   "sex": "female",
+   "population": "Inde, 142 patients",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24625941",
+     "doi": "10.4103/0022-3859.128813",
+     "read": "abstract"
+    }
+   ],
+   "sd": 1.6
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "renal-vein",
+    "side": "L",
+    "evidence": "image",
+    "note": "la veine rénale gauche croise la face antérieure",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   },
+   {
+    "target": "superior-mesenteric-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "287",
+      "page": 311
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   },
+   {
+    "target": "superior-hypogastric-plexus",
+    "evidence": "image",
+    "note": "au niveau de la bifurcation",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "347",
+      "page": 376
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "vertebra-l2",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   },
+   {
+    "target": "vertebra-l3",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "347",
+      "page": 376
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "inferior-vena-cava",
+    "side": "R",
+    "evidence": "image",
+    "note": "à droite de l'aorte",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     },
+     {
+      "type": "atlas",
+      "plate": "347",
+      "page": 376
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Bifurcation haute, en regard du disque L3-L4",
+   "frequency": "10 %",
+   "population": "20 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35835568",
+     "doi": "10.14444/8298",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "abdominal aorta"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Blood_Vasculature/VH_F_descending_aorta_b"
+    ]
+   },
+   "note": "z 166 à 384 mm : le segment inclut le bas de l'aorte thoracique."
+  }
+ ],
+ "undocumented": [],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "256",
+   "page": 280
+  },
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "287",
+   "page": 311
+  },
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "316",
+   "page": 341
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "347",
+   "page": 376
+  }
+ ],
+ "notes": [
+  "Diamètre infrarénal : 20,1 mm (homme, PMID 35483578) contre 13,8 mm (PMID 24625941, patients indiens, L3) ; méthodes et populations différentes, les deux valeurs sont gardées."
+ ]
+}

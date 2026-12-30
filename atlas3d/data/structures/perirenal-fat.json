@@ -1,0 +1,164 @@
+{
+ "id": "perirenal-fat",
+ "ta2": 3816,
+ "synonyms": [
+  "capsule adipeuse du rein",
+  "graisse périnéphrique"
+ ],
+ "description": [
+  {
+   "text": "Graisse située entre la capsule fibreuse du rein et les deux feuillets du fascia rénal ; elle entoure aussi la surrénale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "kidney",
+    "renal-fascia-anterior",
+    "renal-fascia-posterior",
+    "adrenal-gland"
+   ]
+  },
+  {
+   "text": "L'espace a une forme de cône ; il est cloisonné par des septums fibreux et parcouru par un réseau de vaisseaux sanguins et lymphatiques.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "9376088",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [
+  {
+   "text": "Elle entoure le rein et se prolonge dans le sinus rénal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    },
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "kidney"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "À droite, l'espace communique en haut avec l'espace rétropéritonéal sous-diaphragmatique, au niveau de l'aire nue du foie.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22650030",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "side": "R",
+   "targets": [
+    "liver"
+   ]
+  },
+  {
+   "text": "En bas, il est fermé près de la fosse iliaque dans environ trois quarts des cas ; sinon il s'ouvre vers le pelvis et la région inguinale.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25039137",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Une tumeur, une infection ou un épanchement peut gagner ou quitter cet espace par les septums et les plans du fascia rénal.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "9376088",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "renal-fascia-anterior",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "renal-fascia-posterior",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "311",
+   "page": 336
+  },
+  {
+   "plate": "317",
+   "page": 342
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "origin",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "Aucun maillage retenu pour le modèle masculin ni pour le modèle féminin."
+ ]
+}

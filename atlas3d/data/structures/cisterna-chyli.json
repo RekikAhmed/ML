@@ -1,0 +1,339 @@
+{
+ "id": "cisterna-chyli",
+ "ta2": 5145,
+ "synonyms": [
+  "Citerne de Pecquet"
+ ],
+ "description": [
+  {
+   "text": "Dilatation d'où part le conduit thoracique ; elle reçoit les troncs lombaires droit et gauche et un tronc intestinal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    },
+    {
+     "type": "atlas",
+     "plate": "295",
+     "page": 319
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "renal-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "vertebra-l1",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "259",
+      "page": 283
+     },
+     {
+      "type": "article",
+      "pmid": "17415746",
+      "read": "abstract",
+      "doi": "10.1002/ca.20485"
+     }
+    ],
+    "evidence": "image",
+    "note": "Niveau le plus fréquent L1-L2, variable."
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "259",
+      "page": 283
+     },
+     {
+      "type": "atlas",
+      "plate": "295",
+      "page": 319
+     },
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     }
+    ],
+    "evidence": "image",
+    "note": "Aorte à gauche de la citerne."
+   }
+  ],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [
+  {
+   "label": "Diamètre maximal (étendue de la revue)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36206050",
+     "read": "abstract",
+     "doi": "10.1152/ajpheart.00375.2022"
+    }
+   ],
+   "min": 2,
+   "max": 32,
+   "population": "revue systématique, toutes méthodes"
+  },
+  {
+   "label": "Longueur (étendue de la revue)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36206050",
+     "read": "abstract",
+     "doi": "10.1152/ajpheart.00375.2022"
+    }
+   ],
+   "min": 13,
+   "max": 80,
+   "population": "revue systématique, toutes méthodes"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Confluence des troncs lombaires droit et gauche et du tronc intestinal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    },
+    {
+     "type": "atlas",
+     "plate": "295",
+     "page": 319
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Située à droite de l'aorte, devant les premières vertèbres lombaires, près du pilier droit du diaphragme.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    },
+    {
+     "type": "atlas",
+     "plate": "295",
+     "page": 319
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "abdominal-aorta",
+    "diaphragm"
+   ]
+  },
+  {
+   "text": "Position rétrocrurale, à droite de l'aorte dans 75 % des dissections.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17415746",
+     "read": "abstract",
+     "doi": "10.1002/ca.20485"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se continue vers le haut par le conduit thoracique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    },
+    {
+     "type": "atlas",
+     "plate": "295",
+     "page": 319
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Reçoit la lymphe des nœuds lombaires par les troncs lombaires, et celle des viscères digestifs par le tronc intestinal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    },
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Citerne présente à la dissection",
+   "frequency": "83,3 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17415746",
+     "read": "abstract",
+     "doi": "10.1002/ca.20485"
+    }
+   ],
+   "population": "120 cadavres"
+  },
+  {
+   "name": "Type I : union du tronc lombaire gauche et du tronc intestinal",
+   "frequency": "45 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17415746",
+     "read": "abstract",
+     "doi": "10.1002/ca.20485"
+    }
+   ],
+   "population": "120 cadavres"
+  },
+  {
+   "name": "Niveau L1-L2 (T12-L1 : 21 %)",
+   "frequency": "63 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17415746",
+     "read": "abstract",
+     "doi": "10.1002/ca.20485"
+    }
+   ],
+   "population": "120 cadavres"
+  },
+  {
+   "name": "Citerne visible en IRM",
+   "frequency": "15 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15143230",
+     "read": "abstract",
+     "doi": "10.1148/rg.243035086"
+    }
+   ],
+   "population": "200 examens"
+  },
+  {
+   "name": "Taux de détection selon la méthode",
+   "frequency": "1,7 à 98 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36206050",
+     "read": "abstract",
+     "doi": "10.1152/ajpheart.00375.2022"
+    }
+   ],
+   "population": "revue systématique"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Peut être blessée pendant la chirurgie rétropéritonéale : la repérer à droite de l'aorte, en arrière du pilier.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17415746",
+     "read": "abstract",
+     "doi": "10.1002/ca.20485"
+    },
+    {
+     "type": "article",
+     "pmid": "36206050",
+     "read": "abstract",
+     "doi": "10.1152/ajpheart.00375.2022"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Ascite chyleuse possible après curage rétropéritonéal ; la résection de la veine cave inférieure semble exposer davantage.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8411415",
+     "read": "abstract",
+     "doi": "10.1016/s0022-5347(17)35797-x"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "notApplicable": [],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "nerve"
+ ],
+ "plates": [
+  {
+   "plate": "259",
+   "page": 283
+  },
+  {
+   "plate": "295",
+   "page": 319
+  },
+  {
+   "plate": "297",
+   "page": 321
+  },
+  {
+   "plate": "318",
+   "page": 343
+  }
+ ],
+ "notes": [
+  "Fréquence et niveau varient beaucoup selon la méthode (dissection, IRM, scanner) ; structure inconstante à afficher avec avertissement.",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

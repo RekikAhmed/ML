@@ -1,0 +1,171 @@
+{
+ "id": "superior-vesical-arteries",
+ "ta2": 4320,
+ "synonyms": [
+  "Artères vésicales supérieures"
+ ],
+ "description": [
+  {
+   "text": "Artères de la partie supérieure de la vessie.",
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naissent de la partie perméable de l'artère ombilicale.",
+   "evidence": "label",
+   "targets": [
+    "umbilical-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Donnent un rameau à l'uretère terminal.",
+   "evidence": "label",
+   "targets": [
+    "ureter"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se ramifient sur la vessie.",
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Une ligature non sélective des vaisseaux du pédicule peut dévasculariser la vessie.",
+   "evidence": "text",
+   "targets": [
+    "urinary-bladder"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28229186",
+     "doi": "10.1007/s00276-017-1828-9",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "urinary-bladder",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     },
+     {
+      "type": "atlas",
+      "plate": "383",
+      "page": 412
+     }
+    ]
+   }
+  ],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "316",
+   "page": 341
+  },
+  {
+   "plate": "380",
+   "page": 409
+  },
+  {
+   "plate": "382",
+   "page": 411
+  },
+  {
+   "plate": "383",
+   "page": 412
+  }
+ ],
+ "notes": [
+  "Aucun maillage masculin exploitable dans bp3d ni zanatomy.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

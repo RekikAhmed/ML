@@ -1,0 +1,134 @@
+{
+ "id": "bladder-trigone",
+ "ta2": 3421,
+ "synonyms": [
+  "trigone vésical"
+ ],
+ "description": [
+  {
+   "text": "Zone triangulaire du fond de la vessie, entre les deux orifices des uretères et le col vésical.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "350",
+     "page": 379
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder",
+    "ureter"
+   ]
+  },
+  {
+   "text": "Un pli relie les deux orifices urétériques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "350",
+     "page": 379
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "ureter"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Les vaisseaux du trigone et de la partie dorsale de la vessie forment un groupe distinct, vers les nœuds iliaques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "internal-iliac-nodes"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "prostate",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image",
+    "sex": "male"
+   },
+   {
+    "target": "urethra-female",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "318",
+   "page": 343
+  },
+  {
+   "plate": "350",
+   "page": 379
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Urinary_Bladder/VH_F_trigone_of_urinary_bladder"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "HuBMAP possède aussi un trigone masculin (VH_M_Urinary_Bladder/VH_M_trigone_of_urinary_bladder), non retenu car les consignes limitent hubmap_m à la prostate et aux calices.",
+  "Aucun maillage retenu pour le modèle masculin."
+ ]
+}

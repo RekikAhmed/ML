@@ -1,0 +1,294 @@
+{
+ "id": "ascending-lumbar-vein",
+ "ta2": null,
+ "synonyms": [
+  "Veine lombaire ascendante"
+ ],
+ "description": [
+  {
+   "text": "Veine verticale qui relie les veines lombaires entre elles.",
+   "evidence": "image",
+   "targets": [
+    "lumbar-veins"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Commence dans la région de la veine iliaque commune.",
+   "evidence": "image",
+   "targets": [
+    "common-iliac-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "article",
+     "pmid": "42415736",
+     "doi": "10.1590/1677-5449.202501552",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Monte à côté des corps vertébraux, en dedans du muscle grand psoas.",
+   "evidence": "image",
+   "targets": [
+    "psoas-major"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "article",
+     "pmid": "42415736",
+     "doi": "10.1590/1677-5449.202501552",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Reçoit les veines lombaires et communique avec la deuxième veine lombaire gauche, reliée à la veine rénale gauche.",
+   "side": "L",
+   "evidence": "label",
+   "targets": [
+    "lumbar-veins",
+    "renal-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  },
+  {
+   "text": "Monte le long du rachis lombaire en réunissant les veines lombaires.",
+   "evidence": "image",
+   "targets": [
+    "lumbar-veins"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Risque d'avulsion à gauche en abord rachidien antérieur, surtout si la veine s'abouche à moins de 3 cm de la fin de la veine iliaque commune.",
+   "side": "L",
+   "evidence": "text",
+   "targets": [
+    "common-iliac-vein"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17226821",
+     "doi": "10.1002/ca.20457",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Diamètre moyen",
+   "value": 2.75,
+   "unit": "mm",
+   "side": "R",
+   "population": "15 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42415736",
+     "doi": "10.1590/1677-5449.202501552",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "label": "Diamètre moyen",
+   "value": 3.65,
+   "unit": "mm",
+   "side": "L",
+   "population": "15 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42415736",
+     "doi": "10.1590/1677-5449.202501552",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "common-iliac-vein",
+    "evidence": "text",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "42415736",
+      "doi": "10.1590/1677-5449.202501552",
+      "read": "abstract"
+     }
+    ]
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "vertebra-l4",
+    "evidence": "text",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "42415736",
+      "doi": "10.1590/1677-5449.202501552",
+      "read": "abstract"
+     }
+    ]
+   }
+  ],
+  "lateral": [
+   {
+    "target": "psoas-major",
+    "evidence": "text",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "42415736",
+      "doi": "10.1590/1677-5449.202501552",
+      "read": "abstract"
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Pas de prolongement au-delà de L4",
+   "frequency": "40 %",
+   "population": "15 cadavres, 30 dissections",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42415736",
+     "doi": "10.1590/1677-5449.202501552",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Variation de la veine lombaire ascendante",
+   "frequency": "34 %",
+   "population": "100 côtés",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22041664",
+     "doi": "10.1016/j.aanat.2011.09.004",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Tronc commun avec la veine iliolombaire",
+   "frequency": "15 %",
+   "population": "100 côtés",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22041664",
+     "doi": "10.1016/j.aanat.2011.09.004",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Abouchement dans la veine iliaque commune",
+   "frequency": "75,9 %",
+   "population": "116 pièces, avec la veine iliolombaire",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22228210",
+     "doi": "10.1097/BSD.0b013e31823c0fa0",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Right ascending lumbar vein"
+    ],
+    "L": [
+     "Left ascending lumbar vein"
+    ]
+   },
+   "note": "bp3d : côtés inversés (« left » en x -28 à -7, « right » en x 12 à 25), non utilisé. zanatomy : l'objet droit s'étend jusqu'à x +24 et croise la ligne médiane."
+  }
+ ],
+ "undocumented": [
+  "ta2"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "310",
+   "page": 335
+  }
+ ],
+ "notes": [
+  "TA2 distingue droite et gauche, pas d'identifiant commun.",
+  "Tronc commun avec la veine iliolombaire : 15 % (PMID 22041664) ou plus de la moitié des pièces (PMID 22228210). Non tranché.",
+  "Les veines azygos et hémiazygos ne sont pas au registre.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "id": "iliolumbar-artery",
+ "ta2": 4304,
+ "synonyms": [
+  "Artère ilio-lombaire"
+ ],
+ "description": [
+  {
+   "text": "Branche pariétale qui remonte vers la fosse iliaque et la région lombaire.",
+   "evidence": "image",
+   "targets": [
+    "iliacus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de l'artère iliaque interne ou de sa division postérieure.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    },
+    {
+     "type": "article",
+     "pmid": "23634388",
+     "doi": "10.7860/JCDR/2013/4763.2789",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Remonte vers la fosse iliaque en passant derrière le muscle grand psoas.",
+   "evidence": "image",
+   "targets": [
+    "psoas-major"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se divise en branches iliaque et lombaire.",
+   "evidence": "text",
+   "targets": [
+    "iliacus",
+    "psoas-major"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30315350",
+     "doi": "10.1007/s00276-018-2111-4",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "23634388",
+     "doi": "10.7860/JCDR/2013/4763.2789",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [
+  {
+   "label": "Diamètre à l'origine",
+   "value": 3.5,
+   "unit": "mm",
+   "population": "20 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23634388",
+     "doi": "10.7860/JCDR/2013/4763.2789",
+     "read": "abstract"
+    }
+   ],
+   "sd": 0.5
+  },
+  {
+   "label": "Longueur avant division",
+   "value": 12.2,
+   "unit": "mm",
+   "population": "20 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23634388",
+     "doi": "10.7860/JCDR/2013/4763.2789",
+     "read": "abstract"
+    }
+   ],
+   "sd": 5.5
+  },
+  {
+   "label": "Diamètre au bord latéral du psoas",
+   "value": 2.0,
+   "unit": "mm",
+   "population": "27 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "10399209",
+     "doi": "10.1007/s00276-999-0103-0",
+     "read": "abstract"
+    }
+   ],
+   "sd": 0.4
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "obturator-nerve",
+    "evidence": "text",
+    "note": "rapport constant dans cette série, variable dans PMID 23634388",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "30315350",
+      "doi": "10.1007/s00276-018-2111-4",
+      "read": "abstract"
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "lumbosacral-trunk",
+    "evidence": "text",
+    "note": "rapport constant dans cette série, variable dans PMID 23634388",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "30315350",
+      "doi": "10.1007/s00276-018-2111-4",
+      "read": "abstract"
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Origine sur le tronc de l'artère iliaque interne",
+   "frequency": "61,76 %",
+   "population": "34 hémipelvis",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30315350",
+     "doi": "10.1007/s00276-018-2111-4",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Origine sur la division postérieure",
+   "frequency": "38,23 %",
+   "population": "34 hémipelvis",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30315350",
+     "doi": "10.1007/s00276-018-2111-4",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Artère en avant du tronc lombosacré",
+   "frequency": "30 %",
+   "population": "20 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23634388",
+     "doi": "10.7860/JCDR/2013/4763.2789",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Artère en arrière du tronc lombosacré",
+   "frequency": "54 %",
+   "population": "20 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23634388",
+     "doi": "10.7860/JCDR/2013/4763.2789",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Iliolumbar artery.r"
+    ],
+    "L": [
+     "Iliolumbar artery.l"
+    ]
+   },
+   "note": "Tronc seul (z 937 à 964)."
+  }
+ ],
+ "undocumented": [
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "382",
+   "page": 411
+  }
+ ],
+ "notes": [
+  "Rapport avec le tronc lombosacré : constant en avant (PMID 30315350) ou variable, surtout en arrière (PMID 23634388). Non tranché.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

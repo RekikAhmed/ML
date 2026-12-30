@@ -1,0 +1,246 @@
+{
+ "id": "renal-fascia-posterior",
+ "ta2": 3821,
+ "synonyms": [
+  "fascia de Zuckerkandl",
+  "feuillet rétrorénal"
+ ],
+ "description": [
+  {
+   "text": "Feuillet conjonctif placé derrière la graisse périrénale, devant la graisse pararénale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "perirenal-fat",
+    "pararenal-fat"
+   ]
+  },
+  {
+   "text": "Son nom d'auteur est Zuckerkandl, qui l'a décrit en 1883.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "2682777",
+     "doi": "10.1148/radiology.173.3.2682777",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "En dedans, au niveau du hile, il s'insère sur le fascia du carré des lombes, le long de son bord latéral.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "2322878",
+     "doi": "10.1016/0899-7071(90)90112-o",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "quadratus-lumborum"
+   ]
+  },
+  {
+   "text": "Plus haut, l'insertion médiale est plus latérale, sur le fascia diaphragmatique ; plus bas, elle est plus médiale, sur la face antérieure du carré des lombes.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "2322878",
+     "doi": "10.1016/0899-7071(90)90112-o",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "diaphragm",
+    "quadratus-lumborum"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il passe derrière le rein puis se dirige en dehors, où il rejoint le feuillet antérieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    },
+    {
+     "type": "article",
+     "pmid": "42462154",
+     "doi": "10.1590/S1677-5538.IBJU.2026.9913",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "kidney",
+    "renal-fascia-anterior"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "En haut, il fusionne avec le fascia sous-diaphragmatique.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22650030",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "23016411",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "diaphragm"
+   ]
+  },
+  {
+   "text": "En bas, il rejoint le feuillet antérieur près de la fosse iliaque dans environ trois quarts des cas.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25039137",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "renal-fascia-anterior"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Absence de fusion inférieure avec le feuillet antérieur",
+   "frequency": "28 % à gauche, 24 % à droite",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25039137",
+     "read": "abstract"
+    }
+   ],
+   "population": "82 patients avec pancréatite aiguë, scanner"
+  }
+ ],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "perirenal-fat",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "kidney",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "pararenal-fat",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "quadratus-lumborum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "transversalis-fascia",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "317",
+   "page": 342
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "Nom : l'atlas emploie « Gérota » pour les deux feuillets (planche 317) ; voir la fiche du feuillet antérieur.",
+  "Fusion supérieure des deux feuillets : sources contradictoires (PMID 42462154 et 22650030).",
+  "Aucun maillage retenu pour le modèle masculin ni pour le modèle féminin."
+ ]
+}

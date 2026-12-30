@@ -1,0 +1,563 @@
+{
+ "id": "spleen",
+ "ta2": 5159,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Organe de l'hypochondre gauche, sous le diaphragme ; faces diaphragmatique, gastrique, rénale et colique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "282",
+     "page": 306
+    }
+   ],
+   "targets": [
+    "diaphragm",
+    "stomach",
+    "kidney",
+    "transverse-colon"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Ligaments gastro-splénique (vaisseaux gastriques courts) et spléno-rénal (vaisseaux spléniques, queue du pancréas).",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "264",
+     "page": 288
+    },
+    {
+     "type": "atlas",
+     "plate": "282",
+     "page": 306
+    }
+   ],
+   "targets": [
+    "splenic-artery",
+    "splenic-vein",
+    "pancreas"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36742195",
+     "doi": "10.3892/mi.2023.67",
+     "read": "abstract"
+    }
+   ],
+   "value": 106.8,
+   "sd": 12.8,
+   "population": "300 sujets sains, Irak"
+  },
+  {
+   "label": "Largeur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36742195",
+     "doi": "10.3892/mi.2023.67",
+     "read": "abstract"
+    }
+   ],
+   "value": 73,
+   "sd": 9,
+   "population": "300 sujets sains, Irak"
+  },
+  {
+   "label": "Épaisseur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36742195",
+     "doi": "10.3892/mi.2023.67",
+     "read": "abstract"
+    }
+   ],
+   "value": 41,
+   "sd": 5.8,
+   "population": "300 sujets sains, Irak"
+  },
+  {
+   "label": "Volume",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36742195",
+     "doi": "10.3892/mi.2023.67",
+     "read": "abstract"
+    }
+   ],
+   "value": 174.4,
+   "sd": 52.4,
+   "population": "300 sujets sains, Irak"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "34863114",
+     "doi": "10.1186/s12880-021-00719-9",
+     "read": "abstract"
+    }
+   ],
+   "value": 106.4,
+   "population": "Éthiopie, série de 708 adultes",
+   "sex": "male"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "34863114",
+     "doi": "10.1186/s12880-021-00719-9",
+     "read": "abstract"
+    }
+   ],
+   "value": 97.5,
+   "population": "Éthiopie, série de 708 adultes",
+   "sex": "female"
+  },
+  {
+   "label": "Volume",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "34863114",
+     "doi": "10.1186/s12880-021-00719-9",
+     "read": "abstract"
+    }
+   ],
+   "value": 119.81,
+   "population": "Éthiopie, série de 708 adultes",
+   "sex": "male"
+  },
+  {
+   "label": "Volume",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "34863114",
+     "doi": "10.1186/s12880-021-00719-9",
+     "read": "abstract"
+    }
+   ],
+   "value": 96.5,
+   "population": "Éthiopie, série de 708 adultes",
+   "sex": "female"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "diaphragm",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "282",
+      "page": 306
+     }
+    ]
+   }
+  ],
+  "inferior": [
+   {
+    "target": "transverse-colon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     },
+     {
+      "type": "atlas",
+      "plate": "282",
+      "page": 306
+     }
+    ],
+    "note": "angle colique gauche"
+   }
+  ],
+  "medial": [
+   {
+    "target": "stomach",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "282",
+      "page": 306
+     }
+    ]
+   },
+   {
+    "target": "kidney",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "282",
+      "page": 306
+     },
+     {
+      "type": "atlas",
+      "plate": "327",
+      "page": 352
+     }
+    ]
+   },
+   {
+    "target": "adrenal-gland",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "282",
+      "page": 306
+     }
+    ]
+   },
+   {
+    "target": "pancreas",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     },
+     {
+      "type": "atlas",
+      "plate": "282",
+      "page": 306
+     }
+    ],
+    "note": "queue, au hile"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "diaphragm",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "282",
+      "page": 306
+     }
+    ]
+   }
+  ]
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Artère splénique, par le ligament spléno-rénal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "282",
+     "page": 306
+    },
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    }
+   ],
+   "targets": [
+    "splenic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veine splénique, vers la veine porte.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "282",
+     "page": 306
+    },
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    }
+   ],
+   "targets": [
+    "splenic-vein",
+    "portal-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds spléniques, puis cœliaques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "293",
+     "page": 317
+    },
+    {
+     "type": "atlas",
+     "plate": "294",
+     "page": 318
+    }
+   ],
+   "targets": [
+    "coeliac-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Rate accessoire",
+   "frequency": "14,5 % (IC 95 % 12,4–16,7)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28716661",
+     "doi": "10.1016/j.ijsu.2017.07.045",
+     "read": "abstract"
+    }
+   ],
+   "population": "Méta-analyse, 22 487 sujets"
+  },
+  {
+   "name": "Siège de la rate accessoire : hile splénique",
+   "frequency": "62,1 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28716661",
+     "doi": "10.1016/j.ijsu.2017.07.045",
+     "read": "abstract"
+    }
+   ],
+   "population": "Méta-analyse"
+  },
+  {
+   "name": "Longueur supérieure à 12 cm chez la femme saine",
+   "frequency": "6 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26509293",
+     "doi": "10.1148/radiol.2015150887",
+     "read": "abstract"
+    }
+   ],
+   "population": "1 230 donneurs, Allemagne"
+  },
+  {
+   "name": "Longueur supérieure à 12 cm chez l'homme sain",
+   "frequency": "26 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26509293",
+     "doi": "10.1148/radiol.2015150887",
+     "read": "abstract"
+    }
+   ],
+   "population": "1 230 donneurs, Allemagne"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Plaie pendant une néphrectomie gauche : 4 à 13 % dans une revue ; plus fréquente par voie transpéritonéale, en cas de cancer, de chirurgie antérieure, d'âge avancé ou d'obésité.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12510965",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney"
+   ],
+   "side": "L",
+   "evidence": "text"
+  },
+  {
+   "text": "Autres séries : 4,3 % (18 sur 418) et 4,2 % avec 2,1 % de splénectomies.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7490874",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "26279719",
+     "doi": "10.5489/cuaj.2732",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney"
+   ],
+   "side": "L",
+   "evidence": "text"
+  },
+  {
+   "text": "Splénectomie dans 5,13 % de 234 néphrectomies gauches, toujours lors de la mobilisation du côlon ou d'une adhérence.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21701137",
+     "doi": "10.1159/000326761",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney",
+    "descending-colon"
+   ],
+   "side": "L",
+   "evidence": "text"
+  },
+  {
+   "text": "Taux abaissé de 13,2 à 2,6 % dans une série et de 8 à 1,3 % dans une autre après changement de technique, dont le décollement colo-épiploïque.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11598444",
+     "doi": "10.1159/000050986",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "11880070",
+     "doi": "10.1016/s0090-4295(01)01549-7",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "greater-omentum"
+   ],
+   "side": "L",
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "264",
+   "page": 288
+  },
+  {
+   "plate": "265",
+   "page": 289
+  },
+  {
+   "plate": "267",
+   "page": 291
+  },
+  {
+   "plate": "281",
+   "page": 305
+  },
+  {
+   "plate": "282",
+   "page": 306
+  },
+  {
+   "plate": "283",
+   "page": 307
+  },
+  {
+   "plate": "289",
+   "page": 313
+  },
+  {
+   "plate": "293",
+   "page": 317
+  },
+  {
+   "plate": "294",
+   "page": 318
+  },
+  {
+   "plate": "327",
+   "page": 352
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "spleen"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Spleen/VH_F_diaphragmatic_surface_of_spleen",
+     "VH_F_Spleen/VH_F_gastric_surface_of_spleen",
+     "VH_F_Spleen/VH_F_colic_surface_of_spleen",
+     "VH_F_Spleen/VH_F_renal_surface_of_spleen",
+     "VH_F_Spleen/VH_F_hilum_of_spleen"
+    ]
+   },
+   "note": "Organe découpé en faces : à assembler."
+  }
+ ],
+ "undocumented": [
+  "nerve"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Dimensions variables selon la population, le sexe et la taille : valeurs données par série.",
+  "Innervation : non relevée sur les planches étudiées."
+ ]
+}

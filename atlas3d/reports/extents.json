@@ -1,0 +1,7431 @@
+[
+{
+"id": "abdominal-aorta",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 188.7,
+"width": 30.9,
+"thickness": 19.0,
+"height": 187.2,
+"volume": 38.9,
+"shell": false,
+"area": 9975.0,
+"lo": [
+-0.9,
+-132.8,
+948.8
+],
+"hi": [
+20.0,
+-82.5,
+1135.9
+]
+},
+{
+"id": "abdominal-aorta",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 224.4,
+"width": 25.8,
+"thickness": 24.9,
+"height": 218.5,
+"volume": null,
+"shell": false,
+"area": 13394.0,
+"lo": [
+-6.5,
+48.3,
+166.0
+],
+"hi": [
+36.3,
+117.4,
+384.4
+]
+},
+{
+"id": "abdominal-oesophagus",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 275.5,
+"width": 49.6,
+"thickness": 22.0,
+"height": 274.4,
+"volume": 38.0,
+"shell": false,
+"area": 12644.0,
+"lo": [
+-8.8,
+-124.3,
+1116.1
+],
+"hi": [
+23.5,
+-66.4,
+1390.4
+]
+},
+{
+"id": "adrenal-gland",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 43.2,
+"width": 33.7,
+"thickness": 15.8,
+"height": 42.3,
+"volume": 5.6,
+"shell": false,
+"area": 2266.0,
+"lo": [
+-62.5,
+-102.3,
+1045.6
+],
+"hi": [
+-30.7,
+-75.2,
+1087.7
+]
+},
+{
+"id": "adrenal-gland",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 52.7,
+"width": 38.8,
+"thickness": 17.7,
+"height": 44.9,
+"volume": 9.9,
+"shell": false,
+"area": 3109.0,
+"lo": [
+27.4,
+-83.3,
+1063.5
+],
+"hi": [
+75.4,
+-63.2,
+1108.2
+]
+},
+{
+"id": "appendix",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 77.2,
+"width": 18.7,
+"thickness": 17.5,
+"height": 18.1,
+"volume": 4.7,
+"shell": false,
+"area": 2322.0,
+"lo": [
+-88.4,
+-120.7,
+865.6
+],
+"hi": [
+-18.9,
+-81.8,
+883.5
+]
+},
+{
+"id": "appendix",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 29.7,
+"width": 14.1,
+"thickness": 10.3,
+"height": 23.8,
+"volume": null,
+"shell": false,
+"area": 1023.0,
+"lo": [
+-90.3,
+0.5,
+85.1
+],
+"hi": [
+-74.3,
+23.6,
+108.8
+]
+},
+{
+"id": "ascending-colon",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 187.1,
+"width": 65.7,
+"thickness": 55.3,
+"height": 185.7,
+"volume": 254.3,
+"shell": false,
+"area": 27169.0,
+"lo": [
+-126.7,
+-145.5,
+868.4
+],
+"hi": [
+-63.9,
+-90.8,
+1054.0
+]
+},
+{
+"id": "ascending-colon",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 132.2,
+"width": 76.4,
+"thickness": 43.6,
+"height": 125.4,
+"volume": null,
+"shell": false,
+"area": 43083.0,
+"lo": [
+-126.4,
+4.1,
+135.5
+],
+"hi": [
+-53.7,
+83.1,
+260.7
+]
+},
+{
+"id": "ascending-lumbar-vein",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 156.1,
+"width": 50.4,
+"thickness": 20.4,
+"height": 156.0,
+"volume": null,
+"shell": false,
+"area": 3676.0,
+"lo": [
+-28.7,
+-20.0,
+996.7
+],
+"hi": [
+23.8,
+1.6,
+1152.4
+]
+},
+{
+"id": "ascending-lumbar-vein",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 178.3,
+"width": 20.5,
+"thickness": 6.9,
+"height": 176.6,
+"volume": null,
+"shell": false,
+"area": 1375.0,
+"lo": [
+14.8,
+-5.1,
+971.0
+],
+"hi": [
+25.2,
+25.9,
+1147.2
+]
+},
+{
+"id": "bladder-trigone",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 42.9,
+"width": 26.5,
+"thickness": 2.9,
+"height": 26.4,
+"volume": null,
+"shell": false,
+"area": 443.0,
+"lo": [
+-33.8,
+50.9,
+-14.3
+],
+"hi": [
+8.2,
+55.6,
+12.0
+]
+},
+{
+"id": "caecum",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 69.5,
+"width": 61.4,
+"thickness": 50.3,
+"height": 69.2,
+"volume": null,
+"shell": false,
+"area": 15692.0,
+"lo": [
+-121.0,
+2.8,
+98.3
+],
+"hi": [
+-67.2,
+54.3,
+167.4
+]
+},
+{
+"id": "cardinal-ligament",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 74.2,
+"width": 37.2,
+"thickness": 14.3,
+"height": 25.4,
+"volume": 2.0,
+"shell": false,
+"area": 3726.0,
+"lo": [
+-83.8,
+62.2,
+18.2
+],
+"hi": [
+-17.4,
+115.0,
+43.6
+]
+},
+{
+"id": "cardinal-ligament",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 72.5,
+"width": 37.7,
+"thickness": 11.2,
+"height": 18.8,
+"volume": 1.6,
+"shell": false,
+"area": 3714.0,
+"lo": [
+-6.8,
+59.4,
+20.1
+],
+"hi": [
+55.4,
+109.8,
+38.9
+]
+},
+{
+"id": "coccygeus",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 58.2,
+"width": 34.0,
+"thickness": 12.8,
+"height": 40.5,
+"volume": 3.6,
+"shell": false,
+"area": 2662.0,
+"lo": [
+-48.5,
+-37.7,
+788.2
+],
+"hi": [
+-2.9,
+-8.8,
+828.5
+]
+},
+{
+"id": "coccygeus",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 58.1,
+"width": 33.8,
+"thickness": 12.8,
+"height": 40.6,
+"volume": 3.6,
+"shell": false,
+"area": 2662.0,
+"lo": [
+3.0,
+-37.5,
+788.4
+],
+"hi": [
+48.6,
+-8.8,
+828.6
+]
+},
+{
+"id": "coccyx",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 32.3,
+"width": 33.5,
+"thickness": 14.3,
+"height": 30.8,
+"volume": 4.4,
+"shell": false,
+"area": 1941.0,
+"lo": [
+-16.7,
+66.7,
+830.4
+],
+"hi": [
+16.7,
+86.3,
+861.1
+]
+},
+{
+"id": "coccyx",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 45.5,
+"width": 31.9,
+"thickness": 13.5,
+"height": 26.9,
+"volume": 3.8,
+"shell": false,
+"area": 1803.0,
+"lo": [
+-23.6,
+140.6,
+18.2
+],
+"hi": [
+8.2,
+178.2,
+45.0
+]
+},
+{
+"id": "coeliac-nodes",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 14.7,
+"width": 11.1,
+"thickness": 2.9,
+"height": 15.5,
+"volume": 0.0,
+"shell": false,
+"area": 81.0,
+"lo": [
+3.2,
+-27.3,
+1137.6
+],
+"hi": [
+17.3,
+-21.3,
+1153.1
+]
+},
+{
+"id": "coeliac-trunk",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 24.3,
+"width": 11.5,
+"thickness": 9.8,
+"height": 12.2,
+"volume": 1.5,
+"shell": false,
+"area": 761.0,
+"lo": [
+1.1,
+-130.8,
+1077.7
+],
+"hi": [
+12.2,
+-107.6,
+1089.8
+]
+},
+{
+"id": "coeliac-trunk",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 19.8,
+"width": 7.9,
+"thickness": 7.6,
+"height": 9.7,
+"volume": null,
+"shell": false,
+"area": 250.0,
+"lo": [
+1.7,
+65.1,
+304.1
+],
+"hi": [
+12.1,
+83.3,
+313.8
+]
+},
+{
+"id": "common-bile-duct",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 88.9,
+"width": 26.7,
+"thickness": 11.2,
+"height": 84.3,
+"volume": 2.1,
+"shell": false,
+"area": 1660.0,
+"lo": [
+-43.7,
+-144.5,
+1019.6
+],
+"hi": [
+-17.9,
+-107.0,
+1103.9
+]
+},
+{
+"id": "common-bile-duct",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 69.0,
+"width": 19.5,
+"thickness": 3.1,
+"height": 68.8,
+"volume": null,
+"shell": false,
+"area": 675.0,
+"lo": [
+-40.3,
+58.3,
+251.4
+],
+"hi": [
+-19.0,
+64.0,
+320.0
+]
+},
+{
+"id": "common-hepatic-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 24.8,
+"width": 10.5,
+"thickness": 5.6,
+"height": 10.2,
+"volume": 0.4,
+"shell": false,
+"area": 383.0,
+"lo": [
+-15.2,
+-142.7,
+1075.2
+],
+"hi": [
+5.7,
+-126.9,
+1085.4
+]
+},
+{
+"id": "common-hepatic-artery",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 25.9,
+"width": 7.1,
+"thickness": 5.0,
+"height": 8.8,
+"volume": null,
+"shell": false,
+"area": 303.0,
+"lo": [
+-17.3,
+52.8,
+304.0
+],
+"hi": [
+5.0,
+70.4,
+312.6
+]
+},
+{
+"id": "common-hepatic-duct",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 88.9,
+"width": 26.7,
+"thickness": 11.2,
+"height": 84.3,
+"volume": 2.1,
+"shell": false,
+"area": 1660.0,
+"lo": [
+-43.7,
+-144.5,
+1019.6
+],
+"hi": [
+-17.9,
+-107.0,
+1103.9
+]
+},
+{
+"id": "common-hepatic-duct",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 10.2,
+"width": 4.1,
+"thickness": 2.4,
+"height": 8.5,
+"volume": null,
+"shell": false,
+"area": 129.0,
+"lo": [
+-39.5,
+58.2,
+319.4
+],
+"hi": [
+-33.2,
+63.7,
+327.7
+]
+},
+{
+"id": "common-iliac-artery",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 74.4,
+"width": 12.9,
+"thickness": 13.8,
+"height": 61.2,
+"volume": 5.2,
+"shell": false,
+"area": 2326.0,
+"lo": [
+-37.4,
+-130.1,
+903.5
+],
+"hi": [
+10.2,
+-105.1,
+964.6
+]
+},
+{
+"id": "common-iliac-artery",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 75.2,
+"width": 13.9,
+"thickness": 11.0,
+"height": 62.9,
+"volume": 6.5,
+"shell": false,
+"area": 2564.0,
+"lo": [
+1.0,
+-129.7,
+901.8
+],
+"hi": [
+35.9,
+-90.7,
+964.6
+]
+},
+{
+"id": "common-iliac-vein",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 71.7,
+"width": 14.7,
+"thickness": 12.9,
+"height": 64.0,
+"volume": 8.0,
+"shell": false,
+"area": 2839.0,
+"lo": [
+-35.9,
+-123.3,
+900.7
+],
+"hi": [
+-3.6,
+-88.4,
+964.6
+]
+},
+{
+"id": "common-iliac-vein",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 80.4,
+"width": 16.8,
+"thickness": 14.0,
+"height": 64.6,
+"volume": 9.8,
+"shell": false,
+"area": 3291.0,
+"lo": [
+-15.0,
+-123.1,
+900.7
+],
+"hi": [
+26.1,
+-76.9,
+965.1
+]
+},
+{
+"id": "common-iliac-vein",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 89.2,
+"width": 22.5,
+"thickness": 13.5,
+"height": 85.2,
+"volume": null,
+"shell": false,
+"area": 2419.0,
+"lo": [
+-59.0,
+60.6,
+87.4
+],
+"hi": [
+-19.0,
+83.5,
+172.1
+]
+},
+{
+"id": "common-iliac-vein",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 102.2,
+"width": 24.9,
+"thickness": 17.8,
+"height": 86.4,
+"volume": null,
+"shell": false,
+"area": 3626.0,
+"lo": [
+-14.3,
+57.7,
+88.3
+],
+"hi": [
+50.6,
+81.6,
+174.1
+]
+},
+{
+"id": "corpus-spongiosum",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 119.7,
+"width": 62.0,
+"thickness": 21.3,
+"height": 71.3,
+"volume": 18.0,
+"shell": false,
+"area": 5979.0,
+"lo": [
+-11.3,
+-187.1,
+709.0
+],
+"hi": [
+10.0,
+-75.1,
+780.2
+]
+},
+{
+"id": "cystic-artery",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 79.0,
+"width": 23.2,
+"thickness": 4.2,
+"height": 58.2,
+"volume": null,
+"shell": false,
+"area": 534.0,
+"lo": [
+-85.4,
+28.3,
+267.7
+],
+"hi": [
+-41.7,
+68.9,
+325.7
+]
+},
+{
+"id": "cystic-duct",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 16.2,
+"width": 3.3,
+"thickness": 2.5,
+"height": 12.2,
+"volume": 0.0,
+"shell": false,
+"area": 101.0,
+"lo": [
+-29.7,
+-137.8,
+1079.2
+],
+"hi": [
+-20.9,
+-128.5,
+1091.3
+]
+},
+{
+"id": "cystic-duct",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 33.2,
+"width": 5.7,
+"thickness": 2.7,
+"height": 29.8,
+"volume": null,
+"shell": false,
+"area": 254.0,
+"lo": [
+-51.5,
+62.1,
+292.2
+],
+"hi": [
+-35.4,
+68.6,
+321.9
+]
+},
+{
+"id": "descending-colon",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 250.3,
+"width": 122.1,
+"thickness": 76.4,
+"height": 239.0,
+"volume": 459.5,
+"shell": false,
+"area": 46020.0,
+"lo": [
+-17.9,
+-141.8,
+822.3
+],
+"hi": [
+117.4,
+-50.3,
+1061.3
+]
+},
+{
+"id": "descending-colon",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 272.0,
+"width": 106.0,
+"thickness": 73.2,
+"height": 255.5,
+"volume": null,
+"shell": false,
+"area": 80218.0,
+"lo": [
+-19.3,
+-11.8,
+26.2
+],
+"hi": [
+116.8,
+68.4,
+281.5
+]
+},
+{
+"id": "diaphragm",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 253.7,
+"width": 218.7,
+"thickness": 175.5,
+"height": 206.7,
+"volume": null,
+"shell": false,
+"area": 217119.0,
+"lo": [
+-122.3,
+-205.3,
+986.0
+],
+"hi": [
+120.8,
+-25.9,
+1192.6
+]
+},
+{
+"id": "dorsal-artery-penis",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 132.3,
+"width": 47.4,
+"thickness": 12.4,
+"height": 55.9,
+"volume": 0.4,
+"shell": false,
+"area": 1168.0,
+"lo": [
+-26.3,
+-193.9,
+734.2
+],
+"hi": [
+-3.1,
+-66.3,
+789.3
+]
+},
+{
+"id": "dorsal-artery-penis",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 132.5,
+"width": 46.9,
+"thickness": 12.6,
+"height": 56.1,
+"volume": 0.4,
+"shell": false,
+"area": 1142.0,
+"lo": [
+3.2,
+-194.0,
+733.2
+],
+"hi": [
+26.3,
+-66.3,
+789.2
+]
+},
+{
+"id": "dorsal-venous-complex",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 96.2,
+"width": 43.7,
+"thickness": 10.1,
+"height": 79.9,
+"volume": 0.3,
+"shell": false,
+"area": 803.0,
+"lo": [
+-5.0,
+-179.0,
+714.2
+],
+"hi": [
+5.0,
+-102.4,
+794.0
+]
+},
+{
+"id": "ductus-deferens",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 163.2,
+"width": 86.9,
+"thickness": 31.2,
+"height": 159.1,
+"volume": null,
+"shell": false,
+"area": 2781.0,
+"lo": [
+-56.1,
+-57.2,
+733.0
+],
+"hi": [
+-17.4,
+33.7,
+892.0
+]
+},
+{
+"id": "ductus-deferens",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 163.2,
+"width": 86.9,
+"thickness": 31.2,
+"height": 159.1,
+"volume": null,
+"shell": false,
+"area": 2781.0,
+"lo": [
+17.4,
+-57.2,
+733.1
+],
+"hi": [
+56.1,
+33.7,
+892.0
+]
+},
+{
+"id": "duodenum",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 100.7,
+"width": 96.6,
+"thickness": 41.0,
+"height": 91.5,
+"volume": 70.2,
+"shell": false,
+"area": 14054.0,
+"lo": [
+-65.6,
+-156.9,
+985.7
+],
+"hi": [
+32.1,
+-103.9,
+1077.1
+]
+},
+{
+"id": "duodenum",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 88.3,
+"width": 76.9,
+"thickness": 62.7,
+"height": 77.4,
+"volume": null,
+"shell": false,
+"area": 26879.0,
+"lo": [
+-66.5,
+0.3,
+218.7
+],
+"hi": [
+21.5,
+78.1,
+296.1
+]
+},
+{
+"id": "ejaculatory-duct",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 23.9,
+"width": 3.7,
+"thickness": 1.8,
+"height": 14.9,
+"volume": null,
+"shell": false,
+"area": 119.0,
+"lo": [
+-8.3,
+17.4,
+823.8
+],
+"hi": [
+0.7,
+36.1,
+838.5
+]
+},
+{
+"id": "ejaculatory-duct",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 23.9,
+"width": 3.7,
+"thickness": 1.8,
+"height": 14.9,
+"volume": null,
+"shell": false,
+"area": 119.0,
+"lo": [
+-0.6,
+17.4,
+823.8
+],
+"hi": [
+8.3,
+36.2,
+838.5
+]
+},
+{
+"id": "epididymis",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 26.5,
+"width": 14.6,
+"thickness": 9.9,
+"height": 24.2,
+"volume": 1.0,
+"shell": false,
+"area": 685.0,
+"lo": [
+-26.1,
+-159.2,
+700.7
+],
+"hi": [
+-16.7,
+-140.3,
+724.9
+]
+},
+{
+"id": "epididymis",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 27.8,
+"width": 15.3,
+"thickness": 10.5,
+"height": 25.7,
+"volume": 1.2,
+"shell": false,
+"area": 748.0,
+"lo": [
+13.1,
+-159.5,
+700.1
+],
+"hi": [
+23.8,
+-139.4,
+724.9
+]
+},
+{
+"id": "erector-spinae",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 541.1,
+"width": 110.1,
+"thickness": 80.0,
+"height": 540.3,
+"volume": 198.1,
+"shell": false,
+"area": 91599.0,
+"lo": [
+-102.1,
+-75.2,
+830.2
+],
+"hi": [
+2.2,
+9.1,
+1369.7
+]
+},
+{
+"id": "erector-spinae",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 541.1,
+"width": 110.1,
+"thickness": 80.0,
+"height": 540.3,
+"volume": 198.1,
+"shell": false,
+"area": 91600.0,
+"lo": [
+-2.2,
+-75.3,
+830.2
+],
+"hi": [
+102.2,
+9.1,
+1370.3
+]
+},
+{
+"id": "external-anal-sphincter",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 30.6,
+"width": 28.8,
+"thickness": 5.6,
+"height": 21.3,
+"volume": 0.8,
+"shell": false,
+"area": 899.0,
+"lo": [
+-14.8,
+-38.6,
+753.7
+],
+"hi": [
+14.8,
+-17.0,
+774.8
+]
+},
+{
+"id": "external-iliac-artery",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 115.5,
+"width": 54.8,
+"thickness": 12.2,
+"height": 109.9,
+"volume": 8.8,
+"shell": false,
+"area": 4190.0,
+"lo": [
+-61.3,
+-144.4,
+803.6
+],
+"hi": [
+-27.5,
+-77.8,
+913.5
+]
+},
+{
+"id": "external-iliac-artery",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 117.6,
+"width": 51.1,
+"thickness": 13.1,
+"height": 102.5,
+"volume": 9.6,
+"shell": false,
+"area": 4380.0,
+"lo": [
+25.6,
+-152.9,
+810.0
+],
+"hi": [
+65.4,
+-78.2,
+912.3
+]
+},
+{
+"id": "external-iliac-nodes",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 91.4,
+"width": 24.5,
+"thickness": 22.8,
+"height": 79.4,
+"volume": 0.1,
+"shell": false,
+"area": 305.0,
+"lo": [
+-52.5,
+-36.4,
+894.5
+],
+"hi": [
+-12.0,
+0.3,
+973.9
+]
+},
+{
+"id": "external-iliac-nodes",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 91.4,
+"width": 24.5,
+"thickness": 22.8,
+"height": 79.4,
+"volume": 0.1,
+"shell": false,
+"area": 305.0,
+"lo": [
+12.0,
+-36.4,
+894.5
+],
+"hi": [
+52.5,
+0.3,
+973.9
+]
+},
+{
+"id": "external-iliac-vein",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 123.2,
+"width": 62.5,
+"thickness": 13.4,
+"height": 109.9,
+"volume": 14.5,
+"shell": false,
+"area": 5653.0,
+"lo": [
+-52.1,
+-151.4,
+795.7
+],
+"hi": [
+-24.9,
+-62.5,
+905.5
+]
+},
+{
+"id": "external-iliac-vein",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 127.0,
+"width": 60.0,
+"thickness": 33.1,
+"height": 109.4,
+"volume": 15.2,
+"shell": false,
+"area": 6820.0,
+"lo": [
+7.8,
+-150.4,
+804.5
+],
+"hi": [
+57.1,
+-50.7,
+913.8
+]
+},
+{
+"id": "external-oblique",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 428.1,
+"width": 193.5,
+"thickness": 132.5,
+"height": 418.0,
+"volume": 263.6,
+"shell": false,
+"area": 152011.0,
+"lo": [
+-140.8,
+-218.7,
+793.7
+],
+"hi": [
+-3.7,
+-37.3,
+1211.5
+]
+},
+{
+"id": "external-oblique",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 428.1,
+"width": 193.5,
+"thickness": 132.5,
+"height": 418.0,
+"volume": 263.6,
+"shell": false,
+"area": 152011.0,
+"lo": [
+3.6,
+-218.7,
+793.7
+],
+"hi": [
+140.8,
+-37.3,
+1211.0
+]
+},
+{
+"id": "femoral-nerve",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 480.1,
+"width": 67.7,
+"thickness": 38.2,
+"height": 472.5,
+"volume": null,
+"shell": false,
+"area": 3635.0,
+"lo": [
+-88.5,
+-43.7,
+628.5
+],
+"hi": [
+-11.3,
+29.1,
+1100.6
+]
+},
+{
+"id": "femoral-nerve",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 480.1,
+"width": 67.7,
+"thickness": 38.2,
+"height": 472.5,
+"volume": null,
+"shell": false,
+"area": 3635.0,
+"lo": [
+11.3,
+-43.7,
+628.9
+],
+"hi": [
+88.5,
+29.1,
+1100.5
+]
+},
+{
+"id": "gallbladder",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 60.3,
+"width": 32.8,
+"thickness": 19.9,
+"height": 40.4,
+"volume": 16.8,
+"shell": false,
+"area": 3868.0,
+"lo": [
+-63.3,
+-178.6,
+1051.1
+],
+"hi": [
+-27.2,
+-130.2,
+1091.5
+]
+},
+{
+"id": "gallbladder",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 65.5,
+"width": 33.0,
+"thickness": 18.1,
+"height": 37.9,
+"volume": 11.2,
+"shell": true,
+"area": 6039.0,
+"lo": [
+-89.2,
+19.7,
+256.3
+],
+"hi": [
+-48.5,
+71.5,
+294.1
+]
+},
+{
+"id": "gastroduodenal-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 13.4,
+"width": 3.8,
+"thickness": 3.2,
+"height": 13.1,
+"volume": 0.1,
+"shell": false,
+"area": 124.0,
+"lo": [
+-11.3,
+-141.3,
+1065.2
+],
+"hi": [
+-5.9,
+-135.9,
+1078.2
+]
+},
+{
+"id": "genitofemoral-nerve",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 341.9,
+"width": 50.3,
+"thickness": 26.1,
+"height": 334.3,
+"volume": null,
+"shell": false,
+"area": 1910.0,
+"lo": [
+-56.6,
+-54.8,
+759.3
+],
+"hi": [
+-14.7,
+25.3,
+1092.9
+]
+},
+{
+"id": "genitofemoral-nerve",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 341.9,
+"width": 50.3,
+"thickness": 26.1,
+"height": 334.3,
+"volume": null,
+"shell": false,
+"area": 1910.0,
+"lo": [
+14.7,
+-54.8,
+759.3
+],
+"hi": [
+56.6,
+25.3,
+1093.0
+]
+},
+{
+"id": "glans-penis",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 34.0,
+"width": 29.6,
+"thickness": 21.9,
+"height": 30.5,
+"volume": 6.3,
+"shell": false,
+"area": 3141.0,
+"lo": [
+-15.5,
+-200.8,
+707.7
+],
+"hi": [
+14.1,
+-176.1,
+738.1
+]
+},
+{
+"id": "greater-omentum",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 291.8,
+"width": 235.1,
+"thickness": 70.3,
+"height": 283.3,
+"volume": 33.9,
+"shell": false,
+"area": 99341.0,
+"lo": [
+-102.4,
+-88.0,
+879.6
+],
+"hi": [
+109.2,
+-18.6,
+1162.6
+]
+},
+{
+"id": "hepatic-veins",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 168.3,
+"width": 100.3,
+"thickness": 58.7,
+"height": 70.1,
+"volume": 9.9,
+"shell": false,
+"area": 9470.0,
+"lo": [
+-108.2,
+-189.4,
+1096.0
+],
+"hi": [
+51.6,
+-76.1,
+1166.0
+]
+},
+{
+"id": "hepatic-veins",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 120.8,
+"width": 69.7,
+"thickness": 14.4,
+"height": 49.4,
+"volume": null,
+"shell": false,
+"area": 3779.0,
+"lo": [
+-89.1,
+39.9,
+350.9
+],
+"hi": [
+15.5,
+99.3,
+400.0
+]
+},
+{
+"id": "hip-bone",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 217.1,
+"width": 163.1,
+"thickness": 109.4,
+"height": 205.7,
+"volume": 315.1,
+"shell": false,
+"area": 56387.0,
+"lo": [
+-144.8,
+-139.0,
+752.2
+],
+"hi": [
+-2.8,
+-1.1,
+957.9
+]
+},
+{
+"id": "hip-bone",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 216.8,
+"width": 163.2,
+"thickness": 109.6,
+"height": 206.1,
+"volume": 310.3,
+"shell": false,
+"area": 56094.0,
+"lo": [
+2.8,
+-139.0,
+752.0
+],
+"hi": [
+144.7,
+-1.4,
+958.1
+]
+},
+{
+"id": "hip-bone",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 221.6,
+"width": 181.2,
+"thickness": 120.5,
+"height": 211.5,
+"volume": null,
+"shell": false,
+"area": 195201.0,
+"lo": [
+-166.9,
+4.0,
+-46.8
+],
+"hi": [
+-8.2,
+165.5,
+164.6
+]
+},
+{
+"id": "hip-bone",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 222.8,
+"width": 186.0,
+"thickness": 120.7,
+"height": 209.4,
+"volume": null,
+"shell": false,
+"area": 198534.0,
+"lo": [
+-10.1,
+-0.2,
+-45.4
+],
+"hi": [
+149.7,
+165.4,
+163.9
+]
+},
+{
+"id": "ileocolic-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 38.5,
+"width": 4.6,
+"thickness": 4.0,
+"height": 28.9,
+"volume": 0.4,
+"shell": false,
+"area": 438.0,
+"lo": [
+-31.3,
+-144.4,
+954.6
+],
+"hi": [
+-5.4,
+-129.7,
+983.3
+]
+},
+{
+"id": "ileocolic-artery",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 70.6,
+"width": 12.8,
+"thickness": 5.6,
+"height": 65.4,
+"volume": null,
+"shell": false,
+"area": 840.0,
+"lo": [
+-49.9,
+41.7,
+125.5
+],
+"hi": [
+-19.2,
+52.9,
+190.4
+]
+},
+{
+"id": "ileum",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 183.3,
+"width": 151.8,
+"thickness": 65.2,
+"height": 147.3,
+"volume": 411.1,
+"shell": false,
+"area": 99414.0,
+"lo": [
+-79.8,
+-179.7,
+805.4
+],
+"hi": [
+101.8,
+-107.2,
+952.6
+]
+},
+{
+"id": "ileum",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 169.3,
+"width": 116.3,
+"thickness": 75.2,
+"height": 134.2,
+"volume": null,
+"shell": false,
+"area": 89977.0,
+"lo": [
+-87.1,
+-21.8,
+78.9
+],
+"hi": [
+73.0,
+76.9,
+213.1
+]
+},
+{
+"id": "iliacus",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 222.8,
+"width": 90.8,
+"thickness": 52.3,
+"height": 224.2,
+"volume": 122.6,
+"shell": false,
+"area": 25123.0,
+"lo": [
+-127.2,
+-129.3,
+734.3
+],
+"hi": [
+-72.8,
+-46.5,
+957.9
+]
+},
+{
+"id": "iliacus",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 222.8,
+"width": 90.8,
+"thickness": 52.3,
+"height": 224.2,
+"volume": 122.6,
+"shell": false,
+"area": 25122.0,
+"lo": [
+72.8,
+-129.4,
+734.4
+],
+"hi": [
+127.2,
+-46.4,
+957.5
+]
+},
+{
+"id": "iliohypogastric-nerve",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 169.1,
+"width": 45.6,
+"thickness": 25.2,
+"height": 127.2,
+"volume": null,
+"shell": false,
+"area": 699.0,
+"lo": [
+-115.4,
+-13.5,
+1005.7
+],
+"hi": [
+-14.2,
+43.9,
+1132.5
+]
+},
+{
+"id": "iliohypogastric-nerve",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 169.1,
+"width": 45.6,
+"thickness": 25.2,
+"height": 127.2,
+"volume": null,
+"shell": false,
+"area": 699.0,
+"lo": [
+14.0,
+-13.1,
+1006.0
+],
+"hi": [
+115.3,
+43.9,
+1132.5
+]
+},
+{
+"id": "ilioinguinal-nerve",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 284.7,
+"width": 103.3,
+"thickness": 56.9,
+"height": 274.8,
+"volume": null,
+"shell": false,
+"area": 1176.0,
+"lo": [
+-122.6,
+-54.1,
+845.5
+],
+"hi": [
+-31.4,
+43.7,
+1119.7
+]
+},
+{
+"id": "ilioinguinal-nerve",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 284.7,
+"width": 103.3,
+"thickness": 56.9,
+"height": 274.8,
+"volume": null,
+"shell": false,
+"area": 1176.0,
+"lo": [
+31.4,
+-54.1,
+845.4
+],
+"hi": [
+122.6,
+43.7,
+1119.7
+]
+},
+{
+"id": "iliolumbar-artery",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 30.0,
+"width": 5.5,
+"thickness": 4.0,
+"height": 26.8,
+"volume": null,
+"shell": false,
+"area": 344.0,
+"lo": [
+-38.9,
+12.2,
+937.2
+],
+"hi": [
+-30.2,
+30.4,
+964.0
+]
+},
+{
+"id": "iliolumbar-artery",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 30.0,
+"width": 5.5,
+"thickness": 4.0,
+"height": 26.8,
+"volume": null,
+"shell": false,
+"area": 344.0,
+"lo": [
+30.2,
+12.3,
+937.3
+],
+"hi": [
+38.8,
+30.3,
+963.9
+]
+},
+{
+"id": "inferior-epigastric-artery",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 215.6,
+"width": 30.1,
+"thickness": 5.3,
+"height": 199.8,
+"volume": 0.6,
+"shell": false,
+"area": 1234.0,
+"lo": [
+-56.5,
+-185.3,
+830.8
+],
+"hi": [
+-21.9,
+-109.3,
+1030.1
+]
+},
+{
+"id": "inferior-epigastric-artery",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 214.6,
+"width": 28.7,
+"thickness": 6.1,
+"height": 199.8,
+"volume": 0.6,
+"shell": false,
+"area": 1223.0,
+"lo": [
+21.8,
+-185.3,
+830.7
+],
+"hi": [
+48.6,
+-109.2,
+1030.3
+]
+},
+{
+"id": "inferior-gluteal-artery",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 128.4,
+"width": 23.0,
+"thickness": 26.4,
+"height": 115.9,
+"volume": null,
+"shell": false,
+"area": 1170.0,
+"lo": [
+-70.4,
+16.0,
+810.6
+],
+"hi": [
+-29.7,
+65.5,
+925.9
+]
+},
+{
+"id": "inferior-gluteal-artery",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 128.4,
+"width": 23.0,
+"thickness": 26.4,
+"height": 115.9,
+"volume": null,
+"shell": false,
+"area": 1170.0,
+"lo": [
+29.8,
+16.3,
+810.5
+],
+"hi": [
+70.7,
+65.6,
+926.0
+]
+},
+{
+"id": "inferior-mesenteric-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 88.4,
+"width": 17.3,
+"thickness": 7.1,
+"height": 87.2,
+"volume": 0.9,
+"shell": false,
+"area": 996.0,
+"lo": [
+4.3,
+-136.7,
+899.1
+],
+"hi": [
+18.4,
+-113.5,
+986.2
+]
+},
+{
+"id": "inferior-mesenteric-artery",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 99.8,
+"width": 18.3,
+"thickness": 9.3,
+"height": 96.2,
+"volume": null,
+"shell": false,
+"area": 1311.0,
+"lo": [
+8.6,
+45.3,
+111.5
+],
+"hi": [
+23.8,
+77.6,
+207.2
+]
+},
+{
+"id": "inferior-mesenteric-vein",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 170.3,
+"width": 22.4,
+"thickness": 10.8,
+"height": 169.1,
+"volume": 1.2,
+"shell": false,
+"area": 1624.0,
+"lo": [
+5.5,
+-131.0,
+900.5
+],
+"hi": [
+27.1,
+-111.3,
+1069.5
+]
+},
+{
+"id": "inferior-mesenteric-vein",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 156.0,
+"width": 31.5,
+"thickness": 27.7,
+"height": 155.2,
+"volume": null,
+"shell": false,
+"area": 1605.0,
+"lo": [
+10.5,
+47.9,
+103.2
+],
+"hi": [
+45.7,
+80.9,
+258.1
+]
+},
+{
+"id": "inferior-phrenic-artery",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 186.0,
+"width": 130.1,
+"thickness": 113.7,
+"height": 164.2,
+"volume": 2.1,
+"shell": false,
+"area": 4650.0,
+"lo": [
+-119.0,
+-198.0,
+1026.3
+],
+"hi": [
+1.0,
+-47.4,
+1190.4
+]
+},
+{
+"id": "inferior-phrenic-artery",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 207.8,
+"width": 128.0,
+"thickness": 108.6,
+"height": 144.5,
+"volume": 2.1,
+"shell": false,
+"area": 4478.0,
+"lo": [
+4.0,
+-197.2,
+1032.2
+],
+"hi": [
+116.9,
+-59.3,
+1176.5
+]
+},
+{
+"id": "inferior-phrenic-vein",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 192.2,
+"width": 132.9,
+"thickness": 92.4,
+"height": 147.4,
+"volume": 1.1,
+"shell": false,
+"area": 3128.0,
+"lo": [
+-9.1,
+-196.2,
+1033.6
+],
+"hi": [
+117.3,
+-62.3,
+1180.8
+]
+},
+{
+"id": "inferior-suprarenal-artery",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 57.0,
+"width": 26.0,
+"thickness": 6.4,
+"height": 41.2,
+"volume": 0.2,
+"shell": false,
+"area": 446.0,
+"lo": [
+-70.0,
+-103.5,
+1030.4
+],
+"hi": [
+-29.8,
+-75.6,
+1071.5
+]
+},
+{
+"id": "inferior-suprarenal-artery",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 73.3,
+"width": 32.0,
+"thickness": 11.4,
+"height": 48.0,
+"volume": 0.3,
+"shell": false,
+"area": 654.0,
+"lo": [
+22.3,
+-106.5,
+1040.2
+],
+"hi": [
+75.9,
+-68.5,
+1088.2
+]
+},
+{
+"id": "inferior-vena-cava",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 240.0,
+"width": 23.9,
+"thickness": 23.4,
+"height": 239.6,
+"volume": 65.3,
+"shell": false,
+"area": 14995.0,
+"lo": [
+-26.8,
+-128.8,
+951.0
+],
+"hi": [
+-2.1,
+-103.6,
+1190.5
+]
+},
+{
+"id": "inferior-vena-cava",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 269.8,
+"width": 43.6,
+"thickness": 31.2,
+"height": 268.4,
+"volume": null,
+"shell": false,
+"area": 29757.0,
+"lo": [
+-37.1,
+56.4,
+155.4
+],
+"hi": [
+5.9,
+104.9,
+423.4
+]
+},
+{
+"id": "inguinal-ligament",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 152.4,
+"width": 15.4,
+"thickness": 8.0,
+"height": 113.2,
+"volume": 4.5,
+"shell": false,
+"area": 3215.0,
+"lo": [
+-123.7,
+-56.8,
+839.6
+],
+"hi": [
+-19.7,
+-47.6,
+952.1
+]
+},
+{
+"id": "inguinal-ligament",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 152.4,
+"width": 15.4,
+"thickness": 8.0,
+"height": 113.2,
+"volume": 4.5,
+"shell": false,
+"area": 3215.0,
+"lo": [
+19.5,
+-56.8,
+839.8
+],
+"hi": [
+123.7,
+-47.6,
+952.4
+]
+},
+{
+"id": "inguinal-nodes",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 75.4,
+"width": 56.8,
+"thickness": 10.0,
+"height": 79.6,
+"volume": 0.1,
+"shell": false,
+"area": 244.0,
+"lo": [
+-67.1,
+-59.8,
+792.2
+],
+"hi": [
+-15.4,
+-43.7,
+871.8
+]
+},
+{
+"id": "inguinal-nodes",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 75.4,
+"width": 56.8,
+"thickness": 10.0,
+"height": 79.6,
+"volume": 0.1,
+"shell": false,
+"area": 244.0,
+"lo": [
+15.4,
+-59.8,
+792.2
+],
+"hi": [
+67.1,
+-43.7,
+871.8
+]
+},
+{
+"id": "interaortocaval-nodes",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 124.5,
+"width": 8.1,
+"thickness": 3.2,
+"height": 122.8,
+"volume": 0.0,
+"shell": false,
+"area": 102.0,
+"lo": [
+-3.5,
+-34.0,
+1052.8
+],
+"hi": [
+3.4,
+-11.6,
+1175.6
+]
+},
+{
+"id": "internal-iliac-artery",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 102.8,
+"width": 14.5,
+"thickness": 6.2,
+"height": 60.4,
+"volume": 1.1,
+"shell": false,
+"area": 1207.0,
+"lo": [
+-36.0,
+-112.4,
+850.5
+],
+"hi": [
+-27.2,
+-27.6,
+910.6
+]
+},
+{
+"id": "internal-iliac-artery",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 109.1,
+"width": 19.4,
+"thickness": 5.9,
+"height": 64.5,
+"volume": 1.3,
+"shell": false,
+"area": 1368.0,
+"lo": [
+22.3,
+-101.3,
+845.4
+],
+"hi": [
+33.5,
+-11.8,
+909.9
+]
+},
+{
+"id": "internal-iliac-nodes",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 28.8,
+"width": 20.9,
+"thickness": 14.0,
+"height": 27.2,
+"volume": 0.1,
+"shell": false,
+"area": 163.0,
+"lo": [
+-46.4,
+16.8,
+907.5
+],
+"hi": [
+-23.9,
+39.9,
+934.6
+]
+},
+{
+"id": "internal-iliac-nodes",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 28.8,
+"width": 20.9,
+"thickness": 14.0,
+"height": 27.2,
+"volume": 0.1,
+"shell": false,
+"area": 163.0,
+"lo": [
+23.9,
+16.8,
+907.5
+],
+"hi": [
+46.4,
+39.9,
+934.6
+]
+},
+{
+"id": "internal-iliac-vein",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 161.4,
+"width": 27.6,
+"thickness": 22.7,
+"height": 125.9,
+"volume": 6.2,
+"shell": false,
+"area": 5059.0,
+"lo": [
+-38.8,
+-105.1,
+788.9
+],
+"hi": [
+-16.9,
+0.6,
+914.5
+]
+},
+{
+"id": "internal-iliac-vein",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 158.0,
+"width": 21.7,
+"thickness": 13.9,
+"height": 124.9,
+"volume": 3.4,
+"shell": false,
+"area": 3152.0,
+"lo": [
+11.6,
+-89.9,
+789.7
+],
+"hi": [
+25.8,
+10.0,
+914.3
+]
+},
+{
+"id": "internal-iliac-vein",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 48.3,
+"width": 13.0,
+"thickness": 8.0,
+"height": 45.9,
+"volume": null,
+"shell": false,
+"area": 956.0,
+"lo": [
+-63.3,
+73.3,
+54.7
+],
+"hi": [
+-51.3,
+98.5,
+100.2
+]
+},
+{
+"id": "internal-iliac-vein",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 35.9,
+"width": 8.2,
+"thickness": 8.9,
+"height": 34.1,
+"volume": null,
+"shell": false,
+"area": 628.0,
+"lo": [
+44.3,
+71.4,
+57.5
+],
+"hi": [
+59.6,
+86.8,
+91.3
+]
+},
+{
+"id": "internal-oblique",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 390.1,
+"width": 191.7,
+"thickness": 115.0,
+"height": 391.7,
+"volume": null,
+"shell": false,
+"area": 121900.0,
+"lo": [
+-127.0,
+-122.0,
+850.0
+],
+"hi": [
+-3.0,
+53.2,
+1241.2
+]
+},
+{
+"id": "internal-oblique",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 390.1,
+"width": 191.7,
+"thickness": 115.0,
+"height": 391.7,
+"volume": null,
+"shell": false,
+"area": 121900.0,
+"lo": [
+3.0,
+-122.1,
+850.0
+],
+"hi": [
+127.0,
+53.2,
+1241.1
+]
+},
+{
+"id": "internal-pudendal-artery",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 113.1,
+"width": 30.0,
+"thickness": 9.2,
+"height": 112.0,
+"volume": null,
+"shell": false,
+"area": 1019.0,
+"lo": [
+-49.9,
+16.0,
+814.3
+],
+"hi": [
+-29.9,
+55.5,
+925.8
+]
+},
+{
+"id": "internal-pudendal-artery",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 113.1,
+"width": 30.0,
+"thickness": 9.2,
+"height": 112.0,
+"volume": null,
+"shell": false,
+"area": 1019.0,
+"lo": [
+29.9,
+16.0,
+814.3
+],
+"hi": [
+49.9,
+55.5,
+925.7
+]
+},
+{
+"id": "internal-pudendal-vein",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 97.7,
+"width": 60.3,
+"thickness": 8.6,
+"height": 94.1,
+"volume": 0.7,
+"shell": false,
+"area": 1159.0,
+"lo": [
+-44.5,
+-105.1,
+763.1
+],
+"hi": [
+-3.1,
+-26.6,
+857.2
+]
+},
+{
+"id": "internal-pudendal-vein",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 98.4,
+"width": 61.7,
+"thickness": 8.4,
+"height": 95.6,
+"volume": 0.7,
+"shell": false,
+"area": 1166.0,
+"lo": [
+-7.2,
+-91.2,
+762.5
+],
+"hi": [
+34.2,
+-12.5,
+857.9
+]
+},
+{
+"id": "internal-pudendal-vein",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 75.0,
+"width": 24.1,
+"thickness": 5.8,
+"height": 75.5,
+"volume": null,
+"shell": false,
+"area": 1115.0,
+"lo": [
+-74.5,
+94.2,
+-12.2
+],
+"hi": [
+-58.6,
+116.8,
+62.8
+]
+},
+{
+"id": "internal-pudendal-vein",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 70.5,
+"width": 25.0,
+"thickness": 6.5,
+"height": 69.5,
+"volume": null,
+"shell": false,
+"area": 1100.0,
+"lo": [
+52.2,
+82.8,
+-8.7
+],
+"hi": [
+64.3,
+114.1,
+60.6
+]
+},
+{
+"id": "jejunum",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 193.3,
+"width": 120.8,
+"thickness": 75.7,
+"height": 114.4,
+"volume": 383.6,
+"shell": false,
+"area": 86793.0,
+"lo": [
+-87.0,
+-183.4,
+909.2
+],
+"hi": [
+106.6,
+-117.5,
+1023.6
+]
+},
+{
+"id": "jejunum",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 148.5,
+"width": 108.6,
+"thickness": 57.6,
+"height": 137.4,
+"volume": null,
+"shell": false,
+"area": 57611.0,
+"lo": [
+-62.1,
+9.0,
+114.5
+],
+"hi": [
+74.4,
+73.3,
+251.7
+]
+},
+{
+"id": "kidney",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 105.8,
+"width": 62.6,
+"thickness": 33.1,
+"height": 104.4,
+"volume": 106.9,
+"shell": false,
+"area": 14021.0,
+"lo": [
+-87.6,
+-111.8,
+966.8
+],
+"hi": [
+-30.4,
+-64.7,
+1071.2
+]
+},
+{
+"id": "kidney",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 107.7,
+"width": 56.5,
+"thickness": 36.1,
+"height": 105.9,
+"volume": 103.7,
+"shell": false,
+"area": 14044.0,
+"lo": [
+32.8,
+-100.2,
+984.5
+],
+"hi": [
+90.4,
+-59.6,
+1090.4
+]
+},
+{
+"id": "kidney",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 110.8,
+"width": 62.1,
+"thickness": 58.0,
+"height": 97.9,
+"volume": 179.0,
+"shell": true,
+"area": 33516.0,
+"lo": [
+-108.7,
+64.9,
+198.6
+],
+"hi": [
+-35.3,
+134.4,
+296.4
+]
+},
+{
+"id": "kidney",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 133.4,
+"width": 66.1,
+"thickness": 62.9,
+"height": 124.9,
+"volume": 251.5,
+"shell": true,
+"area": 44545.0,
+"lo": [
+40.1,
+61.8,
+175.8
+],
+"hi": [
+113.1,
+139.4,
+300.6
+]
+},
+{
+"id": "lateral-femoral-cutaneous-nerve",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 528.9,
+"width": 118.0,
+"thickness": 64.6,
+"height": 525.1,
+"volume": null,
+"shell": false,
+"area": 2984.0,
+"lo": [
+-158.8,
+-58.8,
+555.0
+],
+"hi": [
+-50.7,
+56.5,
+1079.6
+]
+},
+{
+"id": "lateral-femoral-cutaneous-nerve",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 528.9,
+"width": 118.0,
+"thickness": 64.6,
+"height": 525.1,
+"volume": null,
+"shell": false,
+"area": 2984.0,
+"lo": [
+50.6,
+-58.8,
+554.7
+],
+"hi": [
+158.8,
+56.5,
+1079.5
+]
+},
+{
+"id": "latissimus-dorsi",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 448.8,
+"width": 193.0,
+"thickness": 64.6,
+"height": 410.4,
+"volume": 392.8,
+"shell": false,
+"area": 139000.0,
+"lo": [
+-184.6,
+18.4,
+931.6
+],
+"hi": [
+2.1,
+119.9,
+1341.9
+]
+},
+{
+"id": "latissimus-dorsi",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 448.8,
+"width": 193.0,
+"thickness": 64.6,
+"height": 410.4,
+"volume": 392.8,
+"shell": false,
+"area": 139000.0,
+"lo": [
+-2.0,
+18.5,
+931.7
+],
+"hi": [
+184.6,
+119.9,
+1341.6
+]
+},
+{
+"id": "left-colic-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 20.2,
+"width": 6.3,
+"thickness": 3.3,
+"height": 7.2,
+"volume": 0.1,
+"shell": false,
+"area": 187.0,
+"lo": [
+13.0,
+-136.8,
+971.9
+],
+"hi": [
+31.8,
+-126.7,
+979.0
+]
+},
+{
+"id": "left-colic-artery",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 48.1,
+"width": 11.6,
+"thickness": 6.9,
+"height": 22.2,
+"volume": null,
+"shell": false,
+"area": 546.0,
+"lo": [
+21.0,
+30.4,
+129.4
+],
+"hi": [
+59.3,
+56.0,
+151.5
+]
+},
+{
+"id": "left-gastric-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 47.5,
+"width": 51.9,
+"thickness": 7.7,
+"height": 45.4,
+"volume": 0.7,
+"shell": false,
+"area": 968.0,
+"lo": [
+5.0,
+-169.4,
+1080.9
+],
+"hi": [
+26.7,
+-122.8,
+1126.2
+]
+},
+{
+"id": "lesser-omentum",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 73.8,
+"width": 70.4,
+"thickness": 14.7,
+"height": 58.1,
+"volume": 2.0,
+"shell": false,
+"area": 6082.0,
+"lo": [
+-34.5,
+-80.6,
+1142.1
+],
+"hi": [
+25.4,
+-16.9,
+1199.9
+]
+},
+{
+"id": "levator-ani",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 96.5,
+"width": 81.6,
+"thickness": 68.2,
+"height": 58.7,
+"volume": 18.6,
+"shell": false,
+"area": 15649.0,
+"lo": [
+-49.1,
+-102.6,
+763.1
+],
+"hi": [
+27.5,
+-10.5,
+821.5
+]
+},
+{
+"id": "levator-ani",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 95.8,
+"width": 68.1,
+"thickness": 32.9,
+"height": 58.6,
+"volume": 18.6,
+"shell": false,
+"area": 15593.0,
+"lo": [
+0.7,
+-102.5,
+763.1
+],
+"hi": [
+49.0,
+-10.5,
+821.5
+]
+},
+{
+"id": "linea-alba",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 399.1,
+"width": 51.9,
+"thickness": 17.5,
+"height": 389.8,
+"volume": 60.1,
+"shell": false,
+"area": 19366.0,
+"lo": [
+-9.3,
+-212.1,
+788.1
+],
+"hi": [
+8.2,
+-112.3,
+1177.4
+]
+},
+{
+"id": "liver-segments",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 229.4,
+"width": 158.4,
+"thickness": 124.3,
+"height": 155.2,
+"volume": null,
+"shell": false,
+"area": 164071.0,
+"lo": [
+-115.0,
+-202.4,
+1028.0
+],
+"hi": [
+94.3,
+-43.3,
+1183.1
+]
+},
+{
+"id": "liver-segments",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 245.9,
+"width": 175.8,
+"thickness": 144.1,
+"height": 169.7,
+"volume": null,
+"shell": false,
+"area": 102656.0,
+"lo": [
+-134.7,
+-12.4,
+262.7
+],
+"hi": [
+112.1,
+153.8,
+432.4
+]
+},
+{
+"id": "liver",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 229.3,
+"width": 157.8,
+"thickness": 122.3,
+"height": 155.2,
+"volume": null,
+"shell": false,
+"area": 229543.0,
+"lo": [
+-115.1,
+-202.4,
+1028.0
+],
+"hi": [
+94.3,
+-43.3,
+1183.1
+]
+},
+{
+"id": "liver",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 248.5,
+"width": 178.9,
+"thickness": 129.8,
+"height": 169.9,
+"volume": null,
+"shell": false,
+"area": 90229.0,
+"lo": [
+-134.9,
+-12.4,
+262.6
+],
+"hi": [
+112.2,
+139.9,
+432.5
+]
+},
+{
+"id": "lumbar-arteries",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 116.1,
+"width": 96.6,
+"thickness": 37.7,
+"height": 94.5,
+"volume": null,
+"shell": false,
+"area": 1990.0,
+"lo": [
+-90.0,
+-27.7,
+1026.3
+],
+"hi": [
+8.3,
+54.6,
+1120.3
+]
+},
+{
+"id": "lumbar-arteries",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 107.6,
+"width": 108.4,
+"thickness": 36.6,
+"height": 94.7,
+"volume": null,
+"shell": false,
+"area": 1913.0,
+"lo": [
+3.2,
+-22.1,
+1025.8
+],
+"hi": [
+90.6,
+54.7,
+1120.4
+]
+},
+{
+"id": "lumbar-veins",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 98.8,
+"width": 89.1,
+"thickness": 30.7,
+"height": 94.9,
+"volume": null,
+"shell": false,
+"area": 842.0,
+"lo": [
+-90.2,
+-11.2,
+1028.2
+],
+"hi": [
+-10.4,
+52.7,
+1122.9
+]
+},
+{
+"id": "lumbar-veins",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 104.4,
+"width": 85.3,
+"thickness": 30.4,
+"height": 95.3,
+"volume": null,
+"shell": false,
+"area": 1318.0,
+"lo": [
+20.3,
+-3.9,
+1027.9
+],
+"hi": [
+90.2,
+53.2,
+1123.1
+]
+},
+{
+"id": "major-calyces",
+"model": "male",
+"side": "R",
+"source": "hubmap_m",
+"length": 51.9,
+"width": 20.4,
+"thickness": 8.1,
+"height": 45.5,
+"volume": null,
+"shell": false,
+"area": 1279.0,
+"lo": [
+-65.8,
+-13.8,
+262.7
+],
+"hi": [
+-48.1,
+15.4,
+307.5
+]
+},
+{
+"id": "major-calyces",
+"model": "male",
+"side": "L",
+"source": "hubmap_m",
+"length": 45.7,
+"width": 17.4,
+"thickness": 8.0,
+"height": 39.0,
+"volume": null,
+"shell": false,
+"area": 833.0,
+"lo": [
+63.3,
+8.7,
+286.2
+],
+"hi": [
+79.0,
+35.8,
+324.7
+]
+},
+{
+"id": "major-calyces",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 42.0,
+"width": 12.8,
+"thickness": 10.3,
+"height": 35.2,
+"volume": null,
+"shell": false,
+"area": 1016.0,
+"lo": [
+-84.6,
+85.3,
+227.7
+],
+"hi": [
+-65.8,
+109.3,
+262.7
+]
+},
+{
+"id": "major-calyces",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 56.4,
+"width": 14.6,
+"thickness": 13.2,
+"height": 52.1,
+"volume": null,
+"shell": false,
+"area": 1025.0,
+"lo": [
+64.5,
+85.1,
+210.8
+],
+"hi": [
+82.9,
+110.1,
+262.5
+]
+},
+{
+"id": "median-sacral-artery",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 179.5,
+"width": 38.0,
+"thickness": 2.0,
+"height": 153.5,
+"volume": null,
+"shell": false,
+"area": 869.0,
+"lo": [
+-1.0,
+-20.9,
+871.9
+],
+"hi": [
+1.0,
+76.4,
+1025.2
+]
+},
+{
+"id": "mesentery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 224.4,
+"width": 198.3,
+"thickness": 43.0,
+"height": 210.5,
+"volume": 82.5,
+"shell": true,
+"area": 103442.0,
+"lo": [
+-79.8,
+-168.6,
+819.9
+],
+"hi": [
+92.5,
+-120.2,
+1030.1
+]
+},
+{
+"id": "middle-colic-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 129.5,
+"width": 70.2,
+"thickness": 46.6,
+"height": 51.7,
+"volume": 0.9,
+"shell": false,
+"area": 1880.0,
+"lo": [
+-68.3,
+-179.4,
+1013.5
+],
+"hi": [
+62.5,
+-119.6,
+1065.0
+]
+},
+{
+"id": "middle-colic-artery",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 52.5,
+"width": 15.9,
+"thickness": 10.9,
+"height": 17.5,
+"volume": null,
+"shell": false,
+"area": 661.0,
+"lo": [
+-58.9,
+41.6,
+233.9
+],
+"hi": [
+-10.1,
+62.6,
+250.9
+]
+},
+{
+"id": "middle-suprarenal-artery",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 70.0,
+"width": 13.2,
+"thickness": 7.1,
+"height": 23.5,
+"volume": 0.2,
+"shell": false,
+"area": 537.0,
+"lo": [
+-54.9,
+-110.7,
+1055.3
+],
+"hi": [
+6.6,
+-80.6,
+1078.7
+]
+},
+{
+"id": "middle-suprarenal-artery",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 76.2,
+"width": 14.9,
+"thickness": 6.3,
+"height": 41.0,
+"volume": 0.2,
+"shell": false,
+"area": 535.0,
+"lo": [
+8.8,
+-111.7,
+1056.4
+],
+"hi": [
+58.4,
+-66.2,
+1097.3
+]
+},
+{
+"id": "minor-calyces",
+"model": "male",
+"side": "R",
+"source": "hubmap_m",
+"length": 65.2,
+"width": 17.2,
+"thickness": 15.2,
+"height": 55.1,
+"volume": null,
+"shell": false,
+"area": 1368.0,
+"lo": [
+-70.5,
+-12.7,
+259.4
+],
+"hi": [
+-54.2,
+27.2,
+314.4
+]
+},
+{
+"id": "minor-calyces",
+"model": "male",
+"side": "L",
+"source": "hubmap_m",
+"length": 59.0,
+"width": 18.1,
+"thickness": 10.2,
+"height": 50.6,
+"volume": null,
+"shell": false,
+"area": 952.0,
+"lo": [
+60.9,
+7.3,
+280.6
+],
+"hi": [
+83.5,
+42.9,
+331.1
+]
+},
+{
+"id": "minor-calyces",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 65.8,
+"width": 27.1,
+"thickness": 21.5,
+"height": 54.7,
+"volume": null,
+"shell": false,
+"area": 2076.0,
+"lo": [
+-86.1,
+76.9,
+219.2
+],
+"hi": [
+-53.5,
+116.6,
+273.8
+]
+},
+{
+"id": "minor-calyces",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 82.5,
+"width": 22.8,
+"thickness": 20.6,
+"height": 76.3,
+"volume": null,
+"shell": false,
+"area": 2233.0,
+"lo": [
+59.0,
+79.4,
+198.9
+],
+"hi": [
+92.0,
+116.8,
+275.1
+]
+},
+{
+"id": "obturator-artery",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 65.0,
+"width": 17.0,
+"thickness": 3.8,
+"height": 43.6,
+"volume": null,
+"shell": false,
+"area": 400.0,
+"lo": [
+-54.9,
+-12.7,
+853.0
+],
+"hi": [
+-38.6,
+38.0,
+896.5
+]
+},
+{
+"id": "obturator-artery",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 65.0,
+"width": 17.0,
+"thickness": 3.8,
+"height": 43.6,
+"volume": null,
+"shell": false,
+"area": 400.0,
+"lo": [
+38.7,
+-12.8,
+853.0
+],
+"hi": [
+54.9,
+37.9,
+896.4
+]
+},
+{
+"id": "obturator-internus",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 88.1,
+"width": 74.0,
+"thickness": 52.9,
+"height": 57.1,
+"volume": 17.2,
+"shell": false,
+"area": 9567.0,
+"lo": [
+-118.8,
+-107.1,
+770.5
+],
+"hi": [
+-21.6,
+-29.4,
+827.5
+]
+},
+{
+"id": "obturator-internus",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 88.1,
+"width": 74.0,
+"thickness": 52.9,
+"height": 57.1,
+"volume": 17.2,
+"shell": false,
+"area": 9567.0,
+"lo": [
+21.7,
+-107.0,
+770.5
+],
+"hi": [
+118.8,
+-29.4,
+827.4
+]
+},
+{
+"id": "obturator-nerve",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 219.9,
+"width": 42.7,
+"thickness": 24.3,
+"height": 218.0,
+"volume": null,
+"shell": false,
+"area": 1238.0,
+"lo": [
+-60.0,
+-15.0,
+861.4
+],
+"hi": [
+-16.7,
+23.5,
+1079.0
+]
+},
+{
+"id": "obturator-nerve",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 219.9,
+"width": 42.7,
+"thickness": 24.3,
+"height": 218.0,
+"volume": null,
+"shell": false,
+"area": 1238.0,
+"lo": [
+16.8,
+-14.9,
+861.4
+],
+"hi": [
+60.0,
+23.6,
+1079.0
+]
+},
+{
+"id": "obturator-nodes",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 39.5,
+"width": 10.9,
+"thickness": 6.1,
+"height": 24.5,
+"volume": 0.0,
+"shell": false,
+"area": 81.0,
+"lo": [
+-55.4,
+2.6,
+864.4
+],
+"hi": [
+-41.4,
+34.6,
+888.9
+]
+},
+{
+"id": "obturator-nodes",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 39.5,
+"width": 10.9,
+"thickness": 6.1,
+"height": 24.5,
+"volume": 0.0,
+"shell": false,
+"area": 81.0,
+"lo": [
+41.4,
+2.6,
+864.4
+],
+"hi": [
+55.4,
+34.7,
+888.9
+]
+},
+{
+"id": "obturator-vein",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 71.0,
+"width": 38.7,
+"thickness": 7.3,
+"height": 65.4,
+"volume": 0.5,
+"shell": false,
+"area": 745.0,
+"lo": [
+-60.6,
+-101.9,
+802.0
+],
+"hi": [
+-26.6,
+-61.2,
+867.3
+]
+},
+{
+"id": "obturator-vein",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 70.4,
+"width": 37.2,
+"thickness": 5.6,
+"height": 60.8,
+"volume": 0.5,
+"shell": false,
+"area": 770.0,
+"lo": [
+13.4,
+-92.3,
+809.7
+],
+"hi": [
+51.2,
+-51.7,
+870.2
+]
+},
+{
+"id": "ovarian-ligament",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 35.6,
+"width": 5.1,
+"thickness": 2.1,
+"height": 13.4,
+"volume": null,
+"shell": false,
+"area": 134.0,
+"lo": [
+-66.0,
+42.4,
+37.7
+],
+"hi": [
+-32.8,
+46.5,
+50.9
+]
+},
+{
+"id": "ovarian-ligament",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 33.7,
+"width": 6.6,
+"thickness": 3.3,
+"height": 11.5,
+"volume": null,
+"shell": false,
+"area": 155.0,
+"lo": [
+7.5,
+41.3,
+38.4
+],
+"hi": [
+39.8,
+44.6,
+49.8
+]
+},
+{
+"id": "ovary",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 25.5,
+"width": 9.7,
+"thickness": 7.9,
+"height": 24.0,
+"volume": 1.0,
+"shell": false,
+"area": 595.0,
+"lo": [
+-76.7,
+40.2,
+49.0
+],
+"hi": [
+-64.5,
+50.8,
+72.9
+]
+},
+{
+"id": "ovary",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 25.5,
+"width": 9.8,
+"thickness": 7.9,
+"height": 23.9,
+"volume": 1.0,
+"shell": false,
+"area": 590.0,
+"lo": [
+38.3,
+40.2,
+49.0
+],
+"hi": [
+50.5,
+50.7,
+72.9
+]
+},
+{
+"id": "pancreas",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 133.7,
+"width": 59.2,
+"thickness": 43.4,
+"height": 73.7,
+"volume": 64.6,
+"shell": false,
+"area": 12568.0,
+"lo": [
+-47.9,
+-146.3,
+1004.4
+],
+"hi": [
+72.6,
+-95.4,
+1078.0
+]
+},
+{
+"id": "pancreas",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 182.0,
+"width": 61.3,
+"thickness": 55.7,
+"height": 57.9,
+"volume": null,
+"shell": false,
+"area": 19655.0,
+"lo": [
+-54.0,
+27.7,
+237.6
+],
+"hi": [
+118.0,
+112.1,
+295.4
+]
+},
+{
+"id": "pancreatic-duct",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 117.7,
+"width": 30.7,
+"thickness": 28.4,
+"height": 45.3,
+"volume": 0.3,
+"shell": false,
+"area": 931.0,
+"lo": [
+-49.5,
+-138.0,
+1021.4
+],
+"hi": [
+61.3,
+-102.0,
+1066.6
+]
+},
+{
+"id": "pancreatic-duct",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 158.2,
+"width": 45.1,
+"thickness": 16.7,
+"height": 34.0,
+"volume": null,
+"shell": false,
+"area": 2372.0,
+"lo": [
+-39.0,
+42.4,
+251.0
+],
+"hi": [
+111.6,
+105.8,
+284.7
+]
+},
+{
+"id": "piriformis",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 131.1,
+"width": 43.3,
+"thickness": 19.3,
+"height": 66.3,
+"volume": 29.2,
+"shell": false,
+"area": 8688.0,
+"lo": [
+-136.9,
+-72.0,
+806.2
+],
+"hi": [
+-25.8,
+-12.3,
+872.3
+]
+},
+{
+"id": "piriformis",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 131.1,
+"width": 43.3,
+"thickness": 19.3,
+"height": 66.3,
+"volume": 29.2,
+"shell": false,
+"area": 8688.0,
+"lo": [
+25.9,
+-71.9,
+806.2
+],
+"hi": [
+136.8,
+-12.1,
+872.4
+]
+},
+{
+"id": "portal-vein",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 51.5,
+"width": 8.6,
+"thickness": 7.6,
+"height": 48.8,
+"volume": 2.0,
+"shell": false,
+"area": 1168.0,
+"lo": [
+-21.4,
+-144.2,
+1062.3
+],
+"hi": [
+-7.1,
+-123.6,
+1111.1
+]
+},
+{
+"id": "portal-vein",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 66.2,
+"width": 18.2,
+"thickness": 14.3,
+"height": 63.1,
+"volume": null,
+"shell": false,
+"area": 1562.0,
+"lo": [
+-36.6,
+50.9,
+270.5
+],
+"hi": [
+-2.2,
+67.1,
+333.3
+]
+},
+{
+"id": "precaval-nodes",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 124.6,
+"width": 7.0,
+"thickness": 3.2,
+"height": 124.2,
+"volume": 0.0,
+"shell": false,
+"area": 102.0,
+"lo": [
+-10.2,
+-36.7,
+1048.6
+],
+"hi": [
+-3.2,
+-24.1,
+1172.8
+]
+},
+{
+"id": "proper-hepatic-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 32.3,
+"width": 5.6,
+"thickness": 5.7,
+"height": 30.2,
+"volume": 0.5,
+"shell": false,
+"area": 448.0,
+"lo": [
+-22.3,
+-151.4,
+1081.5
+],
+"hi": [
+-11.5,
+-138.9,
+1111.7
+]
+},
+{
+"id": "proper-hepatic-artery",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 26.5,
+"width": 9.6,
+"thickness": 5.4,
+"height": 22.7,
+"volume": null,
+"shell": false,
+"area": 379.0,
+"lo": [
+-32.7,
+53.1,
+309.1
+],
+"hi": [
+-13.9,
+61.0,
+331.7
+]
+},
+{
+"id": "prostate-anterior-stroma",
+"model": "male",
+"side": "M",
+"source": "hubmap_m",
+"length": 25.8,
+"width": 19.4,
+"thickness": 10.4,
+"height": 25.2,
+"volume": 1.3,
+"shell": false,
+"area": 1130.0,
+"lo": [
+-9.3,
+-0.2,
+-7.2
+],
+"hi": [
+10.1,
+11.3,
+18.0
+]
+},
+{
+"id": "prostate-central-zone",
+"model": "male",
+"side": "M",
+"source": "hubmap_m",
+"length": 24.9,
+"width": 20.5,
+"thickness": 20.1,
+"height": 19.8,
+"volume": null,
+"shell": false,
+"area": 1837.0,
+"lo": [
+-12.0,
+9.6,
+7.8
+],
+"hi": [
+12.9,
+29.3,
+27.5
+]
+},
+{
+"id": "prostate-peripheral-zone",
+"model": "male",
+"side": "M",
+"source": "hubmap_m",
+"length": 38.2,
+"width": 29.6,
+"thickness": 28.4,
+"height": 35.5,
+"volume": 8.9,
+"shell": false,
+"area": 4434.0,
+"lo": [
+-14.4,
+2.6,
+-8.2
+],
+"hi": [
+15.2,
+30.3,
+27.2
+]
+},
+{
+"id": "prostate-transition-zone",
+"model": "male",
+"side": "M",
+"source": "hubmap_m",
+"length": 18.0,
+"width": 20.5,
+"thickness": 9.8,
+"height": 15.6,
+"volume": 1.6,
+"shell": false,
+"area": 944.0,
+"lo": [
+-9.8,
+6.6,
+3.5
+],
+"hi": [
+10.5,
+18.5,
+19.0
+]
+},
+{
+"id": "prostate",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 34.4,
+"width": 32.2,
+"thickness": 19.9,
+"height": 20.4,
+"volume": 11.6,
+"shell": false,
+"area": 2723.0,
+"lo": [
+-17.8,
+-96.4,
+772.1
+],
+"hi": [
+16.5,
+-64.5,
+792.4
+]
+},
+{
+"id": "psoas-major",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 374.8,
+"width": 63.6,
+"thickness": 51.3,
+"height": 363.5,
+"volume": 173.7,
+"shell": false,
+"area": 31756.0,
+"lo": [
+-113.7,
+-119.6,
+735.3
+],
+"hi": [
+-7.5,
+-53.5,
+1098.6
+]
+},
+{
+"id": "psoas-major",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 374.8,
+"width": 63.6,
+"thickness": 51.3,
+"height": 363.5,
+"volume": 173.7,
+"shell": false,
+"area": 31755.0,
+"lo": [
+7.6,
+-119.6,
+735.3
+],
+"hi": [
+113.7,
+-53.3,
+1098.5
+]
+},
+{
+"id": "pudendal-nerve",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 143.5,
+"width": 55.8,
+"thickness": 15.6,
+"height": 116.2,
+"volume": null,
+"shell": false,
+"area": 770.0,
+"lo": [
+-29.0,
+-22.8,
+813.7
+],
+"hi": [
+-8.9,
+82.0,
+929.8
+]
+},
+{
+"id": "pudendal-nerve",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 143.5,
+"width": 55.8,
+"thickness": 15.6,
+"height": 116.2,
+"volume": null,
+"shell": false,
+"area": 770.0,
+"lo": [
+8.9,
+-22.9,
+813.7
+],
+"hi": [
+29.0,
+82.0,
+929.9
+]
+},
+{
+"id": "pyramidalis",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 77.9,
+"width": 26.1,
+"thickness": 8.5,
+"height": 71.7,
+"volume": 2.2,
+"shell": false,
+"area": 3067.0,
+"lo": [
+-31.0,
+-74.8,
+850.7
+],
+"hi": [
+-3.2,
+-48.0,
+921.9
+]
+},
+{
+"id": "pyramidalis",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 77.9,
+"width": 26.1,
+"thickness": 8.5,
+"height": 71.7,
+"volume": 2.2,
+"shell": false,
+"area": 3067.0,
+"lo": [
+3.2,
+-74.8,
+850.9
+],
+"hi": [
+30.9,
+-48.0,
+921.4
+]
+},
+{
+"id": "quadratus-lumborum",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 207.5,
+"width": 47.5,
+"thickness": 39.3,
+"height": 206.4,
+"volume": 86.8,
+"shell": false,
+"area": 17273.0,
+"lo": [
+-69.1,
+28.8,
+940.4
+],
+"hi": [
+-17.9,
+73.8,
+1146.6
+]
+},
+{
+"id": "quadratus-lumborum",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 207.5,
+"width": 47.5,
+"thickness": 39.3,
+"height": 206.4,
+"volume": 86.8,
+"shell": false,
+"area": 17273.0,
+"lo": [
+17.9,
+28.7,
+940.5
+],
+"hi": [
+69.1,
+73.8,
+1146.6
+]
+},
+{
+"id": "rectum",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 120.0,
+"width": 63.5,
+"thickness": 58.7,
+"height": 116.6,
+"volume": 154.2,
+"shell": false,
+"area": 17949.0,
+"lo": [
+-26.2,
+-73.6,
+757.4
+],
+"hi": [
+35.4,
+-11.3,
+873.9
+]
+},
+{
+"id": "rectum",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 112.6,
+"width": 63.9,
+"thickness": 45.8,
+"height": 105.8,
+"volume": null,
+"shell": false,
+"area": 22724.0,
+"lo": [
+-23.8,
+83.2,
+-13.2
+],
+"hi": [
+29.0,
+146.5,
+92.5
+]
+},
+{
+"id": "rectus-abdominis",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 413.9,
+"width": 77.3,
+"thickness": 40.0,
+"height": 408.5,
+"volume": 254.6,
+"shell": false,
+"area": 57748.0,
+"lo": [
+-81.7,
+-119.7,
+850.0
+],
+"hi": [
+-3.0,
+-45.1,
+1258.2
+]
+},
+{
+"id": "rectus-abdominis",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 413.9,
+"width": 77.3,
+"thickness": 40.0,
+"height": 408.5,
+"volume": 254.6,
+"shell": false,
+"area": 57748.0,
+"lo": [
+3.0,
+-119.7,
+850.3
+],
+"hi": [
+81.7,
+-45.1,
+1258.2
+]
+},
+{
+"id": "renal-artery-anterior-division",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 79.1,
+"width": 44.4,
+"thickness": 10.8,
+"height": 78.6,
+"volume": 0.6,
+"shell": false,
+"area": 1617.0,
+"lo": [
+-73.5,
+-103.6,
+980.6
+],
+"hi": [
+-32.9,
+-79.4,
+1059.0
+]
+},
+{
+"id": "renal-artery-anterior-division",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 73.4,
+"width": 65.9,
+"thickness": 15.8,
+"height": 78.4,
+"volume": 1.2,
+"shell": false,
+"area": 2255.0,
+"lo": [
+27.1,
+-110.2,
+996.8
+],
+"hi": [
+81.5,
+-71.6,
+1075.2
+]
+},
+{
+"id": "renal-artery-posterior-division",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 54.0,
+"width": 17.4,
+"thickness": 21.7,
+"height": 28.7,
+"volume": 0.4,
+"shell": false,
+"area": 651.0,
+"lo": [
+-73.9,
+-105.6,
+1006.3
+],
+"hi": [
+-27.0,
+-77.7,
+1034.8
+]
+},
+{
+"id": "renal-artery-posterior-division",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 58.7,
+"width": 14.4,
+"thickness": 15.0,
+"height": 16.2,
+"volume": 0.2,
+"shell": false,
+"area": 453.0,
+"lo": [
+16.0,
+-112.5,
+1028.4
+],
+"hi": [
+57.2,
+-68.7,
+1044.3
+]
+},
+{
+"id": "renal-artery",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 59.3,
+"width": 11.3,
+"thickness": 9.5,
+"height": 23.5,
+"volume": 2.6,
+"shell": false,
+"area": 1451.0,
+"lo": [
+-42.3,
+-119.5,
+1025.3
+],
+"hi": [
+12.7,
+-97.3,
+1048.6
+]
+},
+{
+"id": "renal-artery",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 39.1,
+"width": 12.6,
+"thickness": 10.5,
+"height": 13.2,
+"volume": 2.3,
+"shell": false,
+"area": 1132.0,
+"lo": [
+3.7,
+-120.3,
+1036.6
+],
+"hi": [
+39.4,
+-96.8,
+1049.7
+]
+},
+{
+"id": "renal-artery",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 81.1,
+"width": 17.6,
+"thickness": 11.6,
+"height": 41.8,
+"volume": null,
+"shell": false,
+"area": 1108.0,
+"lo": [
+-69.4,
+69.8,
+232.3
+],
+"hi": [
+3.0,
+87.1,
+274.0
+]
+},
+{
+"id": "renal-artery",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 60.3,
+"width": 42.1,
+"thickness": 16.3,
+"height": 45.6,
+"volume": null,
+"shell": false,
+"area": 2043.0,
+"lo": [
+19.8,
+69.6,
+232.3
+],
+"hi": [
+63.8,
+95.1,
+277.8
+]
+},
+{
+"id": "renal-hilum",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 54.8,
+"width": 35.2,
+"thickness": 26.8,
+"height": 47.5,
+"volume": null,
+"shell": false,
+"area": 3458.0,
+"lo": [
+-82.9,
+75.4,
+225.2
+],
+"hi": [
+-45.0,
+104.8,
+272.5
+]
+},
+{
+"id": "renal-hilum",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 76.5,
+"width": 39.6,
+"thickness": 32.7,
+"height": 73.0,
+"volume": null,
+"shell": false,
+"area": 5019.0,
+"lo": [
+44.5,
+66.6,
+207.0
+],
+"hi": [
+82.8,
+106.7,
+279.3
+]
+},
+{
+"id": "renal-pelvis",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 75.8,
+"width": 44.0,
+"thickness": 17.4,
+"height": 74.5,
+"volume": null,
+"shell": false,
+"area": 3928.0,
+"lo": [
+-72.7,
+-2.4,
+1057.3
+],
+"hi": [
+-29.6,
+18.9,
+1131.7
+]
+},
+{
+"id": "renal-pelvis",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 76.0,
+"width": 44.3,
+"thickness": 17.7,
+"height": 74.4,
+"volume": null,
+"shell": false,
+"area": 3955.0,
+"lo": [
+36.3,
+7.4,
+1073.0
+],
+"hi": [
+79.3,
+29.8,
+1147.2
+]
+},
+{
+"id": "renal-pelvis",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 23.8,
+"width": 17.3,
+"thickness": 5.9,
+"height": 19.7,
+"volume": null,
+"shell": false,
+"area": 1136.0,
+"lo": [
+-72.5,
+85.5,
+232.9
+],
+"hi": [
+-54.4,
+98.9,
+251.9
+]
+},
+{
+"id": "renal-pelvis",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 26.0,
+"width": 16.1,
+"thickness": 6.3,
+"height": 24.3,
+"volume": null,
+"shell": false,
+"area": 1061.0,
+"lo": [
+59.7,
+82.8,
+223.1
+],
+"hi": [
+71.9,
+98.5,
+246.9
+]
+},
+{
+"id": "renal-segmental-arteries",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 89.3,
+"width": 54.5,
+"thickness": 13.9,
+"height": 79.6,
+"volume": 1.2,
+"shell": false,
+"area": 1691.0,
+"lo": [
+-111.3,
+-92.3,
+993.6
+],
+"hi": [
+-56.8,
+-50.6,
+1072.9
+]
+},
+{
+"id": "renal-segmental-arteries",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 65.5,
+"width": 63.1,
+"thickness": 14.0,
+"height": 66.3,
+"volume": 1.4,
+"shell": false,
+"area": 1980.0,
+"lo": [
+42.4,
+-95.7,
+1019.1
+],
+"hi": [
+93.8,
+-50.3,
+1085.2
+]
+},
+{
+"id": "renal-vein",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 78.2,
+"width": 71.6,
+"thickness": 24.3,
+"height": 77.4,
+"volume": 1.6,
+"shell": false,
+"area": 2188.0,
+"lo": [
+-73.3,
+-117.1,
+981.0
+],
+"hi": [
+-9.0,
+-78.7,
+1058.2
+]
+},
+{
+"id": "renal-vein",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 111.3,
+"width": 75.0,
+"thickness": 34.4,
+"height": 77.0,
+"volume": 3.7,
+"shell": false,
+"area": 3417.0,
+"lo": [
+-15.7,
+-132.4,
+997.6
+],
+"hi": [
+80.9,
+-67.8,
+1074.3
+]
+},
+{
+"id": "renal-vein",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 29.1,
+"width": 20.2,
+"thickness": 12.5,
+"height": 28.1,
+"volume": null,
+"shell": false,
+"area": 1592.0,
+"lo": [
+-53.5,
+73.7,
+256.1
+],
+"hi": [
+-32.1,
+92.6,
+283.8
+]
+},
+{
+"id": "renal-vein",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 60.3,
+"width": 24.3,
+"thickness": 15.3,
+"height": 45.4,
+"volume": null,
+"shell": false,
+"area": 3912.0,
+"lo": [
+-12.3,
+58.9,
+247.2
+],
+"hi": [
+37.7,
+76.3,
+291.7
+]
+},
+{
+"id": "retroaortic-nodes",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 114.7,
+"width": 8.2,
+"thickness": 3.4,
+"height": 113.0,
+"volume": 0.0,
+"shell": false,
+"area": 102.0,
+"lo": [
+5.6,
+-18.3,
+1048.6
+],
+"hi": [
+12.6,
+3.5,
+1161.6
+]
+},
+{
+"id": "retrocaval-nodes",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 113.6,
+"width": 5.9,
+"thickness": 3.6,
+"height": 113.0,
+"volume": 0.0,
+"shell": false,
+"area": 102.0,
+"lo": [
+-10.2,
+-17.8,
+1048.6
+],
+"hi": [
+-3.2,
+-4.9,
+1161.6
+]
+},
+{
+"id": "rib-10",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 177.8,
+"width": 67.4,
+"thickness": 23.3,
+"height": 136.0,
+"volume": 17.1,
+"shell": false,
+"area": 8073.0,
+"lo": [
+-123.6,
+-117.6,
+1023.1
+],
+"hi": [
+-16.9,
+-11.4,
+1159.0
+]
+},
+{
+"id": "rib-10",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 177.8,
+"width": 67.5,
+"thickness": 23.8,
+"height": 136.0,
+"volume": 17.1,
+"shell": false,
+"area": 8075.0,
+"lo": [
+15.6,
+-117.6,
+1023.0
+],
+"hi": [
+122.3,
+-11.4,
+1159.0
+]
+},
+{
+"id": "rib-11",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 147.9,
+"width": 57.1,
+"thickness": 16.4,
+"height": 113.6,
+"volume": 11.4,
+"shell": false,
+"area": 5869.0,
+"lo": [
+-111.3,
+-96.0,
+1008.1
+],
+"hi": [
+-17.6,
+-18.0,
+1121.7
+]
+},
+{
+"id": "rib-11",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 147.9,
+"width": 56.4,
+"thickness": 16.5,
+"height": 113.7,
+"volume": 11.4,
+"shell": false,
+"area": 5870.0,
+"lo": [
+16.3,
+-96.0,
+1008.1
+],
+"hi": [
+110.0,
+-18.0,
+1121.7
+]
+},
+{
+"id": "rib-12",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 100.8,
+"width": 39.4,
+"thickness": 11.6,
+"height": 77.8,
+"volume": 6.4,
+"shell": false,
+"area": 3390.0,
+"lo": [
+-86.5,
+-66.1,
+1011.4
+],
+"hi": [
+-18.3,
+-28.0,
+1089.1
+]
+},
+{
+"id": "rib-12",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 100.7,
+"width": 39.6,
+"thickness": 11.7,
+"height": 77.8,
+"volume": 6.4,
+"shell": false,
+"area": 3389.0,
+"lo": [
+16.9,
+-66.0,
+1011.4
+],
+"hi": [
+85.2,
+-28.0,
+1089.1
+]
+},
+{
+"id": "right-colic-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 76.0,
+"width": 53.0,
+"thickness": 9.4,
+"height": 53.5,
+"volume": 1.0,
+"shell": false,
+"area": 1689.0,
+"lo": [
+-68.9,
+-149.7,
+985.7
+],
+"hi": [
+-5.4,
+-118.8,
+1039.1
+]
+},
+{
+"id": "right-colic-artery",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 71.0,
+"width": 11.4,
+"thickness": 6.2,
+"height": 56.4,
+"volume": null,
+"shell": false,
+"area": 883.0,
+"lo": [
+-63.3,
+48.7,
+153.7
+],
+"hi": [
+-18.7,
+60.7,
+209.5
+]
+},
+{
+"id": "round-ligament-uterus",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 80.6,
+"width": 69.3,
+"thickness": 13.1,
+"height": 66.8,
+"volume": 0.3,
+"shell": false,
+"area": 818.0,
+"lo": [
+-91.4,
+-4.4,
+-16.3
+],
+"hi": [
+-30.7,
+40.6,
+50.3
+]
+},
+{
+"id": "round-ligament-uterus",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 71.8,
+"width": 60.8,
+"thickness": 9.7,
+"height": 61.7,
+"volume": 0.4,
+"shell": false,
+"area": 822.0,
+"lo": [
+2.1,
+-9.9,
+-15.0
+],
+"hi": [
+48.9,
+38.8,
+46.6
+]
+},
+{
+"id": "sacral-nodes",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 112.7,
+"width": 62.1,
+"thickness": 19.9,
+"height": 77.2,
+"volume": 0.1,
+"shell": false,
+"area": 285.0,
+"lo": [
+-31.0,
+-7.8,
+880.8
+],
+"hi": [
+31.0,
+76.0,
+958.0
+]
+},
+{
+"id": "sacrospinous-ligament",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 53.7,
+"width": 37.4,
+"thickness": 3.6,
+"height": 44.0,
+"volume": 0.4,
+"shell": false,
+"area": 1784.0,
+"lo": [
+-45.8,
+51.1,
+866.3
+],
+"hi": [
+-8.3,
+71.2,
+910.0
+]
+},
+{
+"id": "sacrospinous-ligament",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 53.7,
+"width": 37.4,
+"thickness": 3.6,
+"height": 44.3,
+"volume": 0.4,
+"shell": false,
+"area": 1784.0,
+"lo": [
+9.4,
+49.3,
+865.8
+],
+"hi": [
+43.0,
+75.9,
+909.6
+]
+},
+{
+"id": "sacrotuberous-ligament",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 89.0,
+"width": 35.1,
+"thickness": 6.8,
+"height": 88.1,
+"volume": 0.6,
+"shell": false,
+"area": 2594.0,
+"lo": [
+-59.7,
+51.5,
+811.1
+],
+"hi": [
+-8.9,
+72.4,
+899.0
+]
+},
+{
+"id": "sacrotuberous-ligament",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 89.0,
+"width": 35.1,
+"thickness": 6.8,
+"height": 89.4,
+"volume": 0.6,
+"shell": false,
+"area": 2594.0,
+"lo": [
+11.4,
+52.1,
+810.2
+],
+"hi": [
+57.5,
+76.3,
+899.4
+]
+},
+{
+"id": "sacrum",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 122.5,
+"width": 122.9,
+"thickness": 58.5,
+"height": 115.1,
+"volume": null,
+"shell": false,
+"area": 39453.0,
+"lo": [
+-61.5,
+3.6,
+865.8
+],
+"hi": [
+61.4,
+95.0,
+980.8
+]
+},
+{
+"id": "sacrum",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 131.0,
+"width": 132.5,
+"thickness": 69.4,
+"height": 99.0,
+"volume": 229.6,
+"shell": false,
+"area": 43673.0,
+"lo": [
+-71.8,
+77.6,
+43.9
+],
+"hi": [
+55.5,
+182.4,
+142.8
+]
+},
+{
+"id": "sciatic-nerve",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 440.9,
+"width": 53.7,
+"thickness": 38.8,
+"height": 438.4,
+"volume": null,
+"shell": false,
+"area": 10024.0,
+"lo": [
+-79.8,
+16.3,
+539.8
+],
+"hi": [
+-16.6,
+71.8,
+977.9
+]
+},
+{
+"id": "sciatic-nerve",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 440.9,
+"width": 53.7,
+"thickness": 38.8,
+"height": 438.4,
+"volume": null,
+"shell": false,
+"area": 10024.0,
+"lo": [
+16.6,
+16.3,
+539.8
+],
+"hi": [
+79.8,
+71.8,
+977.9
+]
+},
+{
+"id": "seminal-vesicle",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 42.4,
+"width": 17.3,
+"thickness": 11.2,
+"height": 29.4,
+"volume": 1.9,
+"shell": false,
+"area": 1222.0,
+"lo": [
+-35.3,
+-74.9,
+788.9
+],
+"hi": [
+-3.6,
+-54.9,
+818.2
+]
+},
+{
+"id": "seminal-vesicle",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 42.5,
+"width": 16.6,
+"thickness": 12.0,
+"height": 29.5,
+"volume": 1.8,
+"shell": false,
+"area": 1219.0,
+"lo": [
+2.4,
+-74.8,
+788.9
+],
+"hi": [
+33.9,
+-55.3,
+818.2
+]
+},
+{
+"id": "serratus-posterior-inferior",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 186.4,
+"width": 88.1,
+"thickness": 38.9,
+"height": 162.5,
+"volume": 57.9,
+"shell": false,
+"area": 23302.0,
+"lo": [
+-106.2,
+-42.2,
+969.5
+],
+"hi": [
+2.1,
+-1.3,
+1131.9
+]
+},
+{
+"id": "serratus-posterior-inferior",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 186.4,
+"width": 88.1,
+"thickness": 38.9,
+"height": 162.5,
+"volume": 57.9,
+"shell": false,
+"area": 23302.0,
+"lo": [
+-2.1,
+-42.2,
+969.5
+],
+"hi": [
+106.2,
+-1.3,
+1131.9
+]
+},
+{
+"id": "sigmoid-arteries",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 91.7,
+"width": 69.1,
+"thickness": 15.2,
+"height": 88.1,
+"volume": 0.9,
+"shell": false,
+"area": 1966.0,
+"lo": [
+4.4,
+-134.7,
+876.5
+],
+"hi": [
+70.3,
+-112.4,
+964.2
+]
+},
+{
+"id": "sigmoid-arteries",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 46.9,
+"width": 41.9,
+"thickness": 22.7,
+"height": 40.9,
+"volume": null,
+"shell": false,
+"area": 685.0,
+"lo": [
+-16.4,
+53.9,
+91.5
+],
+"hi": [
+26.7,
+76.8,
+132.1
+]
+},
+{
+"id": "sigmoid-colon",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 107.9,
+"width": 76.5,
+"thickness": 51.5,
+"height": 63.2,
+"volume": null,
+"shell": false,
+"area": 32300.0,
+"lo": [
+-53.7,
+-3.7,
+32.0
+],
+"hi": [
+34.3,
+88.9,
+95.0
+]
+},
+{
+"id": "spleen",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 107.3,
+"width": 65.0,
+"thickness": 49.5,
+"height": 70.2,
+"volume": 112.7,
+"shell": false,
+"area": 15099.0,
+"lo": [
+55.6,
+-141.2,
+1051.7
+],
+"hi": [
+113.9,
+-46.2,
+1121.8
+]
+},
+{
+"id": "spleen",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 116.7,
+"width": 74.5,
+"thickness": 50.5,
+"height": 102.3,
+"volume": 190.7,
+"shell": false,
+"area": 20093.0,
+"lo": [
+36.8,
+82.3,
+285.6
+],
+"hi": [
+126.3,
+153.2,
+387.8
+]
+},
+{
+"id": "splenic-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 104.7,
+"width": 31.0,
+"thickness": 32.5,
+"height": 35.0,
+"volume": 1.9,
+"shell": false,
+"area": 2836.0,
+"lo": [
+2.0,
+-137.5,
+1060.0
+],
+"hi": [
+100.4,
+-80.5,
+1094.1
+]
+},
+{
+"id": "splenic-artery",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 100.3,
+"width": 86.2,
+"thickness": 23.3,
+"height": 74.1,
+"volume": null,
+"shell": false,
+"area": 2137.0,
+"lo": [
+5.7,
+48.6,
+282.0
+],
+"hi": [
+103.1,
+122.6,
+356.0
+]
+},
+{
+"id": "splenic-vein",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 119.3,
+"width": 27.3,
+"thickness": 12.4,
+"height": 40.5,
+"volume": 0.9,
+"shell": false,
+"area": 1374.0,
+"lo": [
+-12.0,
+-124.0,
+1051.4
+],
+"hi": [
+99.7,
+-83.2,
+1091.0
+]
+},
+{
+"id": "splenic-vein",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 136.7,
+"width": 74.5,
+"thickness": 19.8,
+"height": 100.7,
+"volume": null,
+"shell": false,
+"area": 4229.0,
+"lo": [
+-8.9,
+44.3,
+255.4
+],
+"hi": [
+99.4,
+124.6,
+356.0
+]
+},
+{
+"id": "stomach",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 149.3,
+"width": 110.3,
+"thickness": 86.9,
+"height": 117.0,
+"volume": 566.5,
+"shell": false,
+"area": 38346.0,
+"lo": [
+-28.9,
+-194.3,
+1040.0
+],
+"hi": [
+105.5,
+-81.5,
+1156.9
+]
+},
+{
+"id": "superior-gluteal-artery",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 61.7,
+"width": 56.0,
+"thickness": 26.1,
+"height": 44.1,
+"volume": null,
+"shell": false,
+"area": 919.0,
+"lo": [
+-77.9,
+15.5,
+910.9
+],
+"hi": [
+-29.7,
+73.0,
+954.9
+]
+},
+{
+"id": "superior-gluteal-artery",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 61.7,
+"width": 56.0,
+"thickness": 26.1,
+"height": 44.1,
+"volume": null,
+"shell": false,
+"area": 919.0,
+"lo": [
+29.7,
+15.5,
+911.0
+],
+"hi": [
+77.8,
+73.1,
+954.9
+]
+},
+{
+"id": "superior-mesenteric-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 154.8,
+"width": 38.4,
+"thickness": 24.0,
+"height": 145.2,
+"volume": null,
+"shell": false,
+"area": 5516.0,
+"lo": [
+-60.9,
+-151.4,
+909.5
+],
+"hi": [
+8.4,
+-112.2,
+1054.7
+]
+},
+{
+"id": "superior-mesenteric-artery",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 119.6,
+"width": 20.3,
+"thickness": 12.9,
+"height": 112.8,
+"volume": null,
+"shell": false,
+"area": 1726.0,
+"lo": [
+-21.2,
+42.4,
+182.4
+],
+"hi": [
+12.4,
+76.5,
+294.8
+]
+},
+{
+"id": "superior-mesenteric-nodes",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 184.2,
+"width": 145.9,
+"thickness": 27.6,
+"height": 183.7,
+"volume": 0.2,
+"shell": false,
+"area": 366.0,
+"lo": [
+-67.7,
+-73.3,
+914.1
+],
+"hi": [
+75.7,
+-42.2,
+1097.7
+]
+},
+{
+"id": "superior-mesenteric-vein",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 162.0,
+"width": 40.7,
+"thickness": 24.0,
+"height": 156.8,
+"volume": 2.8,
+"shell": false,
+"area": 2737.0,
+"lo": [
+-62.5,
+-149.5,
+910.2
+],
+"hi": [
+-5.1,
+-109.2,
+1067.0
+]
+},
+{
+"id": "superior-mesenteric-vein",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 102.7,
+"width": 23.5,
+"thickness": 14.7,
+"height": 101.4,
+"volume": null,
+"shell": false,
+"area": 1861.0,
+"lo": [
+-23.8,
+34.8,
+169.4
+],
+"hi": [
+-2.4,
+53.2,
+270.1
+]
+},
+{
+"id": "superior-rectal-artery",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 104.8,
+"width": 12.7,
+"thickness": 7.3,
+"height": 50.8,
+"volume": 0.3,
+"shell": false,
+"area": 658.0,
+"lo": [
+-18.5,
+-114.4,
+849.5
+],
+"hi": [
+5.8,
+-24.2,
+900.3
+]
+},
+{
+"id": "superior-rectal-artery",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 73.6,
+"width": 16.2,
+"thickness": 10.0,
+"height": 35.1,
+"volume": null,
+"shell": false,
+"area": 969.0,
+"lo": [
+-18.4,
+74.3,
+79.7
+],
+"hi": [
+11.8,
+136.9,
+114.6
+]
+},
+{
+"id": "superior-rectal-vein",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 104.3,
+"width": 13.0,
+"thickness": 6.3,
+"height": 50.8,
+"volume": 0.3,
+"shell": false,
+"area": 664.0,
+"lo": [
+-15.9,
+-112.8,
+851.5
+],
+"hi": [
+7.1,
+-22.6,
+902.1
+]
+},
+{
+"id": "superior-rectal-vein",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 69.5,
+"width": 22.3,
+"thickness": 10.4,
+"height": 29.1,
+"volume": null,
+"shell": false,
+"area": 583.0,
+"lo": [
+-15.9,
+80.5,
+77.6
+],
+"hi": [
+11.3,
+140.7,
+106.4
+]
+},
+{
+"id": "suprarenal-vein",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 61.4,
+"width": 10.3,
+"thickness": 5.1,
+"height": 49.4,
+"volume": 0.1,
+"shell": false,
+"area": 357.0,
+"lo": [
+-45.4,
+-115.6,
+1037.4
+],
+"hi": [
+-18.5,
+-87.8,
+1086.6
+]
+},
+{
+"id": "suprarenal-vein",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 68.6,
+"width": 13.1,
+"thickness": 3.4,
+"height": 65.4,
+"volume": 0.2,
+"shell": false,
+"area": 436.0,
+"lo": [
+26.9,
+-89.2,
+1037.7
+],
+"hi": [
+44.0,
+-69.8,
+1103.0
+]
+},
+{
+"id": "suspensory-ligament-ovary",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 32.2,
+"width": 4.2,
+"thickness": 4.1,
+"height": 30.8,
+"volume": 0.2,
+"shell": false,
+"area": 317.0,
+"lo": [
+-79.1,
+47.5,
+71.2
+],
+"hi": [
+-71.2,
+60.9,
+102.0
+]
+},
+{
+"id": "suspensory-ligament-ovary",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 41.8,
+"width": 4.9,
+"thickness": 3.1,
+"height": 35.9,
+"volume": 0.3,
+"shell": false,
+"area": 379.0,
+"lo": [
+37.2,
+48.0,
+71.1
+],
+"hi": [
+48.0,
+68.9,
+106.9
+]
+},
+{
+"id": "testicular-artery",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 338.7,
+"width": 82.4,
+"thickness": 44.0,
+"height": 337.4,
+"volume": 1.1,
+"shell": false,
+"area": 2281.0,
+"lo": [
+-67.6,
+-149.3,
+689.6
+],
+"hi": [
+5.7,
+-80.0,
+1026.9
+]
+},
+{
+"id": "testicular-artery",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 336.1,
+"width": 69.0,
+"thickness": 41.5,
+"height": 335.6,
+"volume": 1.1,
+"shell": false,
+"area": 2259.0,
+"lo": [
+7.5,
+-149.1,
+689.5
+],
+"hi": [
+69.8,
+-84.9,
+1024.9
+]
+},
+{
+"id": "testicular-vein",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 333.2,
+"width": 76.2,
+"thickness": 43.1,
+"height": 332.8,
+"volume": 1.0,
+"shell": false,
+"area": 2185.0,
+"lo": [
+-69.6,
+-149.5,
+689.5
+],
+"hi": [
+-12.2,
+-79.3,
+1022.1
+]
+},
+{
+"id": "testicular-vein",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 346.8,
+"width": 69.1,
+"thickness": 41.8,
+"height": 346.4,
+"volume": 1.2,
+"shell": false,
+"area": 2337.0,
+"lo": [
+13.4,
+-149.3,
+690.0
+],
+"hi": [
+72.5,
+-85.2,
+1036.0
+]
+},
+{
+"id": "testis",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 28.6,
+"width": 22.1,
+"thickness": 20.2,
+"height": 28.4,
+"volume": 6.8,
+"shell": false,
+"area": 1787.0,
+"lo": [
+-30.8,
+-163.3,
+690.6
+],
+"hi": [
+-10.5,
+-141.2,
+718.9
+]
+},
+{
+"id": "testis",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 29.1,
+"width": 22.2,
+"thickness": 20.0,
+"height": 28.9,
+"volume": 6.7,
+"shell": false,
+"area": 1786.0,
+"lo": [
+7.6,
+-163.5,
+689.8
+],
+"hi": [
+27.5,
+-141.5,
+718.6
+]
+},
+{
+"id": "thoracolumbar-fascia",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 143.9,
+"width": 235.9,
+"thickness": 54.6,
+"height": 235.7,
+"volume": null,
+"shell": false,
+"area": 50597.0,
+"lo": [
+-71.8,
+39.1,
+927.5
+],
+"hi": [
+71.8,
+89.6,
+1162.7
+]
+},
+{
+"id": "transversalis-fascia",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 380.4,
+"width": 233.2,
+"thickness": 146.6,
+"height": 378.0,
+"volume": null,
+"shell": false,
+"area": 85995.0,
+"lo": [
+-116.5,
+-99.7,
+851.6
+],
+"hi": [
+116.6,
+53.8,
+1229.3
+]
+},
+{
+"id": "transverse-colon",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 185.2,
+"width": 96.9,
+"thickness": 46.8,
+"height": 71.3,
+"volume": 239.4,
+"shell": false,
+"area": 28103.0,
+"lo": [
+-88.7,
+-196.9,
+993.5
+],
+"hi": [
+96.5,
+-107.1,
+1064.7
+]
+},
+{
+"id": "transverse-colon",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 202.1,
+"width": 134.1,
+"thickness": 57.2,
+"height": 105.5,
+"volume": null,
+"shell": false,
+"area": 60222.0,
+"lo": [
+-102.1,
+-46.8,
+176.1
+],
+"hi": [
+99.1,
+69.7,
+281.6
+]
+},
+{
+"id": "transverse-mesocolon",
+"model": "male",
+"side": "M",
+"source": "zanatomy",
+"length": 141.6,
+"width": 70.2,
+"thickness": 19.4,
+"height": 47.0,
+"volume": 5.3,
+"shell": false,
+"area": 15298.0,
+"lo": [
+-31.5,
+-86.8,
+1100.3
+],
+"hi": [
+99.9,
+0.9,
+1147.0
+]
+},
+{
+"id": "transversus-abdominis",
+"model": "male",
+"side": "R",
+"source": "zanatomy",
+"length": 442.7,
+"width": 220.7,
+"thickness": 111.1,
+"height": 421.1,
+"volume": 322.8,
+"shell": false,
+"area": 142178.0,
+"lo": [
+-133.0,
+-104.0,
+841.1
+],
+"hi": [
+-3.6,
+63.3,
+1262.1
+]
+},
+{
+"id": "transversus-abdominis",
+"model": "male",
+"side": "L",
+"source": "zanatomy",
+"length": 442.7,
+"width": 220.7,
+"thickness": 111.1,
+"height": 421.1,
+"volume": 322.8,
+"shell": false,
+"area": 142178.0,
+"lo": [
+3.6,
+-103.9,
+841.1
+],
+"hi": [
+133.0,
+63.2,
+1262.2
+]
+},
+{
+"id": "ureter",
+"model": "male",
+"side": "R",
+"source": "bp3d",
+"length": 249.2,
+"width": 52.0,
+"thickness": 37.8,
+"height": 245.8,
+"volume": 15.5,
+"shell": false,
+"area": 7671.0,
+"lo": [
+-72.7,
+-118.9,
+811.3
+],
+"hi": [
+-9.6,
+-60.4,
+1057.0
+]
+},
+{
+"id": "ureter",
+"model": "male",
+"side": "L",
+"source": "bp3d",
+"length": 257.0,
+"width": 59.7,
+"thickness": 35.2,
+"height": 254.5,
+"volume": 16.2,
+"shell": false,
+"area": 7922.0,
+"lo": [
+23.4,
+-119.7,
+818.1
+],
+"hi": [
+79.3,
+-61.6,
+1072.5
+]
+},
+{
+"id": "ureter",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 222.7,
+"width": 46.5,
+"thickness": 16.8,
+"height": 224.3,
+"volume": 0.8,
+"shell": false,
+"area": 1680.0,
+"lo": [
+-69.7,
+53.6,
+11.2
+],
+"hi": [
+-34.6,
+89.2,
+235.3
+]
+},
+{
+"id": "ureter",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 221.4,
+"width": 55.6,
+"thickness": 7.9,
+"height": 219.7,
+"volume": 0.7,
+"shell": false,
+"area": 1517.0,
+"lo": [
+9.7,
+51.3,
+9.2
+],
+"hi": [
+63.0,
+87.9,
+228.7
+]
+},
+{
+"id": "urethra-male",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 129.9,
+"width": 46.1,
+"thickness": 2.0,
+"height": 83.9,
+"volume": 0.4,
+"shell": false,
+"area": 907.0,
+"lo": [
+-1.6,
+-184.0,
+708.7
+],
+"hi": [
+0.3,
+-80.0,
+792.2
+]
+},
+{
+"id": "urinary-bladder",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 64.3,
+"width": 71.2,
+"thickness": 40.4,
+"height": 40.3,
+"volume": 76.5,
+"shell": false,
+"area": 9607.0,
+"lo": [
+-34.1,
+-127.9,
+790.0
+],
+"hi": [
+32.6,
+-56.5,
+829.9
+]
+},
+{
+"id": "urinary-bladder",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 66.1,
+"width": 51.9,
+"thickness": 33.5,
+"height": 44.2,
+"volume": null,
+"shell": false,
+"area": 10944.0,
+"lo": [
+-40.5,
+-2.4,
+-17.7
+],
+"hi": [
+11.3,
+59.3,
+26.2
+]
+},
+{
+"id": "uterine-artery",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 55.1,
+"width": 19.8,
+"thickness": 4.7,
+"height": 16.6,
+"volume": null,
+"shell": false,
+"area": 509.0,
+"lo": [
+-71.2,
+46.8,
+20.1
+],
+"hi": [
+-25.9,
+80.6,
+36.5
+]
+},
+{
+"id": "uterine-artery",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 59.5,
+"width": 18.3,
+"thickness": 4.8,
+"height": 15.3,
+"volume": null,
+"shell": false,
+"area": 505.0,
+"lo": [
+-0.8,
+49.0,
+22.2
+],
+"hi": [
+47.6,
+84.8,
+37.4
+]
+},
+{
+"id": "uterine-cervix",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 26.4,
+"width": 27.3,
+"thickness": 23.8,
+"height": 28.9,
+"volume": null,
+"shell": false,
+"area": 1819.0,
+"lo": [
+-24.5,
+62.1,
+6.3
+],
+"hi": [
+2.7,
+86.2,
+35.1
+]
+},
+{
+"id": "uterine-tube",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 55.6,
+"width": 20.0,
+"thickness": 10.8,
+"height": 44.6,
+"volume": null,
+"shell": false,
+"area": 834.0,
+"lo": [
+-73.7,
+37.1,
+40.0
+],
+"hi": [
+-39.4,
+57.9,
+84.5
+]
+},
+{
+"id": "uterine-tube",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 55.5,
+"width": 24.9,
+"thickness": 10.2,
+"height": 44.5,
+"volume": null,
+"shell": false,
+"area": 1119.0,
+"lo": [
+12.2,
+33.5,
+41.1
+],
+"hi": [
+50.7,
+52.0,
+85.3
+]
+},
+{
+"id": "uterosacral-ligament",
+"model": "female",
+"side": "R",
+"source": "hubmap_f",
+"length": 93.1,
+"width": 8.8,
+"thickness": 4.2,
+"height": 55.2,
+"volume": 0.2,
+"shell": false,
+"area": 659.0,
+"lo": [
+-35.5,
+80.2,
+20.6
+],
+"hi": [
+-21.7,
+159.4,
+75.6
+]
+},
+{
+"id": "uterosacral-ligament",
+"model": "female",
+"side": "L",
+"source": "hubmap_f",
+"length": 93.7,
+"width": 8.7,
+"thickness": 3.9,
+"height": 51.9,
+"volume": 0.3,
+"shell": false,
+"area": 716.0,
+"lo": [
+0.5,
+78.6,
+21.9
+],
+"hi": [
+6.8,
+160.5,
+73.6
+]
+},
+{
+"id": "uterus",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 51.5,
+"width": 43.0,
+"thickness": 23.5,
+"height": 35.5,
+"volume": null,
+"shell": false,
+"area": 4909.0,
+"lo": [
+-39.4,
+27.5,
+18.0
+],
+"hi": [
+12.5,
+71.2,
+53.2
+]
+},
+{
+"id": "vagina",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 59.9,
+"width": 44.5,
+"thickness": 18.8,
+"height": 58.5,
+"volume": null,
+"shell": false,
+"area": 9308.0,
+"lo": [
+-34.5,
+59.2,
+-52.0
+],
+"hi": [
+10.0,
+82.7,
+6.2
+]
+},
+{
+"id": "vertebra-l1",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 90.1,
+"width": 70.0,
+"thickness": 44.6,
+"height": 56.8,
+"volume": 41.3,
+"shell": false,
+"area": 10910.0,
+"lo": [
+-35.7,
+-109.4,
+1015.2
+],
+"hi": [
+34.4,
+-29.3,
+1072.0
+]
+},
+{
+"id": "vertebra-l1",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 78.1,
+"width": 88.3,
+"thickness": 47.8,
+"height": 47.8,
+"volume": 54.2,
+"shell": false,
+"area": 12809.0,
+"lo": [
+-48.3,
+90.3,
+284.2
+],
+"hi": [
+42.5,
+170.9,
+331.7
+]
+},
+{
+"id": "vertebra-l2",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 72.1,
+"width": 80.0,
+"thickness": 44.8,
+"height": 47.4,
+"volume": 43.9,
+"shell": false,
+"area": 11637.0,
+"lo": [
+-40.3,
+-114.7,
+992.4
+],
+"hi": [
+38.8,
+-34.4,
+1039.7
+]
+},
+{
+"id": "vertebra-l2",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 88.5,
+"width": 79.8,
+"thickness": 50.5,
+"height": 51.4,
+"volume": 60.7,
+"shell": false,
+"area": 14381.0,
+"lo": [
+-44.4,
+82.1,
+248.0
+],
+"hi": [
+35.9,
+170.7,
+299.4
+]
+},
+{
+"id": "vertebra-l3",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 77.1,
+"width": 88.9,
+"thickness": 50.7,
+"height": 42.0,
+"volume": 47.6,
+"shell": false,
+"area": 11834.0,
+"lo": [
+-40.2,
+-115.3,
+967.7
+],
+"hi": [
+38.7,
+-29.5,
+1009.7
+]
+},
+{
+"id": "vertebra-l3",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 91.8,
+"width": 90.1,
+"thickness": 53.6,
+"height": 56.3,
+"volume": 69.4,
+"shell": false,
+"area": 16041.0,
+"lo": [
+-50.9,
+78.5,
+207.1
+],
+"hi": [
+40.5,
+167.9,
+263.4
+]
+},
+{
+"id": "vertebra-l4",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 84.1,
+"width": 84.1,
+"thickness": 45.1,
+"height": 44.7,
+"volume": 46.5,
+"shell": false,
+"area": 12264.0,
+"lo": [
+-42.7,
+-110.3,
+938.7
+],
+"hi": [
+41.4,
+-26.2,
+983.3
+]
+},
+{
+"id": "vertebra-l4",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 90.8,
+"width": 92.5,
+"thickness": 52.2,
+"height": 52.5,
+"volume": 73.5,
+"shell": false,
+"area": 16614.0,
+"lo": [
+-53.4,
+73.5,
+179.1
+],
+"hi": [
+43.2,
+166.6,
+231.3
+]
+},
+{
+"id": "vertebra-l5",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 100.6,
+"width": 79.8,
+"thickness": 45.2,
+"height": 50.2,
+"volume": 52.3,
+"shell": false,
+"area": 13449.0,
+"lo": [
+-50.9,
+-99.1,
+904.7
+],
+"hi": [
+49.5,
+-18.3,
+954.8
+]
+},
+{
+"id": "vertebra-l5",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 91.1,
+"width": 88.7,
+"thickness": 50.1,
+"height": 51.1,
+"volume": 70.4,
+"shell": false,
+"area": 15904.0,
+"lo": [
+-53.0,
+70.9,
+150.9
+],
+"hi": [
+43.0,
+161.5,
+201.9
+]
+},
+{
+"id": "vertebra-t10",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 87.9,
+"width": 65.9,
+"thickness": 51.9,
+"height": 57.4,
+"volume": 36.5,
+"shell": false,
+"area": 10175.0,
+"lo": [
+-33.6,
+-84.0,
+1099.8
+],
+"hi": [
+32.2,
+-7.8,
+1157.1
+]
+},
+{
+"id": "vertebra-t10",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 77.4,
+"width": 68.0,
+"thickness": 35.6,
+"height": 40.9,
+"volume": 37.1,
+"shell": false,
+"area": 9579.0,
+"lo": [
+-39.6,
+96.8,
+372.4
+],
+"hi": [
+28.7,
+173.7,
+413.2
+]
+},
+{
+"id": "vertebra-t11",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 89.0,
+"width": 52.3,
+"thickness": 45.0,
+"height": 53.5,
+"volume": 37.6,
+"shell": false,
+"area": 9907.0,
+"lo": [
+-26.6,
+-92.5,
+1075.8
+],
+"hi": [
+25.2,
+-13.0,
+1129.2
+]
+},
+{
+"id": "vertebra-t11",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 76.6,
+"width": 56.7,
+"thickness": 37.1,
+"height": 40.1,
+"volume": 39.4,
+"shell": false,
+"area": 9748.0,
+"lo": [
+-34.3,
+97.6,
+349.1
+],
+"hi": [
+22.4,
+172.4,
+389.2
+]
+},
+{
+"id": "vertebra-t12",
+"model": "male",
+"side": "M",
+"source": "bp3d",
+"length": 87.1,
+"width": 48.1,
+"thickness": 50.1,
+"height": 51.6,
+"volume": 38.5,
+"shell": false,
+"area": 10158.0,
+"lo": [
+-22.3,
+-101.3,
+1050.1
+],
+"hi": [
+21.0,
+-22.6,
+1101.5
+]
+},
+{
+"id": "vertebra-t12",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 75.1,
+"width": 54.3,
+"thickness": 43.8,
+"height": 44.9,
+"volume": 45.3,
+"shell": false,
+"area": 10707.0,
+"lo": [
+-32.3,
+95.1,
+320.4
+],
+"hi": [
+22.5,
+170.2,
+365.0
+]
+},
+{
+"id": "vesicouterine-pouch",
+"model": "female",
+"side": "M",
+"source": "hubmap_f",
+"length": 64.0,
+"width": 51.4,
+"thickness": 28.1,
+"height": 27.7,
+"volume": null,
+"shell": false,
+"area": 7851.0,
+"lo": [
+-39.9,
+-2.0,
+13.2
+],
+"hi": [
+11.7,
+61.9,
+40.6
+]
+}
+]

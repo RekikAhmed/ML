@@ -1,0 +1,229 @@
+{
+ "id": "inferior-mesenteric-artery",
+ "ta2": 4291,
+ "synonyms": [
+  "AMI"
+ ],
+ "description": [
+  {
+   "text": "Artère du côlon gauche, du sigmoïde et du haut rectum.",
+   "evidence": "image",
+   "targets": [
+    "descending-colon",
+    "sigmoid-colon",
+    "rectum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    },
+    {
+     "type": "atlas",
+     "plate": "378",
+     "page": 407
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la face antérieure gauche de l'aorte abdominale, au-dessus de la bifurcation.",
+   "evidence": "image",
+   "targets": [
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend en bas et à gauche dans le rétropéritoine.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Donne l'artère colique gauche et les artères sigmoïdiennes, puis se continue par l'artère rectale supérieure.",
+   "evidence": "image",
+   "targets": [
+    "left-colic-artery",
+    "sigmoid-arteries",
+    "superior-rectal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    },
+    {
+     "type": "atlas",
+     "plate": "378",
+     "page": 407
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [
+  {
+   "label": "Distance de l'origine au départ de l'artère colique gauche",
+   "value": 40.67,
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "40411555",
+     "doi": "10.1007/s00276-025-03657-1",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "abdominal-aorta",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     },
+     {
+      "type": "atlas",
+      "plate": "288",
+      "page": 312
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "inferior-mesenteric-vein",
+    "side": "L",
+    "evidence": "image",
+    "note": "veine à gauche de l'artère",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "292",
+      "page": 316
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Origine en regard de L3",
+   "frequency": "70,16 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "40411555",
+     "doi": "10.1007/s00276-025-03657-1",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "inferior mesenteric artery [isa]"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Blood_Vasculature/VH_F_inferior_mesenteric_artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "292",
+   "page": 316
+  },
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "378",
+   "page": 407
+  }
+ ],
+ "notes": [
+  "PMID 40411555 donne un « diamètre » de 41,41 mm, invraisemblable pour cette artère : valeur non reprise."
+ ]
+}

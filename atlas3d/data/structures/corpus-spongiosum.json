@@ -1,0 +1,206 @@
+{
+ "id": "corpus-spongiosum",
+ "ta2": 3681,
+ "synonyms": [
+  "corps spongieux du pénis",
+  "corps spongieux de l'urètre"
+ ],
+ "description": [
+  {
+   "text": "Colonne érectile impaire, ventrale, qui contient l'urètre.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    },
+    {
+     "type": "atlas",
+     "plate": "365",
+     "page": 394
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "urethra-male"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Il commence par le bulbe, attaché sous la membrane périnéale et couvert par le muscle bulbospongieux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    },
+    {
+     "type": "atlas",
+     "plate": "362",
+     "page": 391
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "perineal-membrane",
+    "bulbospongiosus"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il court sous les deux corps caverneux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    },
+    {
+     "type": "atlas",
+     "plate": "362",
+     "page": 391
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "corpus-cavernosum"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il s'élargit en avant pour former le gland.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "362",
+     "page": 391
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "glans-penis"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère du bulbe et artère urétrale, issues de la pudendale interne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "internal-pudendal-artery"
+   ]
+  }
+ ],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Les vaisseaux du pénis vont aux nœuds inguinaux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "inguinal-nodes"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "corpus-cavernosum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     },
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "perineal-membrane",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "362",
+      "page": 391
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "361",
+   "page": 390
+  },
+  {
+   "plate": "362",
+   "page": 391
+  },
+  {
+   "plate": "365",
+   "page": 394
+  },
+  {
+   "plate": "385",
+   "page": 414
+  },
+  {
+   "plate": "388",
+   "page": 417
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "corpus spongiosum of penis"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": []
+}

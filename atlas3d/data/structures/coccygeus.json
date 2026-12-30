@@ -1,0 +1,209 @@
+{
+ "id": "coccygeus",
+ "ta2": 2412,
+ "synonyms": [
+  "Muscle coccygien"
+ ],
+ "description": [
+  {
+   "text": "Muscle triangulaire sur la face pelvienne du ligament sacro-épineux.",
+   "targets": [
+    "sacrospinous-ligament"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Épine ischiatique.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    },
+    {
+     "type": "atlas",
+     "plate": "340",
+     "page": 369
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Il s'étale en dedans et en arrière.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Bord du coccyx et bas du sacrum.",
+   "targets": [
+    "coccyx",
+    "sacrum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    },
+    {
+     "type": "atlas",
+     "plate": "340",
+     "page": 369
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Rameaux de S3 et S4.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "487",
+     "page": 522
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Sacro-spinofixation : le nerf du coccygien est l'un des plus proches des sutures.",
+   "sex": "female",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29016507",
+     "read": "abstract",
+     "doi": "10.1097/AOG.0000000000002324"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "levator-ani",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image",
+    "note": "ilio-coccygien"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "sacrospinous-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "piriformis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "coccyx",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "337",
+   "page": 366
+  },
+  {
+   "plate": "340",
+   "page": 369
+  },
+  {
+   "plate": "487",
+   "page": 522
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "FJ2547"
+    ],
+    "L": [
+     "FJ2542"
+    ]
+   },
+   "note": "Doublon gauche écarté (FJ1449M)."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage."
+ ]
+}

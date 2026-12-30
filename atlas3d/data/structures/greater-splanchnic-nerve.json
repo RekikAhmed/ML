@@ -1,0 +1,252 @@
+{
+ "id": "greater-splanchnic-nerve",
+ "ta2": 6631,
+ "synonyms": [
+  "Grand nerf splanchnique",
+  "Nerf grand splanchnique"
+ ],
+ "description": [
+  {
+   "text": "Nerf sympathique préganglionnaire qui relie la chaîne thoracique au ganglion cœliaque.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    },
+    {
+     "type": "atlas",
+     "plate": "299",
+     "page": 323
+    },
+    {
+     "type": "atlas",
+     "plate": "321",
+     "page": 346
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "coeliac-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     },
+     {
+      "type": "atlas",
+      "plate": "299",
+      "page": 323
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "vertebra-t12",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     },
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Ganglions sympathiques thoraciques, T5 à T9 selon la planche 396.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "396",
+     "page": 425
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend le long des vertèbres thoraciques et traverse le pilier du diaphragme.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "diaphragm"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Ganglion cœliaque.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    },
+    {
+     "type": "atlas",
+     "plate": "299",
+     "page": 323
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "coeliac-plexus"
+   ]
+  },
+  {
+   "text": "Des fibres atteignent la médullosurrénale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "321",
+     "page": 346
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "adrenal-gland"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Origine de T6 à T9",
+   "frequency": "73 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11760889",
+     "read": "abstract",
+     "doi": "10.1046/j.1469-7580.2001.19950585.x"
+    }
+   ],
+   "population": "38 côtés"
+  },
+  {
+   "name": "Origine la plus étendue T4-T11, la plus courte T5-T7",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11760889",
+     "read": "abstract",
+     "doi": "10.1046/j.1469-7580.2001.19950585.x"
+    }
+   ],
+   "population": "38 côtés"
+  },
+  {
+   "name": "Ganglion splanchnique intermédiaire sur le tronc",
+   "frequency": "6 côtés adultes sur 10",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11760889",
+     "read": "abstract",
+     "doi": "10.1046/j.1469-7580.2001.19950585.x"
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Une splanchnicectomie commencée sous T5 peut laisser des racines plus hautes et échouer.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11760889",
+     "read": "abstract",
+     "doi": "10.1046/j.1469-7580.2001.19950585.x"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "plates": [
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "297",
+   "page": 321
+  },
+  {
+   "plate": "298",
+   "page": 322
+  },
+  {
+   "plate": "299",
+   "page": 323
+  },
+  {
+   "plate": "321",
+   "page": 346
+  },
+  {
+   "plate": "396",
+   "page": 425
+  }
+ ],
+ "notes": [
+  "Racines discordantes : T5 à T9 (planche 396), T5 à T8 pour le schéma surrénalien (planche 321), T6 à T9 le plus souvent en dissection (PMID 11760889).",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

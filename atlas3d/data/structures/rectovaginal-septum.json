@@ -1,0 +1,250 @@
+{
+ "id": "rectovaginal-septum",
+ "ta2": 3832,
+ "synonyms": [
+  "fascia rectovaginal",
+  "fascia de Denonvilliers féminin"
+ ],
+ "description": [
+  {
+   "text": "Lame de tissu conjonctif et de muscle lisse entre le vagin et le rectum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    },
+    {
+     "type": "article",
+     "pmid": "26690361",
+     "doi": "10.1007/s00192-015-2878-3",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "vagina",
+    "rectum"
+   ]
+  },
+  {
+   "text": "Elle contient un collagène dense par endroits, des fibres musculaires lisses et un réseau d'élastine.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8293598",
+     "doi": "10.1097/00003081-199312000-00022",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "En haut, elle se continue avec le complexe des ligaments cardinal et utérosacral, sous le cul-de-sac recto-utérin.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8293598",
+     "doi": "10.1097/00003081-199312000-00022",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "26690361",
+     "doi": "10.1007/s00192-015-2878-3",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "cardinal-ligament",
+    "uterosacral-ligament",
+    "rectouterine-pouch"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Elle descend juste sous la muqueuse vaginale et s'unit sur les côtés au fascia de l'élévateur de l'anus.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8293598",
+     "doi": "10.1097/00003081-199312000-00022",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "vagina",
+    "levator-ani"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Elle finit en bas dans le centre du périnée.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8293598",
+     "doi": "10.1097/00003081-199312000-00022",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "26690361",
+     "doi": "10.1007/s00192-015-2878-3",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "perineal-body"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Ses expansions latérales touchent des bandelettes neurovasculaires issues du plexus hypogastrique inférieur.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26690361",
+     "doi": "10.1007/s00192-015-2878-3",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Un défaut localisé de cette lame laisse le rectum faire saillie dans le vagin (rectocèle).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8293598",
+     "doi": "10.1097/00003081-199312000-00022",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "rectum",
+    "vagina"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "vagina",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "rectum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "rectouterine-pouch",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "26690361",
+      "doi": "10.1007/s00192-015-2878-3",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "perineal-body",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "8293598",
+      "doi": "10.1097/00003081-199312000-00022",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "levator-ani",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "8293598",
+      "doi": "10.1097/00003081-199312000-00022",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "345",
+   "page": 374
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "notes": [
+  "Le registre dit « septum », TA2 dit « fascia » : même structure (équivalence admise ici).",
+  "Son existence chez la femme a été discutée ; la revue citée (PMID 26690361) conclut qu'il existe.",
+  "Aucun maillage retenu pour le modèle féminin."
+ ]
+}

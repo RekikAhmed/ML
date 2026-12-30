@@ -1,0 +1,123 @@
+{
+ "id": "hepatorenal-recess",
+ "ta2": 3721,
+ "synonyms": [
+  "Poche de Morison"
+ ],
+ "description": [
+  {
+   "text": "Recoin péritonéal entre le lobe droit du foie et le rein droit.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    },
+    {
+     "type": "atlas",
+     "plate": "327",
+     "page": 352
+    }
+   ],
+   "targets": [
+    "liver",
+    "kidney"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "liver",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     },
+     {
+      "type": "atlas",
+      "plate": "327",
+      "page": 352
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "kidney",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     },
+     {
+      "type": "atlas",
+      "plate": "327",
+      "page": 352
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "liver",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "note": "aire nue et repli péritonéal"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "327",
+   "page": 352
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "dimensions"
+ ],
+ "notes": [
+  "Aucun maillage : espace virtuel, à définir par ses parois."
+ ]
+}

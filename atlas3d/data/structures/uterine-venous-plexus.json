@@ -1,0 +1,109 @@
+{
+ "id": "uterine-venous-plexus",
+ "ta2": 5047,
+ "synonyms": [
+  "Plexus utérin"
+ ],
+ "description": [
+  {
+   "text": "Réseau veineux situé de chaque côté de l'utérus.",
+   "evidence": "image",
+   "targets": [
+    "uterus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Se forme au bord de l'utérus.",
+   "evidence": "image",
+   "targets": [
+    "uterus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    }
+   ]
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Se draine par les veines utérines dans la veine iliaque interne.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "path",
+  "relations",
+  "surgicalRisks",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "379",
+   "page": 408
+  }
+ ],
+ "notes": [
+  "hubmap_f contient left_uterine_vein et right_uterine_vein, qui sont des veines et non le plexus : non utilisées.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

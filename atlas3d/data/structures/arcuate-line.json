@@ -1,0 +1,253 @@
+{
+ "id": "arcuate-line",
+ "ta2": 2362,
+ "synonyms": [
+  "Arcade de Douglas"
+ ],
+ "description": [
+  {
+   "text": "Bord inférieur du feuillet postérieur de la gaine des droits.",
+   "targets": [
+    "rectus-sheath"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "245",
+     "page": 269
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Située en moyenne à 70,2 % (67,3–75,2) de la distance symphyse–ombilic.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18956785",
+     "read": "abstract",
+     "doi": "10.1111/j.1447-073X.2007.00221.x"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Autre série : 32 ± 9 % sous l'ombilic.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17318283",
+     "read": "abstract",
+     "doi": "10.1007/s00276-007-0187-3"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Au-dessous de la ligne, le prélèvement du droit fragilise la paroi : rester au-dessus limite le risque d'éventration.",
+   "targets": [
+    "rectus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19918879",
+     "read": "abstract",
+     "doi": "10.1002/ca.20877"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Stomie : centre à au moins 4 cm au-dessus de la ligne des épines iliaques pour rester au-dessus de la ligne arquée.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24164858",
+     "read": "abstract",
+     "doi": "10.1111/codi.12469"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Hauteur au-dessus du niveau des épines iliaques antéro-supérieures",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18956785",
+     "read": "abstract",
+     "doi": "10.1111/j.1447-073X.2007.00221.x"
+    }
+   ],
+   "value": 21,
+   "sd": 23
+  }
+ ],
+ "variants": [
+  {
+   "name": "Disparition progressive des fibres, limite incomplète",
+   "frequency": "65 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18956785",
+     "read": "abstract",
+     "doi": "10.1111/j.1447-073X.2007.00221.x"
+    }
+   ]
+  },
+  {
+   "name": "Limite nette",
+   "frequency": "25 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18956785",
+     "read": "abstract",
+     "doi": "10.1111/j.1447-073X.2007.00221.x"
+    }
+   ]
+  },
+  {
+   "name": "Ligne double",
+   "frequency": "10 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18956785",
+     "read": "abstract",
+     "doi": "10.1111/j.1447-073X.2007.00221.x"
+    }
+   ]
+  },
+  {
+   "name": "Présente",
+   "frequency": "64 sujets sur 80 (80,4 % imprimé)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19918879",
+     "read": "abstract",
+     "doi": "10.1002/ca.20877"
+    }
+   ],
+   "population": "44 hommes, 36 femmes"
+  },
+  {
+   "name": "Ligne classique absente, feuillets de transition variables",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "1828798",
+     "read": "abstract"
+    }
+   ],
+   "population": "40 pièces"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "rectus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "245",
+      "page": 269
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "inferior-epigastric-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "245",
+      "page": 269
+     },
+     {
+      "type": "atlas",
+      "plate": "253",
+      "page": 277
+     }
+    ],
+    "evidence": "image",
+    "note": "croise en avant de la ligne"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "transversalis-fascia",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "245",
+      "page": 269
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "rectus-sheath",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "246",
+      "page": 270
+     }
+    ],
+    "evidence": "label",
+    "note": "feuillet postérieur"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "245",
+   "page": 269
+  },
+  {
+   "plate": "246",
+   "page": 270
+  },
+  {
+   "plate": "253",
+   "page": 277
+  }
+ ],
+ "meshes": [],
+ "undocumented": [],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "Aucun maillage masculin ni féminin disponible dans les sources.",
+  "Contradiction : ligne constante (PMID 18956785), présente dans 80 % (PMID 19918879), ou absente dans sa forme classique (PMID 1828798)."
+ ]
+}

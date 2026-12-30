@@ -1,0 +1,232 @@
+{
+ "id": "renal-plexus",
+ "ta2": 6702,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Réseau nerveux qui accompagne l'artère rénale jusqu'au rein, avec les ganglions aortico-rénaux et rénaux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    },
+    {
+     "type": "atlas",
+     "plate": "299",
+     "page": 323
+    },
+    {
+     "type": "atlas",
+     "plate": "320",
+     "page": 345
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "coeliac-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     },
+     {
+      "type": "atlas",
+      "plate": "319",
+      "page": 344
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "319",
+      "page": 344
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "kidney",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "319",
+      "page": 344
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "meshes": [],
+ "dimensions": [
+  {
+   "label": "Distance moyenne nerf-lumière artérielle, segment proximal",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25125292",
+     "read": "abstract",
+     "doi": "10.1016/j.jacc.2014.03.059"
+    }
+   ],
+   "value": 3.4,
+   "sd": 0.78,
+   "population": "20 sujets autopsiés"
+  },
+  {
+   "label": "Distance moyenne nerf-lumière artérielle, segment distal",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25125292",
+     "read": "abstract",
+     "doi": "10.1016/j.jacc.2014.03.059"
+    }
+   ],
+   "value": 2.6,
+   "sd": 0.77,
+   "population": "20 sujets autopsiés"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Ganglion aortico-rénal et plexus cœliaque, avec le nerf splanchnique imus.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    },
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "coeliac-plexus"
+   ]
+  },
+  {
+   "text": "Neurones sympathiques d'origine T10 à L1.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "320",
+     "page": 345
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Entoure l'artère rénale ; les fibres sont plus nombreuses en avant qu'en arrière de l'artère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    },
+    {
+     "type": "article",
+     "pmid": "25125292",
+     "read": "abstract",
+     "doi": "10.1016/j.jacc.2014.03.059"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "renal-artery"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Hile et parenchyme du rein.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "renal-hilum",
+    "kidney"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Cible de la dénervation rénale endovasculaire : nerfs moins denses mais plus proches de la lumière dans le segment distal.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25125292",
+     "read": "abstract",
+     "doi": "10.1016/j.jacc.2014.03.059"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "renal-artery"
+   ]
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "plates": [
+  {
+   "plate": "297",
+   "page": 321
+  },
+  {
+   "plate": "299",
+   "page": 323
+  },
+  {
+   "plate": "319",
+   "page": 344
+  },
+  {
+   "plate": "320",
+   "page": 345
+  }
+ ],
+ "notes": [
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "id": "transverse-mesocolon",
+ "ta2": 3745,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Méso du côlon transverse, tendu depuis le bord antérieur du pancréas.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    }
+   ],
+   "targets": [
+    "transverse-colon",
+    "pancreas"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "transverse-colon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "276",
+      "page": 300
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   },
+   {
+    "target": "greater-omentum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "duodenum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     }
+    ],
+    "note": "croise la partie descendante"
+   },
+   {
+    "target": "pancreas",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     },
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     }
+    ]
+   },
+   {
+    "target": "kidney",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "omental-bursa",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   },
+   {
+    "target": "stomach",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     }
+    ]
+   }
+  ],
+  "inferior": [
+   {
+    "target": "jejunum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     }
+    ]
+   },
+   {
+    "target": "mesentery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Paroi postérieure : devant le rein droit et le duodénum, puis le long du pancréas.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    }
+   ],
+   "targets": [
+    "kidney",
+    "duodenum",
+    "pancreas"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Côlon transverse.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "276",
+     "page": 300
+    }
+   ],
+   "targets": [
+    "transverse-colon"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Contient l'artère colique moyenne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    },
+    {
+     "type": "atlas",
+     "plate": "323",
+     "page": 348
+    }
+   ],
+   "targets": [
+    "middle-colic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Contient la veine colique moyenne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds coliques moyens, puis mésentériques supérieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus le long de l'artère colique moyenne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "302",
+     "page": 326
+    }
+   ],
+   "targets": [
+    "middle-colic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "263",
+   "page": 287
+  },
+  {
+   "plate": "264",
+   "page": 288
+  },
+  {
+   "plate": "266",
+   "page": 290
+  },
+  {
+   "plate": "270",
+   "page": 294
+  },
+  {
+   "plate": "276",
+   "page": 300
+  },
+  {
+   "plate": "281",
+   "page": 305
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "296",
+   "page": 320
+  },
+  {
+   "plate": "302",
+   "page": 326
+  },
+  {
+   "plate": "323",
+   "page": 348
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Mesocolon"
+    ]
+   },
+   "note": "S'arrête à x -32 : partie droite manquante probable. Recalage sur bp3d nécessaire."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "path",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "bp3d « transverse mesocolon » (FJ3398) descend jusqu'au bassin (z 861 à 1064) : il réunit plusieurs mésocôlons, non retenu.",
+  "Pas de maillage féminin dans HuBMAP."
+ ]
+}

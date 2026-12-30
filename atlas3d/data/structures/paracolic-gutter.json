@@ -1,0 +1,165 @@
+{
+ "id": "paracolic-gutter",
+ "ta2": 3718,
+ "synonyms": [
+  "Récessus paracolique"
+ ],
+ "description": [
+  {
+   "text": "Sillon péritonéal en dehors du côlon ascendant ou descendant.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "330",
+     "page": 355
+    }
+   ],
+   "targets": [
+    "ascending-colon",
+    "descending-colon"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Sur 30 cadavres, l'espace de Bogros communiquait avec l'espace des gouttières paracoliques et la graisse pararénale.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35426573",
+     "doi": "10.1007/s10029-022-02602-0",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "retroinguinal-space",
+    "pararenal-fat"
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "ascending-colon",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "descending-colon",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "caecum",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "273",
+      "page": 297
+     }
+    ]
+   }
+  ],
+  "lateral": [
+   {
+    "target": "parietal-peritoneum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "transversus-abdominis",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   }
+  ]
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "263",
+   "page": 287
+  },
+  {
+   "plate": "273",
+   "page": 297
+  },
+  {
+   "plate": "330",
+   "page": 355
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "dimensions"
+ ],
+ "notes": [
+  "Aucun maillage : espace virtuel, à définir par ses parois."
+ ]
+}

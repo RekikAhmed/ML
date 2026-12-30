@@ -1,0 +1,310 @@
+{
+ "id": "superior-mesenteric-artery",
+ "ta2": 4252,
+ "synonyms": [
+  "AMS"
+ ],
+ "description": [
+  {
+   "text": "Artère de l'intestin grêle, du côlon droit et du côlon transverse.",
+   "evidence": "image",
+   "targets": [
+    "jejunum",
+    "ileum",
+    "caecum",
+    "ascending-colon",
+    "transverse-colon"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "287",
+     "page": 311
+    },
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la face antérieure de l'aorte abdominale, sous le tronc cœliaque.",
+   "evidence": "image",
+   "targets": [
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend derrière le pancréas et la veine splénique, puis devant la veine rénale gauche et la troisième partie du duodénum.",
+   "evidence": "image",
+   "targets": [
+    "pancreas",
+    "splenic-vein",
+    "renal-vein",
+    "duodenum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "287",
+     "page": 311
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se ramifie dans le mésentère en artères jéjunales, iléales, coliques et iléocolique.",
+   "evidence": "image",
+   "targets": [
+    "jejunum",
+    "ileum",
+    "middle-colic-artery",
+    "right-colic-artery",
+    "ileocolic-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "287",
+     "page": 311
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "splenic-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "287",
+      "page": 311
+     }
+    ]
+   },
+   {
+    "target": "pancreas",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "287",
+      "page": 311
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "renal-vein",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   },
+   {
+    "target": "duodenum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "287",
+      "page": 311
+     }
+    ]
+   },
+   {
+    "target": "abdominal-aorta",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "coeliac-trunk",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     },
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "superior-mesenteric-vein",
+    "side": "R",
+    "evidence": "image",
+    "note": "à droite de l'artère",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "287",
+      "page": 311
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Donne l'artère iléocolique",
+   "frequency": "99,8 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29520096",
+     "doi": "10.1038/s41598-018-22641-x",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Donne l'artère colique moyenne",
+   "frequency": "94,6 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29520096",
+     "doi": "10.1038/s41598-018-22641-x",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Donne l'artère colique droite",
+   "frequency": "60,1 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29520096",
+     "doi": "10.1038/s41598-018-22641-x",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "superior mesenteric artery [isa]"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Blood_Vasculature/VH_F_superior_mesenteric_artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "287",
+   "page": 311
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "317",
+   "page": 342
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "id": "broad-ligament",
+ "ta2": 3800,
+ "synonyms": [
+  "ligament large"
+ ],
+ "description": [
+  {
+   "text": "Repli péritonéal à deux feuillets, entre le bord de l'utérus et la paroi pelvienne ; il comprend le mésomètre, le mésosalpinx et le mésovarium.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "354",
+     "page": 383
+    },
+    {
+     "type": "atlas",
+     "plate": "355",
+     "page": 384
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterus",
+    "uterine-tube",
+    "ovary"
+   ]
+  },
+  {
+   "text": "La trompe occupe son bord supérieur, le ligament rond sa partie antérieure, l'ovaire sa face postérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "354",
+     "page": 383
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterine-tube",
+    "round-ligament-uterus",
+    "ovary"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "L'artère utérine court à sa base.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "354",
+     "page": 383
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterine-artery"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "Plexus veineux utérin, à sa base.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "354",
+     "page": 383
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "uterine-venous-plexus"
+   ]
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "L'uretère passe sous les vaisseaux utérins, à 28 mm du col en moyenne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "354",
+     "page": 383
+    },
+    {
+     "type": "article",
+     "pmid": "35460879",
+     "doi": "10.1016/j.jmig.2022.04.007",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ureter",
+    "uterine-artery"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "round-ligament-uterus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "354",
+      "page": 383
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "ovary",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "354",
+      "page": 383
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "uterine-tube",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "354",
+      "page": 383
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "ureter",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "354",
+      "page": 383
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "cardinal-ligament",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "23754258",
+      "doi": "10.1002/nau.22421",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "medial": [
+   {
+    "target": "uterus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "354",
+      "page": 383
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "354",
+   "page": 383
+  },
+  {
+   "plate": "355",
+   "page": 384
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "lymphatic",
+  "nerve",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "dimensions"
+ ],
+ "notes": [
+  "Le maillage HuBMAP « broad_ligament » réunit les deux côtés en un seul objet : non rattaché aux côtés droit et gauche tant qu'il n'est pas coupé.",
+  "Aucun maillage retenu pour le modèle féminin."
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "id": "vertebra-t12",
+ "ta2": null,
+ "synonyms": [
+  "T12"
+ ],
+ "description": [
+  {
+   "text": "Dernière vertèbre thoracique, au-dessus de L1 ; elle porte la douzième côte.",
+   "targets": [
+    "rib-12"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "241",
+     "page": 265
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Une vertèbre transitionnelle expose à une erreur de numérotation, donc d'étage opéré ; compléter l'imagerie avant le geste.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38123916",
+     "read": "abstract",
+     "doi": "10.3174/ajnr.A8071"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Largeur du pédicule",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27182147",
+     "read": "abstract",
+     "doi": "10.1016/j.jcot.2015.12.002"
+    }
+   ],
+   "value": 8.31,
+   "sd": 1.83,
+   "population": "Inde, 50 patients, TDM"
+  },
+  {
+   "label": "Longueur du processus transverse",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27182147",
+     "read": "abstract",
+     "doi": "10.1016/j.jcot.2015.12.002"
+    }
+   ],
+   "value": 12.11,
+   "sd": 2.3,
+   "population": "Inde, 50 patients, TDM"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Vertèbre transitionnelle thoraco-lombaire",
+   "frequency": "15,3 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38123916",
+     "read": "abstract",
+     "doi": "10.3174/ajnr.A8071"
+    }
+   ],
+   "population": "450 jeunes adultes asymptomatiques, TDM"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "vertebra-t11",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "vertebra-l1",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "rib-12",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "478",
+      "page": 513
+     }
+    ],
+    "evidence": "label",
+    "note": "insertion supérieure du muscle"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "241",
+   "page": 265
+  },
+  {
+   "plate": "478",
+   "page": 513
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "twelfth thoracic vertebra"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Vertebrae/VH_F_thoracic_vertebra_12"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Pas d'entrée TA2 propre à cette vertèbre retenue."
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "common-iliac-vein",
+ "ta2": 5021,
+ "synonyms": [
+  "Veine iliaque primitive"
+ ],
+ "description": [
+  {
+   "text": "Tronc veineux entre les veines iliaques interne et externe et la veine cave inférieure.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la réunion des veines iliaques interne et externe.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-vein",
+    "external-iliac-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "La veine gauche reçoit la veine sacrale médiane.",
+   "side": "L",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  },
+  {
+   "text": "La veine gauche passe derrière l'artère iliaque commune droite avant la confluence.",
+   "side": "L",
+   "evidence": "image",
+   "targets": [
+    "common-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "S'unit à son homologue pour former la veine cave inférieure.",
+   "evidence": "image",
+   "targets": [
+    "inferior-vena-cava"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "La veine lombaire ascendante et la veine iliolombaire peuvent être arrachées à gauche lors d'un abord rachidien antérieur.",
+   "side": "L",
+   "evidence": "text",
+   "targets": [
+    "ascending-lumbar-vein"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17226821",
+     "doi": "10.1002/ca.20457",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "common-iliac-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     }
+    ]
+   },
+   {
+    "target": "superior-rectal-artery",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "288",
+      "page": 312
+     }
+    ]
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right common iliac vein"
+    ],
+    "L": [
+     "left common iliac vein"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Blood_Vasculature/VH_F_right_common_iliac_vein"
+    ],
+    "L": [
+     "VH_F_Blood_Vasculature/VH_F_left_common_iliac_vein"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "316",
+   "page": 341
+  },
+  {
+   "plate": "379",
+   "page": 408
+  }
+ ]
+}

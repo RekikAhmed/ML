@@ -1,0 +1,131 @@
+{
+ "id": "inferior-mesenteric-nodes",
+ "ta2": 5312,
+ "synonyms": [
+  "Nœuds mésentériques inférieurs"
+ ],
+ "description": [
+  {
+   "text": "Nœuds situés à l'origine de l'artère mésentérique inférieure ; la chaîne se prolonge le long de ses branches.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    },
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "259",
+      "page": 283
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "superior-mesenteric-nodes",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "259",
+      "page": 283
+     },
+     {
+      "type": "atlas",
+      "plate": "296",
+      "page": 320
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Reçoivent la lymphe du côlon gauche, du sigmoïde et du haut rectum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "descending-colon",
+    "sigmoid-colon",
+    "rectum"
+   ]
+  },
+  {
+   "text": "Se drainent vers les nœuds préaortiques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "preaortic-nodes"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "plates": [
+  {
+   "plate": "259",
+   "page": 283
+  },
+  {
+   "plate": "296",
+   "page": 320
+  }
+ ],
+ "notes": [
+  "zanatomy a surtout des groupes périphériques (« Left colic nodes », « Sigmoid nodes »), sans groupe central : non retenus.",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

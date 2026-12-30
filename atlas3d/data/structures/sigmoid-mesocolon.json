@@ -1,0 +1,264 @@
+{
+ "id": "sigmoid-mesocolon",
+ "ta2": 3748,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Méso du côlon sigmoïde ; le récessus intersigmoïde se creuse derrière lui.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    }
+   ],
+   "targets": [
+    "sigmoid-colon"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Hauteur, depuis le détroit supérieur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26435933",
+     "doi": "10.7860/JCDR/2015/13850.6364",
+     "read": "abstract"
+    }
+   ],
+   "value": 65,
+   "sd": 30,
+   "population": "31 cadavres, Inde du Sud"
+  },
+  {
+   "label": "Largeur, depuis le détroit supérieur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26435933",
+     "doi": "10.7860/JCDR/2015/13850.6364",
+     "read": "abstract"
+    }
+   ],
+   "value": 74,
+   "sd": 30,
+   "population": "31 cadavres, Inde du Sud"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "sigmoid-colon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "ureter",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     }
+    ],
+    "note": "au récessus intersigmoïde"
+   },
+   {
+    "target": "common-iliac-artery",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Attache sur la paroi postérieure gauche, près des vaisseaux iliaques communs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    }
+   ],
+   "targets": [
+    "common-iliac-artery"
+   ],
+   "evidence": "image",
+   "side": "L"
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Côlon sigmoïde.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    }
+   ],
+   "targets": [
+    "sigmoid-colon"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Contient les artères sigmoïdes ; l'artère rectale supérieure descend à sa racine.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    },
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ],
+   "targets": [
+    "sigmoid-arteries",
+    "superior-rectal-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Contient les veines sigmoïdes, vers la mésentérique inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    },
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ],
+   "targets": [
+    "inferior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds sigmoïdiens, puis mésentériques inférieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "targets": [
+    "inferior-mesenteric-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus le long des artères sigmoïdes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "302",
+     "page": 326
+    }
+   ],
+   "targets": [
+    "sigmoid-arteries"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Racine plus étroite chez les sujets africains",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21480385",
+     "doi": "10.1002/ca.21100",
+     "read": "abstract"
+    }
+   ],
+   "population": "590 cadavres, Durban"
+  }
+ ],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "263",
+   "page": 287
+  },
+  {
+   "plate": "266",
+   "page": 290
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "296",
+   "page": 320
+  },
+  {
+   "plate": "302",
+   "page": 326
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "path",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Aucun maillage isolé : bp3d le réunit probablement au mésocôlon transverse (FJ3398)."
+ ]
+}

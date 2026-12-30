@@ -1,0 +1,132 @@
+{
+ "id": "rib-10",
+ "ta2": null,
+ "synonyms": [
+  "10e côte"
+ ],
+ "description": [
+  {
+   "text": "Son cartilage rejoint le rebord costal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "241",
+     "page": 265
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Côte typique : tête articulée avec T10, la vertèbre du dessus et le disque ; tubercule avec le processus transverse.",
+   "targets": [
+    "vertebra-t10"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "180",
+     "page": 199
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "variants": [
+  {
+   "name": "10e côte flottante",
+   "frequency": "59 côtés sur 62 (95 %)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8091946",
+     "read": "abstract"
+    }
+   ],
+   "population": "Japon, adultes"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "rib-11",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "vertebra-t10",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "180",
+      "page": 199
+     }
+    ],
+    "evidence": "label"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "180",
+   "page": 199
+  },
+  {
+   "plate": "241",
+   "page": 265
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right tenth rib"
+    ],
+    "L": [
+     "left tenth rib"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "TA2 ne donne que la côte en général : identifiant laissé vide.",
+  "Contradiction : la planche 241 montre la 10e côte unie au rebord costal, alors qu'une série japonaise (PMID 8091946) la trouve flottante dans 95 % des côtés."
+ ]
+}

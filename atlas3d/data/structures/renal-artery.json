@@ -1,0 +1,361 @@
+{
+ "id": "renal-artery",
+ "ta2": 4269,
+ "synonyms": [
+  "Pédicule artériel rénal"
+ ],
+ "description": [
+  {
+   "text": "Artère principale du rein, tendue de l'aorte au hile.",
+   "evidence": "image",
+   "targets": [
+    "kidney",
+    "renal-hilum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la face latérale de l'aorte abdominale, sous l'artère mésentérique supérieure.",
+   "evidence": "image",
+   "targets": [
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "L'artère droite passe derrière la veine cave inférieure.",
+   "side": "R",
+   "evidence": "image",
+   "targets": [
+    "inferior-vena-cava"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  },
+  {
+   "text": "Donne l'artère surrénale inférieure et des rameaux pour l'uretère.",
+   "evidence": "label",
+   "targets": [
+    "inferior-suprarenal-artery",
+    "ureter"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se divise près du hile en une branche antérieure et une branche postérieure.",
+   "evidence": "label",
+   "targets": [
+    "renal-artery-anterior-division",
+    "renal-artery-posterior-division",
+    "kidney"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Une artère accessoire ou une division précoce se cherche sur l'imagerie avant prélèvement de rein ou néphrectomie : elles concernent respectivement 26 % et 12 % des reins de donneurs.",
+   "evidence": "text",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16304115",
+     "doi": "10.1148/radiol.2373041303",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Diamètre",
+   "value": 5.8,
+   "unit": "mm",
+   "side": "R",
+   "population": "patients traités pour anévrisme aortique, âge moyen 74,5 ans",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32517779",
+     "doi": "10.1186/s13019-020-01184-1",
+     "read": "abstract"
+    }
+   ],
+   "sd": 0.7
+  },
+  {
+   "label": "Diamètre",
+   "value": 5.7,
+   "unit": "mm",
+   "side": "L",
+   "population": "patients traités pour anévrisme aortique, âge moyen 74,5 ans",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32517779",
+     "doi": "10.1186/s13019-020-01184-1",
+     "read": "abstract"
+    }
+   ],
+   "sd": 0.6
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "renal-vein",
+    "evidence": "image",
+    "note": "au hile, la veine est en avant de l'artère",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   },
+   {
+    "target": "inferior-vena-cava",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "psoas-major",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   },
+   {
+    "target": "renal-pelvis",
+    "evidence": "image",
+    "note": "au hile",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "adrenal-gland",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "abdominal-aorta",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Artère rénale unique des deux côtés",
+   "frequency": "78,92 %",
+   "population": "méta-analyse",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39648312",
+     "doi": "10.1002/ca.24255",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Au moins une artère rénale accessoire",
+   "frequency": "21,10 %",
+   "population": "méta-analyse",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39648312",
+     "doi": "10.1002/ca.24255",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Artères rénales multiples",
+   "frequency": "26 % des reins",
+   "population": "100 donneurs vivants, TDM",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16304115",
+     "doi": "10.1148/radiol.2373041303",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Division précoce",
+   "frequency": "12 % des reins",
+   "population": "100 donneurs vivants, TDM",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16304115",
+     "doi": "10.1148/radiol.2373041303",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right renal artery [isa]"
+    ],
+    "L": [
+     "left renal artery [isa]"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Blood_Vasculature/VH_F_right_renal_artery"
+    ],
+    "L": [
+     "VH_F_Blood_Vasculature/VH_F_left_renal_artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "311",
+   "page": 336
+  },
+  {
+   "plate": "312",
+   "page": 337
+  },
+  {
+   "plate": "317",
+   "page": 342
+  }
+ ],
+ "notes": [
+  "Le diamètre provient de patients anévrismaux âgés : à ne pas prendre comme norme.",
+  "Dans bp3d, là où artère et veine rénales se superposent en projection, la veine est surtout en arrière de l'artère, à l'inverse des planches 311 et 317."
+ ]
+}

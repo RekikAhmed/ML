@@ -1,0 +1,247 @@
+{
+ "id": "obturator-internus",
+ "ta2": 2605,
+ "synonyms": [
+  "Obturateur interne"
+ ],
+ "description": [
+  {
+   "text": "Muscle de la paroi latérale du bassin, dont le fascia porte l'arc tendineux de l'élévateur et le canal pudendal.",
+   "targets": [
+    "levator-ani",
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    },
+    {
+     "type": "atlas",
+     "plate": "391",
+     "page": 420
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Pourtour du foramen obturé et membrane obturatrice.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "479",
+     "page": 514
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Son tendon sort par le petit foramen sciatique, sous le ligament sacro-tubéral, entre les jumeaux.",
+   "targets": [
+    "sacrotuberous-ligament"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    },
+    {
+     "type": "atlas",
+     "plate": "483",
+     "page": 518
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Grand trochanter.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "478",
+     "page": 513
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerf propre, commun avec le jumeau supérieur (L5, S1, S2).",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "486",
+     "page": 521
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Bandelette transobturatrice : le canal obturateur est en moyenne à 30 mm du trocart ; des branches vasculaires peuvent croiser la membrane.",
+   "sex": "female",
+   "targets": [
+    "obturator-artery",
+    "obturator-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17949521",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "obturator-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "487",
+      "page": 522
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "levator-ani",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     },
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "internal-pudendal-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "391",
+      "page": 420
+     }
+    ],
+    "evidence": "image",
+    "note": "canal pudendal"
+   },
+   {
+    "target": "pudendal-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "391",
+      "page": 420
+     }
+    ],
+    "evidence": "label",
+    "note": "canal pudendal"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "hip-bone",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "337",
+   "page": 366
+  },
+  {
+   "plate": "363",
+   "page": 392
+  },
+  {
+   "plate": "391",
+   "page": 420
+  },
+  {
+   "plate": "478",
+   "page": 513
+  },
+  {
+   "plate": "479",
+   "page": 514
+  },
+  {
+   "plate": "483",
+   "page": 518
+  },
+  {
+   "plate": "486",
+   "page": 521
+  },
+  {
+   "plate": "487",
+   "page": 522
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right obturator internus"
+    ],
+    "L": [
+     "left obturator internus"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage."
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "id": "mesentery",
+ "ta2": 3740,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Méso du jéjunum et de l'iléum, avec les vaisseaux mésentériques supérieurs dans sa racine.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "262",
+     "page": 286
+    },
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    }
+   ],
+   "targets": [
+    "jejunum",
+    "ileum",
+    "superior-mesenteric-artery",
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "duodenum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ],
+    "note": "partie horizontale"
+   },
+   {
+    "target": "abdominal-aorta",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "inferior-vena-cava",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "retroperitoneal-space",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "transverse-mesocolon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Racine oblique sur la paroi postérieure, de l'angle duodéno-jéjunal à la région iléo-caecale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    }
+   ],
+   "targets": [
+    "duodenum",
+    "caecum"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "La racine descend de gauche à droite et croise la partie horizontale du duodénum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    },
+    {
+     "type": "atlas",
+     "plate": "270",
+     "page": 294
+    }
+   ],
+   "targets": [
+    "duodenum"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Bord intestinal du jéjunum et de l'iléum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "287",
+     "page": 311
+    }
+   ],
+   "targets": [
+    "jejunum",
+    "ileum"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Contient les artères jéjunales et iléales et leurs arcades.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "287",
+     "page": 311
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Contient les veines jéjunales et iléales.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds juxta-intestinaux et mésentériques supérieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "295",
+     "page": 319
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus mésentérique supérieur, autour de l'artère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "301",
+     "page": 325
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "262",
+   "page": 286
+  },
+  {
+   "plate": "263",
+   "page": 287
+  },
+  {
+   "plate": "266",
+   "page": 290
+  },
+  {
+   "plate": "270",
+   "page": 294
+  },
+  {
+   "plate": "287",
+   "page": 311
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "295",
+   "page": 319
+  },
+  {
+   "plate": "301",
+   "page": 325
+  },
+  {
+   "plate": "323",
+   "page": 348
+  },
+  {
+   "plate": "330",
+   "page": 355
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "mesentery of small intestine"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Pas de maillage féminin dans HuBMAP."
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "id": "iliohypogastric-nerve",
+ "ta2": 6496,
+ "synonyms": [
+  "Nerf ilio-hypogastrique",
+  "Grand nerf abdomino-génital"
+ ],
+ "description": [
+  {
+   "text": "Branche supérieure du plexus lombaire, destinée à la paroi abdominale basse.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "quadratus-lumborum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "subcostal-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "ilioinguinal-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Iliohypogastric nerve.r"
+    ],
+    "L": [
+     "Iliohypogastric nerve.l"
+    ]
+   }
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "L1, souvent avec une contribution de T12.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    },
+    {
+     "type": "article",
+     "pmid": "21509811",
+     "read": "abstract",
+     "doi": "10.1002/ca.21098"
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "lumbar-plexus"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Sort au bord latéral du psoas, croise le carré des lombes puis entre dans la paroi près de la crête iliaque.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "psoas-major",
+    "quadratus-lumborum"
+   ]
+  },
+  {
+   "text": "Entre dans la paroi en moyenne 2,8 cm en dedans et 1,4 cm au-dessous de l'épine iliaque antérosupérieure.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21509811",
+     "read": "abstract",
+     "doi": "10.1002/ca.21098"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "hip-bone"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Rameau cutané antérieur, en moyenne à 4 cm de la ligne médiane.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "article",
+     "pmid": "21509811",
+     "read": "abstract",
+     "doi": "10.1002/ca.21098"
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Contribution T12 et L1",
+   "frequency": "14 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21509811",
+     "read": "abstract",
+     "doi": "10.1002/ca.21098"
+    }
+   ],
+   "population": "200 côtés"
+  },
+  {
+   "name": "Émergence commune avec l'ilio-inguinal, puis division",
+   "frequency": "26 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26149241",
+     "read": "abstract",
+     "doi": "10.1002/ca.22592"
+    }
+   ],
+   "population": "43 côtés"
+  },
+  {
+   "name": "Tronc commun avec l'ilio-inguinal, sans division",
+   "frequency": "28 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26149241",
+     "read": "abstract",
+     "doi": "10.1002/ca.22592"
+    }
+   ],
+   "population": "43 côtés"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Exposé par les incisions du flanc et de la fosse iliaque ; une incision à moins de 1,5 cm de la crête iliaque est proposée pour le préserver.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39426671",
+     "read": "abstract",
+     "doi": "10.1016/j.avsg.2024.09.051"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "plates": [
+  {
+   "plate": "251",
+   "page": 275
+  },
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "330",
+   "page": 355
+  },
+  {
+   "plate": "485",
+   "page": 520
+  },
+  {
+   "plate": "486",
+   "page": 521
+  }
+ ],
+ "notes": [
+  "Racines : L1 (planches 251, 260), T12 et L1 (planche 485). Sources non départagées.",
+  "Les fréquences de racines publiées dans PMID 21509811 pour ce nerf ne totalisent pas 100 % dans le résumé ; seule la contribution T12-L1 est reprise.",
+  "Aucun maillage féminin disponible."
+ ]
+}

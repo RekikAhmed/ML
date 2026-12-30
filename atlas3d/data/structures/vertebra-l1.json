@@ -1,0 +1,179 @@
+{
+ "id": "vertebra-l1",
+ "ta2": null,
+ "synonyms": [
+  "L1"
+ ],
+ "description": [
+  {
+   "text": "Vertèbre lombaire : corps en avant, pédicules, lames, processus transverses, articulaires et épineux ; s'y ajoutent les processus mamillaires et accessoires.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "152",
+     "page": 169
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Les corps sont séparés par les disques et reliés par les ligaments longitudinaux, antérieur devant les corps et postérieur derrière eux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "155",
+     "page": 172
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Première lombaire, sous T12.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "241",
+     "page": 265
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Une vertèbre transitionnelle expose à une erreur de numérotation, donc d'étage opéré ; compléter l'imagerie avant le geste.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38123916",
+     "read": "abstract",
+     "doi": "10.3174/ajnr.A8071"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [
+  {
+   "name": "Vertèbre transitionnelle thoraco-lombaire",
+   "frequency": "15,3 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38123916",
+     "read": "abstract",
+     "doi": "10.3174/ajnr.A8071"
+    }
+   ],
+   "population": "450 jeunes adultes asymptomatiques, TDM"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "vertebra-t12",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "vertebra-l2",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "478",
+      "page": 513
+     }
+    ],
+    "evidence": "label"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "152",
+   "page": 169
+  },
+  {
+   "plate": "155",
+   "page": 172
+  },
+  {
+   "plate": "241",
+   "page": 265
+  },
+  {
+   "plate": "478",
+   "page": 513
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "first lumbar vertebra"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Vertebrae/VH_F_lumbar_vertebra_1"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Le modèle féminin HuBMAP possède six vertèbres lombaires (L1 à L6) au-dessus du sacrum : numérotation à trancher (variante transitionnelle possible).",
+  "Pas d'entrée TA2 propre à cette vertèbre retenue.",
+  "Morphométrie lombaire détaillée publiée (PMID 1566168, 11956922) mais valeurs non accessibles dans les résumés : dimensions laissées vides."
+ ]
+}

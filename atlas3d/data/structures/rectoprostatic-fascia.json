@@ -1,0 +1,316 @@
+{
+ "id": "rectoprostatic-fascia",
+ "ta2": 3831,
+ "synonyms": [
+  "fascia de Denonvilliers",
+  "septum rectovésical",
+  "fascia rectovésical"
+ ],
+ "description": [
+  {
+   "text": "Lame conjonctive entre le rectum en arrière, la prostate et les vésicules séminales en avant.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "atlas",
+     "plate": "376",
+     "page": 405
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "rectum",
+    "prostate",
+    "seminal-vesicle"
+   ]
+  },
+  {
+   "text": "Elle contient du tissu conjonctif et des faisceaux de muscle lisse, avec des expansions latérales proches des bandelettes neurovasculaires.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26690361",
+     "doi": "10.1007/s00192-015-2878-3",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "neurovascular-bundle-prostate"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Elle part du point le plus bas du cul-de-sac rectovésical.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "article",
+     "pmid": "8976203",
+     "doi": "10.1097/00005392-199701000-00003",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "rectovesical-pouch"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Elle descend derrière les vésicules séminales puis la prostate, devant le rectum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "seminal-vesicle",
+    "prostate",
+    "rectum"
+   ]
+  },
+  {
+   "text": "Elle adhère à la capsule prostatique, près de la base des vésicules séminales dans une série, plus bas dans une autre.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25962380",
+     "doi": "10.1186/s12894-015-0034-5",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "35286602",
+     "doi": "10.1007/s13304-022-01252-2",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "prostate",
+    "seminal-vesicle"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Elle finit en bas au centre du périnée.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "article",
+     "pmid": "26690361",
+     "doi": "10.1007/s00192-015-2878-3",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "perineal-body"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Fascia retrouvé à la dissection",
+   "frequency": "31 sur 31",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35286602",
+     "doi": "10.1007/s13304-022-01252-2",
+     "read": "abstract"
+    }
+   ],
+   "population": "31 cadavres masculins"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Sa structure variable et ses adhérences exposent à une plaie du rectum ou à une marge positive pendant la prostatectomie.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25962380",
+     "doi": "10.1186/s12894-015-0034-5",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "rectum",
+    "prostate"
+   ]
+  },
+  {
+   "text": "Le conserver pendant la chirurgie du rectum réduit les troubles urinaires et sexuels.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33878818",
+     "doi": "10.3760/cma.j.cn.441530-20210113-00019",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "prostate",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     },
+     {
+      "type": "atlas",
+      "plate": "364",
+      "page": 393
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "seminal-vesicle",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "urinary-bladder",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "376",
+      "page": 405
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "rectum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     },
+     {
+      "type": "atlas",
+      "plate": "376",
+      "page": 405
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "mesorectum",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "20706076",
+      "doi": "10.1007/DCR.0b013e3181e74525",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "superior": [
+   {
+    "target": "rectovesical-pouch",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "perineal-body",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "364",
+   "page": 393
+  },
+  {
+   "plate": "376",
+   "page": 405
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "Origine discutée : fusion des deux parois du cul-de-sac embryonnaire (PMID 8976203) ou structure née des tensions tissulaires (fœtus, PMID 25008480).",
+  "Nombre de couches discuté : une seule (PMID 8976203, 35286602), plusieurs feuillets (PMID 25962380), aucune couche discernable à l'œil nu (PMID 11044153).",
+  "L'atlas écrit « recto-prostatique » (planches 346, 364) mais « recto-vésical » planche 371.",
+  "Aucun maillage retenu pour le modèle masculin."
+ ]
+}

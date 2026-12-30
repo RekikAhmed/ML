@@ -1,0 +1,264 @@
+{
+ "id": "urethra-female",
+ "ta2": 3426,
+ "synonyms": [
+  "urètre féminin"
+ ],
+ "description": [
+  {
+   "text": "Canal court, soutenu en arrière par la paroi antérieure du vagin, entre le col vésical et le vestibule.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "348",
+     "page": 377
+    },
+    {
+     "type": "atlas",
+     "plate": "353",
+     "page": 382
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "vagina",
+    "urinary-bladder",
+    "vulva"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "longueur anatomique (sonde)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30013403",
+     "doi": "10.2147/IJWH.S161672",
+     "read": "abstract"
+    }
+   ],
+   "value": 26.25,
+   "sd": 3.59,
+   "sex": "female",
+   "population": "299 femmes avec incontinence d'effort"
+  },
+  {
+   "label": "longueur (sonde)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30178605",
+     "doi": "10.1002/nau.23805",
+     "read": "abstract"
+    }
+   ],
+   "value": 30.2,
+   "sd": 4.1,
+   "sex": "female",
+   "population": "57 femmes incontinentes"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Il naît au col de la vessie.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "348",
+     "page": 377
+    },
+    {
+     "type": "atlas",
+     "plate": "350",
+     "page": 379
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il descend derrière la symphyse et traverse le sphincter puis la membrane périnéale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "348",
+     "page": 377
+    },
+    {
+     "type": "atlas",
+     "plate": "350",
+     "page": 379
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "external-urethral-sphincter",
+    "perineal-membrane"
+   ]
+  },
+  {
+   "text": "Sa partie périnéale est noyée dans la paroi vaginale antérieure et entourée de tissu érectile, sauf en arrière.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "9598482",
+     "doi": "10.1016/S0022-5347(01)63188-4",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "vagina",
+    "clitoris"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il s'ouvre dans le vestibule, entre le clitoris et l'orifice vaginal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "356",
+     "page": 385
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "vulva",
+    "clitoris",
+    "vagina"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Le nerf pudendal commande le sphincter urétral.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "397",
+     "page": 426
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "pudendal-nerve",
+    "external-urethral-sphincter"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "La stabilité sous-urétrale dépend de l'attache du vagin et du fascia endopelvien à l'arcade tendineuse et à l'élévateur de l'anus.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8203431",
+     "doi": "10.1016/s0002-9378(94)70346-9",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "endopelvic-fascia",
+    "tendinous-arch-pelvic-fascia",
+    "levator-ani"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "retropubic-space",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "vagina",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     },
+     {
+      "type": "atlas",
+      "plate": "353",
+      "page": 382
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "urinary-bladder",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "348",
+   "page": 377
+  },
+  {
+   "plate": "350",
+   "page": 379
+  },
+  {
+   "plate": "353",
+   "page": 382
+  },
+  {
+   "plate": "356",
+   "page": 385
+  },
+  {
+   "plate": "397",
+   "page": 426
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Les deux longueurs viennent de femmes incontinentes, pas d'une population saine.",
+  "Aucun maillage retenu pour le modèle féminin."
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "id": "sacrospinous-ligament",
+ "ta2": 1852,
+ "synonyms": [
+  "Ligament sacro-épineux"
+ ],
+ "description": [
+  {
+   "text": "Il ferme, avec le ligament sacro-tubéral, les grand et petit foramens sciatiques.",
+   "targets": [
+    "sacrotuberous-ligament"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "335",
+     "page": 364
+    },
+    {
+     "type": "atlas",
+     "plate": "336",
+     "page": 365
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Bord du sacrum et du coccyx.",
+   "targets": [
+    "sacrum",
+    "coccyx"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "335",
+     "page": 364
+    },
+    {
+     "type": "atlas",
+     "plate": "336",
+     "page": 365
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Il se dirige en dehors, en avant du ligament sacro-tubéral.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "155",
+     "page": 172
+    },
+    {
+     "type": "atlas",
+     "plate": "335",
+     "page": 364
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Épine ischiatique.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "155",
+     "page": 172
+    },
+    {
+     "type": "atlas",
+     "plate": "335",
+     "page": 364
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Sacro-spinofixation : le nerf pudendal et les nerfs du coccygien et de l'élévateur longent le tiers latéral ; le segment moyen porte le moins de nerfs et d'artères.",
+   "sex": "female",
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29016507",
+     "read": "abstract",
+     "doi": "10.1097/AOG.0000000000002324"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Le pédicule pudendal passe au plus à 5,5 mm en dedans de l'épine : piquer en bas, en dedans, près du sacrum.",
+   "sex": "female",
+   "targets": [
+    "internal-pudendal-artery",
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11803104",
+     "read": "abstract",
+     "doi": "10.1016/s0301-2115(01)00507-3"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Les nerfs des muscles du plancher risquent davantage d'être piégés que le nerf pudendal.",
+   "sex": "female",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29016507",
+     "read": "abstract",
+     "doi": "10.1097/AOG.0000000000002324"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11803104",
+     "read": "abstract",
+     "doi": "10.1016/s0301-2115(01)00507-3"
+    }
+   ],
+   "value": 43.04,
+   "sd": 6.58,
+   "sex": "female",
+   "population": "9 hémi-bassins féminins"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Rameau rectal inférieur perforant le ligament",
+   "frequency": "8 côtés sur 73 (11 %)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15768420",
+     "read": "abstract",
+     "doi": "10.1002/ca.20084"
+    }
+   ],
+   "population": "37 cadavres"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "coccygeus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "sacrotuberous-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "155",
+      "page": 172
+     },
+     {
+      "type": "atlas",
+      "plate": "335",
+      "page": 364
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "pudendal-nerve",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "15768420",
+      "read": "abstract",
+      "doi": "10.1002/ca.20084"
+     },
+     {
+      "type": "article",
+      "pmid": "26070708",
+      "read": "abstract",
+      "doi": "10.1016/j.ajog.2015.06.009"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "superior": [
+   {
+    "target": "inferior-gluteal-artery",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "29016507",
+      "read": "abstract",
+      "doi": "10.1097/AOG.0000000000002324"
+     }
+    ],
+    "evidence": "text",
+    "note": "sortie environ 16 mm au-dessus"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "155",
+   "page": 172
+  },
+  {
+   "plate": "335",
+   "page": 364
+  },
+  {
+   "plate": "336",
+   "page": 365
+  },
+  {
+   "plate": "337",
+   "page": 366
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Sacrospinous ligament.r"
+    ],
+    "L": [
+     "Sacrospinous ligament.l"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à BodyParts3D : recalage nécessaire avant affichage."
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage."
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "id": "deep-transverse-perineal",
+ "ta2": 2420,
+ "synonyms": [
+  "Transverse profond du périnée"
+ ],
+ "description": [
+  {
+   "text": "Plan transversal au-dessus de la membrane du périnée.",
+   "targets": [
+    "perineal-membrane"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "358",
+     "page": 387
+    },
+    {
+     "type": "atlas",
+     "plate": "363",
+     "page": 392
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Chez l'homme, il contient les glandes bulbo-urétrales.",
+   "sex": "male",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "247",
+     "page": 271
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Sa nature est discutée : muscle lisse pour certains, surtout tissu conjonctif pour d'autres.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "40610722",
+     "read": "abstract",
+     "doi": "10.1038/s41598-025-09585-9"
+    },
+    {
+     "type": "article",
+     "pmid": "41123084",
+     "read": "abstract",
+     "doi": "10.1111/joa.70057"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Branches ischio-pubiennes.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "363",
+     "page": 392
+    },
+    {
+     "type": "article",
+     "pmid": "41123084",
+     "read": "abstract",
+     "doi": "10.1111/joa.70057"
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Fibres transversales entre les deux branches.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "363",
+     "page": 392
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Corps périnéal, avec croisement des fibres.",
+   "targets": [
+    "perineal-body"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16158980",
+     "read": "abstract",
+     "doi": "10.1111/j.1447-073x.2005.00109.x"
+    },
+    {
+     "type": "article",
+     "pmid": "17909903",
+     "read": "abstract",
+     "doi": "10.1007/s10350-007-9064-8"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerf dorsal du pénis, branche terminale du nerf pudendal.",
+   "sex": "male",
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "391",
+     "page": 420
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "De fins nerfs venus du pédicule vasculo-nerveux le traversent.",
+   "sex": "male",
+   "targets": [
+    "neurovascular-bundle-prostate"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21144644",
+     "read": "abstract",
+     "doi": "10.1016/j.eururo.2010.11.030"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Épaisseur de la plaque tissulaire de l'espace profond",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41123084",
+     "read": "abstract",
+     "doi": "10.1111/joa.70057"
+    }
+   ],
+   "min": 4,
+   "max": 5,
+   "population": "10 donneurs, 82 ans en moyenne"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Muscle en lame distincte à la dissection",
+   "frequency": "24,7 % (23 côtés sur 93)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17319611",
+     "read": "abstract",
+     "doi": "10.1016/j.aanat.2006.06.014"
+    }
+   ],
+   "population": "Japon, 59 cadavres masculins âgés"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "external-urethral-sphincter",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "rectum",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "21144644",
+      "read": "abstract",
+      "doi": "10.1016/j.eururo.2010.11.030"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "perineal-membrane",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "358",
+      "page": 387
+     },
+     {
+      "type": "atlas",
+      "plate": "363",
+      "page": 392
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "levator-ani",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "21144644",
+      "read": "abstract",
+      "doi": "10.1016/j.eururo.2010.11.030"
+     }
+    ],
+    "evidence": "text"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "247",
+   "page": 271
+  },
+  {
+   "plate": "358",
+   "page": 387
+  },
+  {
+   "plate": "363",
+   "page": 392
+  },
+  {
+   "plate": "391",
+   "page": 420
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Aucun maillage masculin ni féminin disponible dans les sources.",
+  "Contradiction : l'atlas dessine un muscle net dans les deux sexes ; les études histologiques récentes ne retrouvent pas de muscle strié bien défini (PMID 41123084) ou décrivent un muscle lisse (PMID 40610722)."
+ ]
+}

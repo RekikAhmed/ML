@@ -1,0 +1,126 @@
+{
+ "id": "prostate-peripheral-zone",
+ "ta2": 3649,
+ "synonyms": [
+  "zone périphérique"
+ ],
+ "description": [
+  {
+   "text": "Elle représente plus de 70 % de la prostate glandulaire et forme un disque dont les conduits rayonnent en dehors de l'urètre, à côté et en aval du colliculus séminal.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7279811",
+     "doi": "10.1002/pros.2990020105",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "urethra-male",
+    "prostate"
+   ]
+  },
+  {
+   "text": "À l'apex, sa partie antérieure domine et peut toucher largement le stroma antérieur.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18049129",
+     "doi": "10.1097/PAP.0b013e3181597a9c",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "prostate-anterior-stroma"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Presque tous les carcinomes de la série de McNeal y naissent.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7279811",
+     "doi": "10.1002/pros.2990020105",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "prostate-anterior-stroma",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "7279811",
+      "doi": "10.1002/pros.2990020105",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "prostate-central-zone",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "7279811",
+      "doi": "10.1002/pros.2990020105",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "hubmap_m",
+   "objects": {
+    "M": [
+     "VH_M_Prostate/VH_M_peripheral_zone_of_prostate_L",
+     "VH_M_Prostate/VH_M_peripheral_zone_of_prostate_R"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "dimensions"
+ ],
+ "notes": [
+  "L'atlas ne montre pas cette zone."
+ ]
+}

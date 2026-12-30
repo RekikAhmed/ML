@@ -1,0 +1,263 @@
+{
+ "id": "lateral-femoral-cutaneous-nerve",
+ "ta2": 6521,
+ "synonyms": [
+  "Nerf cutané latéral de la cuisse",
+  "Nerf fémoro-cutané"
+ ],
+ "description": [
+  {
+   "text": "Nerf sensitif de la face latérale de la cuisse.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "486",
+     "page": 521
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "inguinal-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "255",
+      "page": 279
+     }
+    ],
+    "evidence": "image",
+    "note": "Au point de sortie du bassin."
+   }
+  ],
+  "posterior": [
+   {
+    "target": "iliacus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "255",
+      "page": 279
+     },
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "femoral-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "255",
+      "page": 279
+     },
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Lateral femoral cutaneous nerve.r"
+    ],
+    "L": [
+     "Lateral femoral cutaneous nerve.l"
+    ]
+   }
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "L2 et L3.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "lumbar-plexus"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Sort au bord latéral du psoas, traverse la fosse iliaque devant le muscle iliaque, sous son fascia.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "255",
+     "page": 279
+    },
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "psoas-major",
+    "iliacus"
+   ]
+  },
+  {
+   "text": "Passe sous le ligament inguinal, en moyenne 1,9 cm en dedans de l'épine iliaque antérosupérieure.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27115766",
+     "read": "abstract",
+     "doi": "10.1007/s10029-016-1493-7"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "inguinal-ligament",
+    "hip-bone"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Peau de la face latérale de la cuisse.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "486",
+     "page": 521
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Origine aberrante ou bifurcation du nerf",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20140146",
+     "read": "abstract",
+     "doi": "10.1179/106698109791352201"
+    }
+   ],
+   "population": "34 plexus"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Garder au moins 3 cm de distance de l'épine iliaque antérosupérieure pour éviter sa lésion.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27115766",
+     "read": "abstract",
+     "doi": "10.1007/s10029-016-1493-7"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Un trajet proche ou latéral à l'épine iliaque est associé à la méralgie paresthésique.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "40156310",
+     "read": "abstract",
+     "doi": "10.1002/ca.24273"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "plates": [
+  {
+   "plate": "255",
+   "page": 279
+  },
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "389",
+   "page": 418
+  },
+  {
+   "plate": "485",
+   "page": 520
+  },
+  {
+   "plate": "486",
+   "page": 521
+  }
+ ],
+ "notes": [
+  "Aucun maillage féminin disponible."
+ ]
+}

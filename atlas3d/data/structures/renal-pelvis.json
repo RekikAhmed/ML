@@ -1,0 +1,297 @@
+{
+ "id": "renal-pelvis",
+ "ta2": 3384,
+ "synonyms": [
+  "bassinet"
+ ],
+ "description": [
+  {
+   "text": "Entonnoir formé par la réunion des calices majeurs ; il se continue par l'uretère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "major-calyces",
+    "ureter"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Il naît dans le sinus rénal, à la réunion des calices majeurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "major-calyces"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il sort par le hile et se dirige en dedans et en bas.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "renal-hilum"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il se rétrécit et devient l'uretère, en dedans du pôle inférieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    },
+    {
+     "type": "atlas",
+     "plate": "329",
+     "page": 354
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ureter"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Des branches pelviennes viennent de l'artère rénale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "renal-artery"
+   ]
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Pelvis dans le rein (intrarénal)",
+   "frequency": "78 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33899205",
+     "doi": "10.5603/FM.a2021.0041",
+     "read": "abstract"
+    }
+   ],
+   "population": "82 reins d'autopsie, Turquie"
+  },
+  {
+   "name": "Pelvis à la limite du rein",
+   "frequency": "13,4 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33899205",
+     "doi": "10.5603/FM.a2021.0041",
+     "read": "abstract"
+    }
+   ],
+   "population": "82 reins d'autopsie, Turquie"
+  },
+  {
+   "name": "Pelvis hors du rein (extrarénal)",
+   "frequency": "6,1 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33899205",
+     "doi": "10.5603/FM.a2021.0041",
+     "read": "abstract"
+    }
+   ],
+   "population": "82 reins d'autopsie, Turquie"
+  },
+  {
+   "name": "Absence de pelvis",
+   "frequency": "2,4 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33899205",
+     "doi": "10.5603/FM.a2021.0041",
+     "read": "abstract"
+    }
+   ],
+   "population": "82 reins d'autopsie, Turquie"
+  }
+ ],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "renal-vein",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "renal-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     },
+     {
+      "type": "article",
+      "pmid": "37602117",
+      "doi": "10.7759/cureus.42165",
+      "read": "fulltext"
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "renal-artery-posterior-division",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "312",
+      "page": 337
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "329",
+      "page": 354
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "ureter",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "major-calyces",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "311",
+   "page": 336
+  },
+  {
+   "plate": "312",
+   "page": 337
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "329",
+   "page": 354
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Renal pelvis.r"
+    ],
+    "L": [
+     "Renal pelvis.l"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé vers le haut par rapport à bp3d : recaler avant usage."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Ureter_R/VH_F_renal_pelvis_R"
+    ],
+    "L": [
+     "VH_F_Ureter_L/VH_F_renal_pelvis_L"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Le pelvis n'est pas toujours en arrière des vaisseaux : postérieur dans 66,3 % des 205 reins (PMID 37602117)."
+ ]
+}

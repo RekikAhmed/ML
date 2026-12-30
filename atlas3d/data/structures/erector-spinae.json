@@ -1,0 +1,214 @@
+{
+ "id": "erector-spinae",
+ "ta2": 2254,
+ "synonyms": [
+  "Muscles érecteurs du rachis"
+ ],
+ "description": [
+  {
+   "text": "Trois colonnes de dehors en dedans : ilio-costal, longissimus, épineux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "169",
+     "page": 186
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Engainés par le fascia thoraco-lombaire.",
+   "targets": [
+    "thoracolumbar-fascia"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "173",
+     "page": 190
+    },
+    {
+     "type": "article",
+     "pmid": "22630613",
+     "read": "abstract",
+     "doi": "10.1111/j.1469-7580.2012.01511.x"
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Masse commune sur le sacrum et la région lombaire.",
+   "targets": [
+    "sacrum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "169",
+     "page": 186
+    },
+    {
+     "type": "atlas",
+     "plate": "170",
+     "page": 187
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Il monte derrière les processus transverses.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "169",
+     "page": 186
+    },
+    {
+     "type": "atlas",
+     "plate": "173",
+     "page": 190
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Côtes et vertèbres sus-jacentes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "169",
+     "page": 186
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "quadratus-lumborum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "vertebra-l2",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "serratus-posterior-inferior",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "168",
+      "page": 185
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "latissimus-dorsi",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "168",
+      "page": 185
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "168",
+   "page": 185
+  },
+  {
+   "plate": "169",
+   "page": 186
+  },
+  {
+   "plate": "170",
+   "page": 187
+  },
+  {
+   "plate": "173",
+   "page": 190
+  },
+  {
+   "plate": "330",
+   "page": 355
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right iliocostalis lumborum",
+     "right iliocostalis thoracis",
+     "right longissimus thoracis",
+     "right spinalis thoracis"
+    ],
+    "L": [
+     "left iliocostalis lumborum",
+     "left iliocostalis thoracis",
+     "left longissimus thoracis",
+     "left spinalis thoracis"
+    ]
+   },
+   "note": "Parties lombaires et thoraciques seulement."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage."
+ ]
+}

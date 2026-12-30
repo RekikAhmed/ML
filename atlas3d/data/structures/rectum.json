@@ -1,0 +1,883 @@
+{
+ "id": "rectum",
+ "ta2": 2998,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Segment terminal devant le sacrum et le coccyx, avec trois plis transversaux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "371",
+     "page": 400
+    },
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "targets": [
+    "sacrum",
+    "coccyx"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Le péritoine se réfléchit sur sa face antérieure ; la partie basse est sous-péritonéale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "371",
+     "page": 400
+    }
+   ],
+   "targets": [
+    "parietal-peritoneum"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Marge anale – jonction rectosigmoïdienne",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "min": 150,
+   "max": 170,
+   "population": "Valeur légendée dans l'atlas"
+  },
+  {
+   "label": "Marge anale – pli transversal supérieur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "min": 110,
+   "max": 130,
+   "population": "Valeur légendée dans l'atlas"
+  },
+  {
+   "label": "Marge anale – pli transversal moyen",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "min": 80,
+   "max": 90,
+   "population": "Valeur légendée dans l'atlas"
+  },
+  {
+   "label": "Marge anale – pli transversal inférieur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "min": 50,
+   "max": 60,
+   "population": "Valeur légendée dans l'atlas"
+  },
+  {
+   "label": "Marge anale – réflexion péritonéale antérieure",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15657658",
+     "doi": "10.1007/s10350-004-0740-7",
+     "read": "abstract"
+    }
+   ],
+   "value": 97,
+   "population": "50 patients opérés, États-Unis",
+   "sex": "male"
+  },
+  {
+   "label": "Marge anale – réflexion péritonéale antérieure",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15657658",
+     "doi": "10.1007/s10350-004-0740-7",
+     "read": "abstract"
+    }
+   ],
+   "value": 90,
+   "population": "50 patients opérés, États-Unis",
+   "sex": "female"
+  },
+  {
+   "label": "Marge anale – réflexion péritonéale latérale",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15657658",
+     "doi": "10.1007/s10350-004-0740-7",
+     "read": "abstract"
+    }
+   ],
+   "value": 128,
+   "population": "50 patients opérés, États-Unis",
+   "sex": "male"
+  },
+  {
+   "label": "Marge anale – réflexion péritonéale latérale",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15657658",
+     "doi": "10.1007/s10350-004-0740-7",
+     "read": "abstract"
+    }
+   ],
+   "value": 122,
+   "population": "50 patients opérés, États-Unis",
+   "sex": "female"
+  },
+  {
+   "label": "Marge anale – réflexion péritonéale postérieure",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15657658",
+     "doi": "10.1007/s10350-004-0740-7",
+     "read": "abstract"
+    }
+   ],
+   "value": 155,
+   "population": "50 patients opérés, États-Unis",
+   "sex": "male"
+  },
+  {
+   "label": "Marge anale – réflexion péritonéale postérieure",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15657658",
+     "doi": "10.1007/s10350-004-0740-7",
+     "read": "abstract"
+    }
+   ],
+   "value": 148,
+   "population": "50 patients opérés, États-Unis",
+   "sex": "female"
+  },
+  {
+   "label": "Hauteur de la réflexion péritonéale antérieure à l'IRM",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37491172",
+     "doi": "10.3760/cma.j.cn112139-20230408-00149",
+     "read": "abstract"
+    }
+   ],
+   "value": 95.1,
+   "sd": 12.7,
+   "population": "98 témoins sans cancer du rectum, Chine"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "urinary-bladder",
+    "sex": "male",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ]
+   },
+   {
+    "target": "rectovesical-pouch",
+    "sex": "male",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ]
+   },
+   {
+    "target": "seminal-vesicle",
+    "sex": "male",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     },
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     }
+    ]
+   },
+   {
+    "target": "prostate",
+    "sex": "male",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     }
+    ]
+   },
+   {
+    "target": "rectoprostatic-fascia",
+    "sex": "male",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ]
+   },
+   {
+    "target": "rectouterine-pouch",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     }
+    ]
+   },
+   {
+    "target": "vagina",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     },
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     }
+    ]
+   },
+   {
+    "target": "uterus",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     },
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     }
+    ]
+   },
+   {
+    "target": "rectovaginal-septum",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "345",
+      "page": 374
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "sacrum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     },
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     }
+    ]
+   },
+   {
+    "target": "coccyx",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "342",
+      "page": 371
+     },
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     }
+    ]
+   },
+   {
+    "target": "median-sacral-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "288",
+      "page": 312
+     }
+    ]
+   },
+   {
+    "target": "superior-rectal-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "378",
+      "page": 407
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "sigmoid-colon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "276",
+      "page": 300
+     },
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     }
+    ]
+   }
+  ],
+  "inferior": [
+   {
+    "target": "anal-canal",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     },
+     {
+      "type": "atlas",
+      "plate": "373",
+      "page": 402
+     }
+    ]
+   },
+   {
+    "target": "levator-ani",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "276",
+      "page": 300
+     },
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Jonction rectosigmoïdienne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "276",
+     "page": 300
+    },
+    {
+     "type": "atlas",
+     "plate": "371",
+     "page": 400
+    }
+   ],
+   "targets": [
+    "sigmoid-colon"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend devant le sacrum et le coccyx, vers le plancher pelvien.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "323",
+     "page": 348
+    },
+    {
+     "type": "atlas",
+     "plate": "342",
+     "page": 371
+    },
+    {
+     "type": "atlas",
+     "plate": "371",
+     "page": 400
+    }
+   ],
+   "targets": [
+    "sacrum",
+    "coccyx",
+    "levator-ani"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Jonction anorectale, au niveau du muscle élévateur de l'anus.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "371",
+     "page": 400
+    },
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "targets": [
+    "anal-canal",
+    "levator-ani"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère rectale supérieure, terminaison de la mésentérique inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    },
+    {
+     "type": "atlas",
+     "plate": "378",
+     "page": 407
+    }
+   ],
+   "targets": [
+    "superior-rectal-artery",
+    "inferior-mesenteric-artery"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Artères rectales moyennes, issues des iliaques internes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    },
+    {
+     "type": "atlas",
+     "plate": "378",
+     "page": 407
+    }
+   ],
+   "targets": [
+    "middle-rectal-artery"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Artères rectales inférieures, issues des pudendales internes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    },
+    {
+     "type": "atlas",
+     "plate": "378",
+     "page": 407
+    }
+   ],
+   "targets": [
+    "internal-pudendal-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veine rectale supérieure, vers la mésentérique inférieure puis la veine porte.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ],
+   "targets": [
+    "superior-rectal-vein",
+    "inferior-mesenteric-vein",
+    "portal-vein"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Veines rectales moyennes, vers les iliaques internes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ],
+   "targets": [
+    "internal-iliac-vein"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Veines rectales inférieures, vers les pudendales internes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ],
+   "targets": [
+    "internal-pudendal-vein",
+    "portocaval-anastomoses"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds rectaux supérieurs, puis mésentériques inférieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "targets": [
+    "inferior-mesenteric-nodes"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Voie moyenne : nœuds iliaques internes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "targets": [
+    "internal-iliac-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus rectal, issu du plexus hypogastrique inférieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "302",
+     "page": 326
+    },
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    }
+   ],
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Fibres des nerfs splanchniques pelviens.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "302",
+     "page": 326
+    },
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    }
+   ],
+   "targets": [
+    "pelvic-splanchnic-nerves"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Plaie du rectum en prostatectomie radicale : 0,58 % (IC 95 % 0,46–0,73) ; ouverte 1,25 %, laparoscopique 1,25 %, robotique 0,08 %, de rattrapage 6,01 %.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37213241",
+     "doi": "10.1016/j.euros.2023.03.017",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "prostate"
+   ],
+   "sex": "male",
+   "evidence": "text"
+  },
+  {
+   "text": "Prostatectomie de rattrapage : 0 à 28 % selon les séries.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22280856",
+     "doi": "10.1016/j.eururo.2012.01.022",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "prostate"
+   ],
+   "sex": "male",
+   "evidence": "text"
+  },
+  {
+   "text": "Fistule recto-urinaire : de moins de 0,01 % à 1,5 % selon les séries.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42069871",
+     "doi": "10.1038/s41391-026-01114-7",
+     "read": "abstract"
+    }
+   ],
+   "sex": "male",
+   "evidence": "text"
+  },
+  {
+   "text": "Vers S4, le ligament rectosacral fixe la paroi postérieure ; le reconnaître et le couper évite la plaie du rectum et l'entrée dans l'espace présacré.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33306535",
+     "doi": "10.1097/DCR.0000000000001778",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "sacrum"
+   ],
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "276",
+   "page": 300
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "296",
+   "page": 320
+  },
+  {
+   "plate": "302",
+   "page": 326
+  },
+  {
+   "plate": "323",
+   "page": 348
+  },
+  {
+   "plate": "342",
+   "page": 371
+  },
+  {
+   "plate": "345",
+   "page": 374
+  },
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "371",
+   "page": 400
+  },
+  {
+   "plate": "373",
+   "page": 402
+  },
+  {
+   "plate": "378",
+   "page": 407
+  },
+  {
+   "plate": "379",
+   "page": 408
+  },
+  {
+   "plate": "390",
+   "page": 419
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "rectum"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "SBU_F_Intestine_Large/VH_F_rectum"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Distances des plis lues dans la légende de la planche 373, sans population précisée.",
+  "La réflexion péritonéale est plus haute en peropératoire que dans les séries d'autopsie, selon les auteurs du PMID 15657658."
+ ]
+}

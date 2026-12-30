@@ -1,0 +1,402 @@
+{
+ "id": "prostate",
+ "ta2": 3637,
+ "synonyms": [
+  "glande prostatique"
+ ],
+ "description": [
+  {
+   "text": "Glande impaire sous la vessie, traversée par l'urètre et par les conduits éjaculateurs ; elle a une base en haut et un apex en bas.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder",
+    "urethra-male",
+    "ejaculatory-duct"
+   ]
+  },
+  {
+   "text": "Le modèle de McNeal y distingue une zone périphérique, une zone centrale, une région préprostatique avec la zone de transition, et un stroma antérieur.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7279811",
+     "doi": "10.1002/pros.2990020105",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "prostate-peripheral-zone",
+    "prostate-central-zone",
+    "prostate-transition-zone",
+    "prostate-anterior-stroma"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "volume moyen (échographie)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23409401",
+     "read": "abstract"
+    }
+   ],
+   "value": 42.0,
+   "sex": "male",
+   "population": "384 hommes de 40 à 90 ans consultant en échographie, Éthiopie"
+  },
+  {
+   "label": "volume médian (IRM)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "40256658",
+     "doi": "10.1016/j.euros.2025.03.014",
+     "read": "abstract"
+    }
+   ],
+   "value": 27.0,
+   "sex": "male",
+   "population": "47 hommes de 47 à 52 ans, PSA normal"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Branches urétrales et capsulaires de l'artère vésicale inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "inferior-vesical-artery"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "Plexus veineux prostatique, relié au plexus rétropubien.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "dorsal-venous-complex"
+   ]
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Le drainage dominant suit l'artère vésicale inférieure et gagne le groupe iliaque interne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "inferior-vesical-artery",
+    "internal-iliac-nodes"
+   ]
+  },
+  {
+   "text": "Drainages accessoires : groupe iliaque externe en passant par la vessie, et groupe sacral en longeant le rectum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "external-iliac-nodes",
+    "sacral-nodes"
+   ]
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus prostatique, issu du plexus hypogastrique inférieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    },
+    {
+     "type": "atlas",
+     "plate": "396",
+     "page": 425
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Plaie du rectum dans 0,58 % des prostatectomies radicales ; 6,01 % après radiothérapie.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37213241",
+     "doi": "10.1016/j.euros.2023.03.017",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "rectum"
+   ]
+  },
+  {
+   "text": "Les nerfs caverneux longent la face dorsolatérale, de la base à l'apex ; après chirurgie qui les conserve, 15 hommes sur 22 ont retrouvé l'érection.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "3382190",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "cavernous-nerves",
+    "neurovascular-bundle-prostate"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "retropubic-space",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "pubovesical-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "label"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "rectoprostatic-fascia",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     },
+     {
+      "type": "atlas",
+      "plate": "364",
+      "page": 393
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "rectum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "urinary-bladder",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     },
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "seminal-vesicle",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "external-urethral-sphincter",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     },
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "perineal-membrane",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "levator-ani",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     },
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "neurovascular-bundle-prostate",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "19537059",
+      "doi": "10.1016/s0210-4806(09)74135-x",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "348",
+   "page": 377
+  },
+  {
+   "plate": "350",
+   "page": 379
+  },
+  {
+   "plate": "364",
+   "page": 393
+  },
+  {
+   "plate": "383",
+   "page": 412
+  },
+  {
+   "plate": "388",
+   "page": 417
+  },
+  {
+   "plate": "390",
+   "page": 419
+  },
+  {
+   "plate": "396",
+   "page": 425
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "prostate"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "L'atlas (planche 364) divise la glande en lobes et non en zones de McNeal : les deux découpages ne se superposent pas.",
+  "L'atlas légende une capsule ; une revue (PMID 19537059) n'y voit qu'une bande fibromusculaire incomplète.",
+  "Volume : la moyenne de 42 cm3 vient d'hommes de plus de 40 ans, dont certains avec troubles urinaires."
+ ]
+}

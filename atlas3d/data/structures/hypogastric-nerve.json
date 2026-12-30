@@ -1,0 +1,248 @@
+{
+ "id": "hypogastric-nerve",
+ "ta2": 6714,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Cordon sympathique pair qui relie les plexus hypogastriques supérieur et inférieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    },
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    },
+    {
+     "type": "atlas",
+     "plate": "392",
+     "page": 421
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "sacrum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "392",
+      "page": 421
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "superior-hypogastric-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     },
+     {
+      "type": "atlas",
+      "plate": "392",
+      "page": 421
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "inferior-hypogastric-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     },
+     {
+      "type": "atlas",
+      "plate": "392",
+      "page": 421
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "rectum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "319",
+      "page": 344
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [
+  {
+   "label": "Largeur médiane",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27956200",
+     "read": "abstract",
+     "doi": "10.1016/j.ajog.2016.12.002"
+    }
+   ],
+   "value": 3.5,
+   "sex": "female",
+   "population": "17 cadavres"
+  },
+  {
+   "label": "Distance de formation sous le promontoire (médiane)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27956200",
+     "read": "abstract",
+     "doi": "10.1016/j.ajog.2016.12.002"
+    }
+   ],
+   "value": 23,
+   "sex": "female",
+   "population": "17 cadavres"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Division du plexus hypogastrique supérieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    },
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "superior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend dans le bassin devant le sacrum, puis sur le côté du rectum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "392",
+     "page": 421
+    },
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "sacrum",
+    "rectum"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Plexus hypogastrique inférieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    },
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Très proche du ligament utérosacral : 0,5 mm à droite et 0 mm à gauche en médiane.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27956200",
+     "read": "abstract",
+     "doi": "10.1016/j.ajog.2016.12.002"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female",
+   "targets": [
+    "uterosacral-ligament"
+   ]
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "plates": [
+  {
+   "plate": "297",
+   "page": 321
+  },
+  {
+   "plate": "319",
+   "page": 344
+  },
+  {
+   "plate": "390",
+   "page": 419
+  },
+  {
+   "plate": "392",
+   "page": 421
+  },
+  {
+   "plate": "397",
+   "page": 426
+  }
+ ],
+ "notes": [
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

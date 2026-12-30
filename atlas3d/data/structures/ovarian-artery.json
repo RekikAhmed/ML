@@ -1,0 +1,312 @@
+{
+ "id": "ovarian-artery",
+ "ta2": 4285,
+ "synonyms": [
+  "Artère utéro-ovarienne"
+ ],
+ "description": [
+  {
+   "text": "Artère longue et fine qui descend du rétropéritoine à l'ovaire.",
+   "evidence": "image",
+   "targets": [
+    "ovary"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la face antérieure de l'aorte abdominale, sous les artères rénales.",
+   "evidence": "image",
+   "targets": [
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend sur le muscle grand psoas et croise l'uretère en avant.",
+   "evidence": "image",
+   "targets": [
+    "psoas-major",
+    "ureter"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    },
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    }
+   ]
+  },
+  {
+   "text": "L'artère droite croise la face antérieure de la veine cave inférieure.",
+   "side": "R",
+   "evidence": "image",
+   "targets": [
+    "inferior-vena-cava"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  },
+  {
+   "text": "Croise les vaisseaux iliaques externes et gagne le pelvis dans le ligament suspenseur de l'ovaire.",
+   "evidence": "image",
+   "targets": [
+    "external-iliac-artery",
+    "suspensory-ligament-ovary"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    },
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Atteint l'ovaire ; des rameaux ovariques de l'artère utérine arrivent aussi à l'ovaire.",
+   "evidence": "image",
+   "targets": [
+    "ovary",
+    "uterine-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    },
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "ureter",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     },
+     {
+      "type": "atlas",
+      "plate": "380",
+      "page": 409
+     }
+    ]
+   },
+   {
+    "target": "psoas-major",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ]
+   },
+   {
+    "target": "inferior-vena-cava",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "258",
+      "page": 282
+     },
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   },
+   {
+    "target": "external-iliac-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "380",
+      "page": 409
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Artère gonadique unique née de l'aorte",
+   "frequency": "98,72 %",
+   "population": "méta-analyse, hommes et femmes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41111258",
+     "doi": "10.5115/acb.25.161",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Artère gonadique accessoire",
+   "frequency": "1,12 %",
+   "population": "méta-analyse, hommes et femmes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41111258",
+     "doi": "10.5115/acb.25.161",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Origine sur l'artère rénale",
+   "frequency": "5,52 %",
+   "population": "méta-analyse, hommes et femmes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41111258",
+     "doi": "10.5115/acb.25.161",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Trajet arqué autour des vaisseaux rénaux",
+   "frequency": "9,76 %",
+   "population": "méta-analyse, hommes et femmes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41111258",
+     "doi": "10.5115/acb.25.161",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "316",
+   "page": 341
+  },
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "380",
+   "page": 409
+  },
+  {
+   "plate": "384",
+   "page": 413
+  }
+ ],
+ "notes": [
+  "PMID 41111258 : « origine aortique unique 98,72 % » et « origine rénale 5,52 % » sont des prévalences groupées séparément, leur somme dépasse 100 %.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

@@ -1,0 +1,491 @@
+{
+ "id": "stomach",
+ "ta2": 2901,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Comprend cardia, fundus, corps, antre et canal pylorique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Le petit omentum s'attache à la petite courbure, le grand omentum à la grande courbure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    }
+   ],
+   "targets": [
+    "lesser-omentum",
+    "greater-omentum"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "liver",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     },
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     }
+    ],
+    "note": "lobe gauche ; empreinte gastrique sur le foie"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "omental-bursa",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   },
+   {
+    "target": "pancreas",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   },
+   {
+    "target": "adrenal-gland",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ]
+   },
+   {
+    "target": "kidney",
+    "side": "L",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "note": "aire gastrique de la face antérieure du rein gauche"
+   },
+   {
+    "target": "splenic-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "283",
+      "page": 307
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "diaphragm",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     }
+    ]
+   },
+   {
+    "target": "abdominal-oesophagus",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     }
+    ]
+   }
+  ],
+  "inferior": [
+   {
+    "target": "transverse-colon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     },
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     }
+    ]
+   },
+   {
+    "target": "greater-omentum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     },
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     }
+    ]
+   },
+   {
+    "target": "transverse-mesocolon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "spleen",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     },
+     {
+      "type": "atlas",
+      "plate": "282",
+      "page": 306
+     }
+    ]
+   }
+  ]
+ },
+ "origin": [
+  {
+   "text": "Cardia, à la suite de l'œsophage abdominal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    }
+   ],
+   "targets": [
+    "abdominal-oesophagus"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Du cardia au pylore, de gauche à droite, par le fundus, le corps et l'antre.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Pylore, qui ouvre dans la partie supérieure du duodénum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    },
+    {
+     "type": "atlas",
+     "plate": "270",
+     "page": 294
+    }
+   ],
+   "targets": [
+    "duodenum"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Petite courbure : artères gastriques gauche et droite.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    }
+   ],
+   "targets": [
+    "left-gastric-artery"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Grande courbure : artères gastro-omentales gauche (splénique) et droite (gastroduodénale).",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    }
+   ],
+   "targets": [
+    "splenic-artery",
+    "gastroduodenal-artery"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Fundus : artères gastriques courtes, venues de la région splénique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    }
+   ],
+   "targets": [
+    "splenic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines gastriques gauche et droite vers la veine porte.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    }
+   ],
+   "targets": [
+    "portal-vein"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Veines gastriques courtes et gastro-omentale gauche vers la veine splénique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    }
+   ],
+   "targets": [
+    "splenic-vein"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Veine gastro-omentale droite vers la veine mésentérique supérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds gastriques gauches, gastro-omentaux, pyloriques et spléniques, puis nœuds cœliaques et citerne du chyle.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "293",
+     "page": 317
+    }
+   ],
+   "targets": [
+    "coeliac-nodes",
+    "cisterna-chyli"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Troncs vagaux antérieur et postérieur ; plexus cœliaque par les plexus périartériels.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "298",
+     "page": 322
+    },
+    {
+     "type": "atlas",
+     "plate": "299",
+     "page": 323
+    }
+   ],
+   "targets": [
+    "coeliac-plexus"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "261",
+   "page": 285
+  },
+  {
+   "plate": "264",
+   "page": 288
+  },
+  {
+   "plate": "265",
+   "page": 289
+  },
+  {
+   "plate": "267",
+   "page": 291
+  },
+  {
+   "plate": "270",
+   "page": 294
+  },
+  {
+   "plate": "277",
+   "page": 301
+  },
+  {
+   "plate": "282",
+   "page": 306
+  },
+  {
+   "plate": "283",
+   "page": 307
+  },
+  {
+   "plate": "289",
+   "page": 313
+  },
+  {
+   "plate": "293",
+   "page": 317
+  },
+  {
+   "plate": "298",
+   "page": 322
+  },
+  {
+   "plate": "299",
+   "page": 323
+  },
+  {
+   "plate": "308",
+   "page": 333
+  },
+  {
+   "plate": "323",
+   "page": 348
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "stomach"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Pas de maillage féminin dans HuBMAP.",
+  "Dimensions : aucune série d'adultes normaux trouvée sur PubMed."
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "id": "inferior-phrenic-vein",
+ "ta2": 4992,
+ "synonyms": [
+  "Veine diaphragmatique inférieure"
+ ],
+ "description": [
+  {
+   "text": "Veine de la face inférieure du diaphragme.",
+   "evidence": "image",
+   "targets": [
+    "diaphragm"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Se forme sous le diaphragme.",
+   "evidence": "image",
+   "targets": [
+    "diaphragm"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "La branche descendante gauche longe le bord médial de la glande surrénale.",
+   "side": "L",
+   "evidence": "image",
+   "targets": [
+    "adrenal-gland"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "La veine droite se jette dans la veine cave inférieure.",
+   "side": "R",
+   "evidence": "image",
+   "targets": [
+    "inferior-vena-cava"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    }
+   ]
+  },
+  {
+   "text": "La veine gauche rejoint la veine cave inférieure et envoie une branche descendante à la veine surrénale gauche, donc vers la veine rénale gauche.",
+   "side": "L",
+   "evidence": "image",
+   "targets": [
+    "inferior-vena-cava",
+    "suprarenal-vein",
+    "renal-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "diaphragm",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "258",
+      "page": 282
+     },
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "adrenal-gland",
+    "side": "L",
+    "evidence": "image",
+    "note": "branche descendante seulement",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "258",
+      "page": 282
+     },
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Anastomose entre veines surrénale gauche et phrénique inférieure",
+   "frequency": "90 %",
+   "population": "côtés gauches d'une série de 80 glandes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38429406",
+     "doi": "10.1007/s00276-024-03331-y",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "L": [
+     "inferior phrenic vein"
+    ]
+   },
+   "note": "Objet bp3d gauche seulement (x -9 à 117). L'objet « superior phrenic vein » (x -118 à -7) ressemble à la veine droite mal nommée : non utilisé."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "310",
+   "page": 335
+  }
+ ],
+ "notes": [
+  "Contradiction : la planche 310 (p. 335) légende « droite » une veine dessinée à gauche ; la planche 258 (p. 282) montre une veine de chaque côté. La disposition par côté suit le dessin de la planche 258.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

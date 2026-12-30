@@ -1,0 +1,148 @@
+{
+ "id": "sacral-nodes",
+ "ta2": null,
+ "synonyms": [
+  "Nœuds sacraux médians et latéraux",
+  "Nœuds du promontoire"
+ ],
+ "description": [
+  {
+   "text": "Groupe médian devant le sacrum et le promontoire, et groupes latéraux près des bords du sacrum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    },
+    {
+     "type": "atlas",
+     "plate": "386",
+     "page": 415
+    },
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "sacrum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "259",
+      "page": 283
+     },
+     {
+      "type": "atlas",
+      "plate": "386",
+      "page": 415
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Median sacral nodes",
+     "Lateral sacral nodes.r",
+     "Lateral sacral nodes.l"
+    ]
+   },
+   "note": "Groupe médian et deux groupes latéraux réunis."
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Reçoivent des lymphatiques de la prostate qui longent le rectum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "prostate",
+    "rectum"
+   ],
+   "sex": "male"
+  },
+  {
+   "text": "Nœuds présacraux atteints dans 6,5 % des cystectomies pour cancer.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21607828",
+     "read": "abstract",
+     "doi": "10.1007/s10147-011-0257-8"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "urinary-bladder"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "nerve",
+  "variants",
+  "surgicalRisks",
+  "ta2"
+ ],
+ "plates": [
+  {
+   "plate": "259",
+   "page": 283
+  },
+  {
+   "plate": "318",
+   "page": 343
+  },
+  {
+   "plate": "386",
+   "page": 415
+  },
+  {
+   "plate": "388",
+   "page": 417
+  }
+ ],
+ "notes": [
+  "La TA2 sépare les nœuds sacraux médians et latéraux : aucun identifiant unique pour cette fiche.",
+  "Aucun maillage féminin disponible."
+ ]
+}

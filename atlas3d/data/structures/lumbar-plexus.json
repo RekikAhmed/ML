@@ -1,0 +1,265 @@
+{
+ "id": "lumbar-plexus",
+ "ta2": 6517,
+ "synonyms": [
+  "Plexus lombal"
+ ],
+ "description": [
+  {
+   "text": "Réseau formé par les rameaux antérieurs des nerfs lombaires supérieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    },
+    {
+     "type": "atlas",
+     "plate": "486",
+     "page": 521
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image",
+    "note": "Visible après résection du psoas."
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "lumbosacral-trunk",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     },
+     {
+      "type": "atlas",
+      "plate": "485",
+      "page": 520
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "vertebra-l2",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "vertebra-l3",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "lumbar-sympathetic-trunk",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Rameaux antérieurs de L1 à L4, avec une contribution de T12.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    },
+    {
+     "type": "atlas",
+     "plate": "486",
+     "page": 521
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Ses branches apparaissent au bord latéral, sur la face antérieure et au bord médial du psoas.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "psoas-major"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Nerfs ilio-hypogastrique, ilio-inguinal, génito-fémoral, cutané latéral de la cuisse, fémoral et obturateur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "iliohypogastric-nerve",
+    "ilioinguinal-nerve",
+    "genitofemoral-nerve",
+    "lateral-femoral-cutaneous-nerve",
+    "femoral-nerve",
+    "obturator-nerve"
+   ]
+  },
+  {
+   "text": "L4 participe aussi au tronc lombosacral.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    },
+    {
+     "type": "atlas",
+     "plate": "486",
+     "page": 521
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "lumbosacral-trunk"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Variation d'au moins une branche, selon le nerf",
+   "frequency": "8,8 à 47,1 % (moyenne 20,1 %)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20140146",
+     "read": "abstract",
+     "doi": "10.1179/106698109791352201"
+    }
+   ],
+   "population": "34 plexus"
+  },
+  {
+   "name": "Nerf furcal d'origine variable (L3 à L5)",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32898660",
+     "read": "abstract",
+     "doi": "10.1016/j.aanat.2020.151592"
+    }
+   ]
+  },
+  {
+   "name": "Nerf obturateur accessoire",
+   "frequency": "13,2 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7235265",
+     "read": "abstract"
+    }
+   ],
+   "population": "1000 côtés"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Risque de lésion dans les abords latéraux du rachis ; densité nerveuse maximale entre le bas de L4 et le promontoire.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28365495",
+     "read": "abstract",
+     "doi": "10.1016/j.spinee.2017.03.011"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "vertebra-l4"
+   ]
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "plates": [
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "485",
+   "page": 520
+  },
+  {
+   "plate": "486",
+   "page": 521
+  }
+ ],
+ "notes": [
+  "À assembler à partir des branches disponibles dans zanatomy ; le réseau intramusculaire n'est pas modélisé.",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

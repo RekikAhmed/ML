@@ -1,0 +1,231 @@
+{
+ "id": "neurovascular-bundle-prostate",
+ "ta2": null,
+ "synonyms": [
+  "Bandelette vasculo-nerveuse",
+  "Bandelette de Walsh"
+ ],
+ "description": [
+  {
+   "text": "Ensemble de nerfs et de vaisseaux situé contre la face postérolatérale de la prostate, sous le fascia pelvien latéral.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15311031",
+     "read": "abstract",
+     "doi": "10.1097/01.ju.0000135648.33110.df"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male"
+  },
+  {
+   "text": "Contient des fibres pour les corps caverneux, la prostate, le rectum et l'élévateur de l'anus : ce n'est pas un synonyme des nerfs caverneux.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17053519",
+     "read": "abstract",
+     "doi": "10.1097/01.mou.0000250279.52613.28"
+    },
+    {
+     "type": "article",
+     "pmid": "15541130",
+     "read": "abstract",
+     "doi": "10.1111/j.1464-410X.2004.05106.x"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "inferior-hypogastric-plexus",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "12690518",
+      "read": "abstract",
+      "doi": "10.1007/s00276-002-0083-9"
+     },
+     {
+      "type": "article",
+      "pmid": "15311031",
+      "read": "abstract",
+      "doi": "10.1097/01.ju.0000135648.33110.df"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "prostate",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "15311031",
+      "read": "abstract",
+      "doi": "10.1097/01.ju.0000135648.33110.df"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Fibres du plexus hypogastrique inférieur ; à la jonction vésicoprostatique, elles viennent surtout du nerf hypogastrique.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15311031",
+     "read": "abstract",
+     "doi": "10.1097/01.ju.0000135648.33110.df"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "inferior-hypogastric-plexus",
+    "hypogastric-nerve"
+   ]
+  },
+  {
+   "text": "Des fibres splanchniques pelviennes la rejoignent en éventail plus bas.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15311031",
+     "read": "abstract",
+     "doi": "10.1097/01.ju.0000135648.33110.df"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "pelvic-splanchnic-nerves"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend sur le bord postérolatéral de la prostate ; elle devient nette 20 à 30 mm sous la jonction vésicoprostatique.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15311031",
+     "read": "abstract",
+     "doi": "10.1097/01.ju.0000135648.33110.df"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "prostate"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Corps caverneux, prostate, rectum et élévateur de l'anus.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17053519",
+     "read": "abstract",
+     "doi": "10.1097/01.mou.0000250279.52613.28"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "corpus-cavernosum",
+    "prostate",
+    "rectum",
+    "levator-ani"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Part des fibres nerveuses situées sur la moitié antérieure de la prostate",
+   "frequency": "27,8 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20942832",
+     "read": "abstract",
+     "doi": "10.1111/j.1464-410X.2010.09711.x"
+    }
+   ],
+   "population": "4 cadavres"
+  },
+  {
+   "name": "Trois compartiments fasciaux distincts",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20942832",
+     "read": "abstract",
+     "doi": "10.1111/j.1464-410X.2010.09711.x"
+    }
+   ],
+   "population": "4 cadavres"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "L'exérèse d'une seule bandelette réduit la puissance sexuelle chez 15 à 20 % des patients.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20219562",
+     "read": "abstract",
+     "doi": "10.1016/j.urolonc.2009.08.014"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Les nerfs antérieurs sont rarement parasympathiques : une incision haute du fascia n'épargne guère plus de fibres caverneuses, mais peut limiter la traction.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20942832",
+     "read": "abstract",
+     "doi": "10.1111/j.1464-410X.2010.09711.x"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "cavernous-nerves"
+   ]
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "ta2"
+ ],
+ "plates": [],
+ "notes": [
+  "Structure absente des légendes de l'atlas ; toutes les données viennent d'articles.",
+  "Point de jonction des fibres splanchniques pelviennes : plus de 20 mm sous la jonction vésicoprostatique (PMID 15311031) ou 10 à 20 mm (PMID 17053519).",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

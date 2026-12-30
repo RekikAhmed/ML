@@ -1,0 +1,235 @@
+{
+ "id": "sacrotuberous-ligament",
+ "ta2": 1850,
+ "synonyms": [
+  "Ligament sacro-tubéral"
+ ],
+ "description": [
+  {
+   "text": "Ligament large et superficiel, derrière le ligament sacro-épineux.",
+   "targets": [
+    "sacrospinous-ligament"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "155",
+     "page": 172
+    },
+    {
+     "type": "atlas",
+     "plate": "335",
+     "page": 364
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Les couches fusionnées du fascia thoraco-lombaire s'y attachent en bas.",
+   "targets": [
+    "thoracolumbar-fascia"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22630613",
+     "read": "abstract",
+     "doi": "10.1111/j.1469-7580.2012.01511.x"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Épines iliaques postérieures, sacrum et coccyx.",
+   "targets": [
+    "hip-bone",
+    "sacrum",
+    "coccyx"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "335",
+     "page": 364
+    },
+    {
+     "type": "atlas",
+     "plate": "336",
+     "page": 365
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Il descend en dehors en croisant l'arrière du ligament sacro-épineux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "335",
+     "page": 364
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Tubérosité ischiatique.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "155",
+     "page": 172
+    },
+    {
+     "type": "atlas",
+     "plate": "335",
+     "page": 364
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Une à quatre artères coccygiennes issues de l'artère glutéale inférieure le pénètrent (21 hémi-bassins).",
+   "targets": [
+    "inferior-gluteal-artery"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28271273",
+     "read": "abstract",
+     "doi": "10.1007/s00276-017-1830-2"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Apport de l'artère glutéale supérieure sur 7 pièces sur 21.",
+   "targets": [
+    "superior-gluteal-artery"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28271273",
+     "read": "abstract",
+     "doi": "10.1007/s00276-017-1830-2"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Décompression du nerf pudendal : il passe entre les deux ligaments ; l'abord croise ces artères.",
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28271273",
+     "read": "abstract",
+     "doi": "10.1007/s00276-017-1830-2"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "sacrospinous-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "155",
+      "page": 172
+     },
+     {
+      "type": "atlas",
+      "plate": "335",
+      "page": 364
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "obturator-internus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "483",
+      "page": 518
+     }
+    ],
+    "evidence": "image",
+    "note": "tendon, au petit foramen sciatique"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "155",
+   "page": 172
+  },
+  {
+   "plate": "335",
+   "page": 364
+  },
+  {
+   "plate": "336",
+   "page": 365
+  },
+  {
+   "plate": "483",
+   "page": 518
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Sacrotuberous ligament.r"
+    ],
+    "L": [
+     "Sacrotuberous ligament.l"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à BodyParts3D : recalage nécessaire avant affichage."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage."
+ ]
+}

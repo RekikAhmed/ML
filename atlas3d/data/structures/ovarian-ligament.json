@@ -1,0 +1,160 @@
+{
+ "id": "ovarian-ligament",
+ "ta2": 3834,
+ "synonyms": [
+  "ligament propre de l'ovaire",
+  "ligament utéro-ovarien"
+ ],
+ "description": [
+  {
+   "text": "Cordon fibreux court entre l'ovaire et l'utérus.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "355",
+     "page": 384
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ovary",
+    "uterus"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Il part de l'extrémité utérine de l'ovaire.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "355",
+     "page": 384
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ovary"
+   ]
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Il s'attache à l'angle de l'utérus, sous la trompe.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "353",
+     "page": 382
+    },
+    {
+     "type": "atlas",
+     "plate": "355",
+     "page": 384
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterus",
+    "uterine-tube"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "uterine-tube",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "355",
+      "page": 384
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "uterus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "355",
+      "page": 384
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "ovary",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "355",
+      "page": 384
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "353",
+   "page": 382
+  },
+  {
+   "plate": "355",
+   "page": 384
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Ligaments_Uterus_Ovaries/VH_F_ovarian_ligament_R"
+    ],
+    "L": [
+     "VH_F_Ligaments_Uterus_Ovaries/VH_F_ovarian_ligament_L"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "path"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "vulva",
+ "ta2": 3547,
+ "synonyms": [
+  "organes génitaux externes féminins"
+ ],
+ "description": [
+  {
+   "text": "Ensemble formé par le mont du pubis, les grandes et petites lèvres, le vestibule et le gland du clitoris.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "356",
+     "page": 385
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "clitoris"
+   ]
+  },
+  {
+   "text": "Le vestibule reçoit l'urètre, le vagin et les conduits des glandes de Skene et de Bartholin.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "356",
+     "page": 385
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "urethra-female",
+    "vagina"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerfs labiaux antérieurs, issus du nerf ilio-inguinal, et labiaux postérieurs, issus du nerf périnéal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "393",
+     "page": 422
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "ilioinguinal-nerve",
+    "pudendal-nerve"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "perineal-body",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "356",
+      "page": 385
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "anal-canal",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "356",
+      "page": 385
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "vagina",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "urethra-female",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "348",
+   "page": 377
+  },
+  {
+   "plate": "356",
+   "page": 385
+  },
+  {
+   "plate": "393",
+   "page": 422
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Les dimensions varient beaucoup d'une femme à l'autre (50 femmes, PMID 15842291) ; le résumé ne donne aucune valeur.",
+  "TA2 distingue la vulve (3547) des organes génitaux externes féminins (3546).",
+  "Aucun maillage retenu pour le modèle féminin."
+ ]
+}

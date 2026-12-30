@@ -1,0 +1,225 @@
+{
+ "id": "inguinal-nodes",
+ "ta2": 5348,
+ "synonyms": [
+  "Nœuds inguinaux superficiels et profonds",
+  "Nœud de Cloquet"
+ ],
+ "description": [
+  {
+   "text": "Nœuds superficiels, en groupes supéro-latéral, supéro-médial et inférieur, et nœuds profonds en dedans de la veine fémorale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "387",
+     "page": 416
+    },
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Le nœud profond le plus haut (Cloquet) est dans l'anneau fémoral, juste sous le ligament inguinal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "387",
+     "page": 416
+    },
+    {
+     "type": "atlas",
+     "plate": "255",
+     "page": 279
+    },
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "inguinal-ligament"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "inguinal-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "387",
+      "page": 416
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "external-iliac-nodes",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "259",
+      "page": 283
+     },
+     {
+      "type": "atlas",
+      "plate": "386",
+      "page": 415
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "femoral-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "255",
+      "page": 279
+     }
+    ],
+    "evidence": "image",
+    "note": "Au-delà des vaisseaux fémoraux."
+   }
+  ]
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Superolateral superficial inguinal nodes.r",
+     "Superomedial superficial inguinal nodes.r",
+     "Inferior superficial inguinal nodes.r",
+     "(Proximal deep inguinal node).r",
+     "(Intermediate deep inguinal node).r"
+    ],
+    "L": [
+     "Superolateral superficial inguinal nodes.l",
+     "Superomedial superficial inguinal nodes.l",
+     "Inferior superficial inguinal nodes.l",
+     "(Proximal deep inguinal node).l",
+     "(Intermediate deep inguinal node).l"
+    ]
+   }
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Reçoivent l'essentiel des lymphatiques du périnée.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Dans le cancer du pénis, tous les nœuds sentinelles étaient dans les zones inguinales supérieures et centrale ; aucun drainage vers les zones inférieures.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18502024",
+     "read": "abstract",
+     "doi": "10.1016/j.eururo.2008.04.094"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "glans-penis"
+   ],
+   "sex": "male"
+  },
+  {
+   "text": "Se drainent vers les nœuds iliaques externes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    },
+    {
+     "type": "atlas",
+     "plate": "386",
+     "page": 415
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "external-iliac-nodes"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Curage inguinal avec conservation du fascia lata : lymphœdème 11,8 %, nécrose cutanée 5,5 %, lymphocèle 5 % (201 curages).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23876593",
+     "read": "abstract",
+     "doi": "10.1016/j.urology.2013.05.021"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male"
+  }
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "nerve",
+  "variants"
+ ],
+ "plates": [
+  {
+   "plate": "255",
+   "page": 279
+  },
+  {
+   "plate": "259",
+   "page": 283
+  },
+  {
+   "plate": "386",
+   "page": 415
+  },
+  {
+   "plate": "387",
+   "page": 416
+  }
+ ],
+ "notes": [
+  "Aucun maillage féminin disponible."
+ ]
+}

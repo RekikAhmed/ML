@@ -1,0 +1,420 @@
+{
+ "id": "cystic-duct",
+ "ta2": 3101,
+ "synonyms": [
+  "Canal cystique"
+ ],
+ "description": [
+  {
+   "text": "Relie le col de la vésicule au conduit hépatique commun ; partie spiralée puis partie lisse.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    }
+   ],
+   "targets": [
+    "gallbladder",
+    "common-hepatic-duct"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12587493",
+     "doi": "10.2298/aci0201099i",
+     "read": "abstract"
+    }
+   ],
+   "value": 34.6,
+   "population": "70 cadavres, Belgrade"
+  },
+  {
+   "label": "Diamètre près du col vésiculaire",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12587493",
+     "doi": "10.2298/aci0201099i",
+     "read": "abstract"
+    }
+   ],
+   "value": 1.95,
+   "population": "70 cadavres, Belgrade"
+  },
+  {
+   "label": "Diamètre près de la jonction",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12587493",
+     "doi": "10.2298/aci0201099i",
+     "read": "abstract"
+    }
+   ],
+   "value": 1.85,
+   "population": "70 cadavres, Belgrade"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "portal-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "327",
+      "page": 352
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "common-hepatic-duct",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "280",
+      "page": 304
+     }
+    ]
+   }
+  ],
+  "lateral": [
+   {
+    "target": "gallbladder",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "280",
+      "page": 304
+     }
+    ]
+   }
+  ]
+ },
+ "origin": [
+  {
+   "text": "Col de la vésicule.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    }
+   ],
+   "targets": [
+    "gallbladder"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Vers le conduit hépatique commun, au bord inférieur du triangle de Calot.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Conduit hépatique commun ; leur réunion forme le cholédoque.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    }
+   ],
+   "targets": [
+    "common-hepatic-duct",
+    "common-bile-duct"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Nœud cystique, puis nœuds hépatiques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "294",
+     "page": 318
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus hépatique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "306",
+     "page": 331
+    }
+   ],
+   "targets": [
+    "coeliac-plexus"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Insertion latérale droite, tiers moyen",
+   "frequency": "77 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35017777",
+     "doi": "10.30476/IJMS.2021.88447.1918",
+     "read": "abstract"
+    }
+   ],
+   "population": "290 patients, Iran"
+  },
+  {
+   "name": "Insertion latérale, tiers moyen",
+   "frequency": "51 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27313891",
+     "doi": "10.1155/2016/3021484",
+     "read": "abstract"
+    }
+   ],
+   "population": "198 patients"
+  },
+  {
+   "name": "Insertion latérale droite",
+   "frequency": "27,7 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32461381",
+     "doi": "10.4103/sjg.SJG_573_19",
+     "read": "abstract"
+    }
+   ],
+   "population": "325 patients"
+  },
+  {
+   "name": "Insertion postérieure, tiers moyen",
+   "frequency": "42,8 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32274243",
+     "doi": "10.5115/acb.19.177",
+     "read": "abstract"
+    }
+   ],
+   "population": "1 038 patients, Odisha"
+  },
+  {
+   "name": "Insertion médiale",
+   "frequency": "7,6 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35017777",
+     "doi": "10.30476/IJMS.2021.88447.1918",
+     "read": "abstract"
+    }
+   ],
+   "population": "290 patients, Iran"
+  },
+  {
+   "name": "Insertion médiale",
+   "frequency": "16 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27313891",
+     "doi": "10.1155/2016/3021484",
+     "read": "abstract"
+    }
+   ],
+   "population": "198 patients"
+  },
+  {
+   "name": "Insertion médiale",
+   "frequency": "0,63 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15611920",
+     "read": "abstract"
+    }
+   ],
+   "population": "475 patients"
+  },
+  {
+   "name": "Insertion basse",
+   "frequency": "9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27313891",
+     "doi": "10.1155/2016/3021484",
+     "read": "abstract"
+    }
+   ],
+   "population": "198 patients"
+  },
+  {
+   "name": "Insertion basse",
+   "frequency": "4,5 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18592141",
+     "doi": "10.1007/s11547-008-0298-x",
+     "read": "abstract"
+    }
+   ],
+   "population": "350 patients"
+  },
+  {
+   "name": "Trajet parallèle",
+   "frequency": "7,5 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27313891",
+     "doi": "10.1155/2016/3021484",
+     "read": "abstract"
+    }
+   ],
+   "population": "198 patients"
+  },
+  {
+   "name": "Trajet parallèle",
+   "frequency": "10 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12587493",
+     "doi": "10.2298/aci0201099i",
+     "read": "abstract"
+    }
+   ],
+   "population": "70 cadavres"
+  },
+  {
+   "name": "Abouchement dans le conduit hépatique droit",
+   "frequency": "2,7 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18592141",
+     "doi": "10.1007/s11547-008-0298-x",
+     "read": "abstract"
+    }
+   ],
+   "population": "350 patients"
+  },
+  {
+   "name": "Abouchement dans le conduit hépatique droit",
+   "frequency": "1 cas sur 70",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12587493",
+     "doi": "10.2298/aci0201099i",
+     "read": "abstract"
+    }
+   ],
+   "population": "70 cadavres"
+  },
+  {
+   "name": "Septum cysto-hépatique",
+   "frequency": "42 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24992995",
+     "doi": "10.1007/s11605-014-2585-2",
+     "read": "abstract"
+    }
+   ],
+   "population": "50 cadavres"
+  }
+ ],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "280",
+   "page": 304
+  },
+  {
+   "plate": "294",
+   "page": 318
+  },
+  {
+   "plate": "306",
+   "page": 331
+  },
+  {
+   "plate": "327",
+   "page": 352
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "cystic duct"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Biliary_Tree/VH_F_cystic_duct"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Fréquences d'insertion du cystique très discordantes selon la population et la définition : tableau conservé par série, non tranché."
+ ]
+}
