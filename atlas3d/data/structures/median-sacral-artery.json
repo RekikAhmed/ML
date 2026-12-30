@@ -1,0 +1,263 @@
+{
+ "id": "median-sacral-artery",
+ "ta2": 4298,
+ "synonyms": [
+  "Artère sacrale moyenne"
+ ],
+ "description": [
+  {
+   "text": "Artère médiane impaire qui descend devant la dernière vertèbre lombaire et le sacrum.",
+   "evidence": "image",
+   "targets": [
+    "vertebra-l5",
+    "sacrum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    },
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de l'aorte abdominale, à la bifurcation.",
+   "evidence": "label",
+   "targets": [
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    },
+    {
+     "type": "atlas",
+     "plate": "378",
+     "page": 407
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend devant le promontoire avec la veine sacrale médiane.",
+   "evidence": "image",
+   "targets": [
+    "sacrum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    },
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se termine devant le sacrum.",
+   "evidence": "image",
+   "targets": [
+    "sacrum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Vaisseau le plus souvent rencontré sur la ligne médiane en promontofixation ; il occupe un couloir vertical de 1,5 cm. Une zone d'environ 1 cm autour du milieu du promontoire était libre de gros vaisseaux chez 14 cadavres féminins.",
+   "evidence": "text",
+   "targets": [
+    "sacrum"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42118971",
+     "doi": "10.1097/SPV.0000000000001736",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "rectum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     },
+     {
+      "type": "atlas",
+      "plate": "378",
+      "page": 407
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "vertebra-l5",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     },
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     }
+    ]
+   },
+   {
+    "target": "sacrum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     },
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     },
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "common-iliac-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Tronc commun avec la quatrième paire lombaire",
+   "frequency": "15 %",
+   "population": "20 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35835568",
+     "doi": "10.14444/8298",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Median sacral artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "316",
+   "page": 341
+  },
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "378",
+   "page": 407
+  },
+  {
+   "plate": "382",
+   "page": 411
+  }
+ ],
+ "notes": [
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "id": "vertebra-l4",
+ "ta2": null,
+ "synonyms": [
+  "L4"
+ ],
+ "description": [
+  {
+   "text": "Vertèbre lombaire : corps en avant, pédicules, lames, processus transverses, articulaires et épineux ; s'y ajoutent les processus mamillaires et accessoires.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "152",
+     "page": 169
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Les corps sont séparés par les disques et reliés par les ligaments longitudinaux, antérieur devant les corps et postérieur derrière eux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "155",
+     "page": 172
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Au-dessous de L4-L5, une fente sous le psoas contient tronc sympathique, veine lombaire ascendante, vaisseaux ilio-lombaires, nerfs obturateur et fémoral.",
+   "targets": [
+    "lumbar-sympathetic-trunk",
+    "ascending-lumbar-vein",
+    "iliolumbar-artery",
+    "obturator-nerve",
+    "femoral-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "34939336",
+     "read": "abstract",
+     "doi": "10.1111/os.13180"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "erector-spinae",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image",
+    "note": "coupe au disque L3-L4"
+   }
+  ],
+  "superior": [
+   {
+    "target": "vertebra-l3",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "vertebra-l5",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "478",
+      "page": 513
+     }
+    ],
+    "evidence": "label"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "152",
+   "page": 169
+  },
+  {
+   "plate": "155",
+   "page": 172
+  },
+  {
+   "plate": "241",
+   "page": 265
+  },
+  {
+   "plate": "330",
+   "page": 355
+  },
+  {
+   "plate": "478",
+   "page": 513
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "fourth lumbar vertebra"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Vertebrae/VH_F_lumbar_vertebra_4"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Le modèle féminin HuBMAP possède six vertèbres lombaires (L1 à L6) au-dessus du sacrum : numérotation à trancher (variante transitionnelle possible).",
+  "Pas d'entrée TA2 propre à cette vertèbre retenue.",
+  "Morphométrie lombaire détaillée publiée (PMID 1566168, 11956922) mais valeurs non accessibles dans les résumés : dimensions laissées vides."
+ ]
+}

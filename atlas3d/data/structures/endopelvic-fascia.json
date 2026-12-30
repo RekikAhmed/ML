@@ -1,0 +1,262 @@
+{
+ "id": "endopelvic-fascia",
+ "ta2": null,
+ "synonyms": [
+  "fascia pelvien viscéral et pariétal",
+  "fascia pelvien"
+ ],
+ "description": [
+  {
+   "text": "Tissu fascial qui couvre les viscères pelviens et le diaphragme pelvien ; l'atlas nomme séparément ses parties vésicale, rectale et supérieure du diaphragme pelvien.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "urinary-bladder",
+    "rectum",
+    "levator-ani"
+   ]
+  },
+  {
+   "text": "Chez la femme, le fascia et la paroi vaginale antérieure forment une couche de soutien sous l'urètre.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8203431",
+     "doi": "10.1016/s0002-9378(94)70346-9",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female",
+   "targets": [
+    "urethra-female",
+    "vagina"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Sur la paroi latérale, il s'épaissit en arcade tendineuse du fascia pelvien.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    },
+    {
+     "type": "article",
+     "pmid": "12589667",
+     "doi": "10.1002/ca.10102",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "sex": "female",
+   "targets": [
+    "tendinous-arch-pelvic-fascia"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il va de l'arcade tendineuse et de la partie médiale de l'élévateur de l'anus vers l'urètre et le vagin.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "2226066",
+     "doi": "10.1007/978-1-84628-505-9_1",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "8203431",
+     "doi": "10.1016/s0002-9378(94)70346-9",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female",
+   "targets": [
+    "tendinous-arch-pelvic-fascia",
+    "levator-ani",
+    "urethra-female",
+    "vagina"
+   ]
+  },
+  {
+   "text": "Autour de la prostate, il compte deux couches ; l'interne correspond au fascia périprostatique et l'externe au fascia de l'élévateur de l'anus.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19537059",
+     "doi": "10.1016/s0210-4806(09)74135-x",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male",
+   "targets": [
+    "prostate",
+    "levator-ani"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Vers l'avant, il est renforcé par les ligaments pubovésicaux, tendus du pubis au col vésical.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    },
+    {
+     "type": "atlas",
+     "plate": "348",
+     "page": 377
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "pubovesical-ligament",
+    "urinary-bladder"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Les nerfs caverneux passent entre ses deux couches, sur le côté de la prostate : une dissection extrafasciale les expose.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19537059",
+     "doi": "10.1016/s0210-4806(09)74135-x",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male",
+   "targets": [
+    "cavernous-nerves",
+    "prostate"
+   ]
+  },
+  {
+   "text": "Garder ce fascia et les ligaments puboprostatiques, sans ligature du complexe veineux dorsal, améliore la continence après prostatectomie laparoscopique (96,6 % contre 78,3 % à 12 mois).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36197140",
+     "doi": "10.5152/tud.2022.22113",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male",
+   "targets": [
+    "pubovesical-ligament",
+    "dorsal-venous-complex"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "urinary-bladder",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "345",
+      "page": 374
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "levator-ani",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "345",
+      "page": 374
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "tendinous-arch-pelvic-fascia",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "345",
+      "page": 374
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   },
+   {
+    "target": "levator-ani",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "8203431",
+      "doi": "10.1016/s0002-9378(94)70346-9",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text",
+    "sex": "female"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "345",
+   "page": 374
+  },
+  {
+   "plate": "348",
+   "page": 377
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "ta2",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "dimensions"
+ ],
+ "notes": [
+  "Terme sans entrée TA2 exacte. L'atlas ne nomme pas le « fascia endopelvien » comme un tout : ses parties y sont légendées une à une (planche 345).",
+  "Pas de fascia vaginal propre selon une revue (PMID 9015042) : la notion de fascia endopelvien reste discutée.",
+  "Aucune surface ni source 3D : modélisation schématique.",
+  "Aucun maillage retenu pour le modèle masculin ni pour le modèle féminin."
+ ]
+}

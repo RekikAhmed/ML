@@ -1,0 +1,233 @@
+{
+ "id": "iliacus",
+ "ta2": 2594,
+ "synonyms": [
+  "Muscle iliaque"
+ ],
+ "description": [
+  {
+   "text": "Muscle en éventail tapissant la fosse iliaque.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "256",
+     "page": 280
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Fosse iliaque.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "478",
+     "page": 513
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Il rejoint le psoas et passe sous le ligament inguinal.",
+   "targets": [
+    "psoas-major",
+    "inguinal-ligament"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "253",
+     "page": 277
+    },
+    {
+     "type": "atlas",
+     "plate": "256",
+     "page": 280
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Petit trochanter, avec le grand psoas.",
+   "targets": [
+    "psoas-major"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "478",
+     "page": 513
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère ilio-lombaire vers la fosse iliaque.",
+   "targets": [
+    "iliolumbar-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Rameaux du nerf fémoral.",
+   "targets": [
+    "femoral-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "lateral-femoral-cutaneous-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "femoral-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image",
+    "note": "entre psoas et iliaque"
+   }
+  ],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "quadratus-lumborum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "256",
+      "page": 280
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "256",
+      "page": 280
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "hip-bone",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "256",
+      "page": 280
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "253",
+   "page": 277
+  },
+  {
+   "plate": "256",
+   "page": 280
+  },
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "478",
+   "page": 513
+  },
+  {
+   "plate": "485",
+   "page": 520
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right iliacus"
+    ],
+    "L": [
+     "left iliacus"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "lymphatic",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage."
+ ]
+}

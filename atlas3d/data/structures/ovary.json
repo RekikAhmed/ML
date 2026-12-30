@@ -1,0 +1,276 @@
+{
+ "id": "ovary",
+ "ta2": 3470,
+ "synonyms": [
+  "gonade féminine"
+ ],
+ "description": [
+  {
+   "text": "Glande paire suspendue derrière le ligament large par le mésovarium.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "354",
+     "page": 383
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "broad-ligament"
+   ]
+  },
+  {
+   "text": "Le ligament propre la relie à l'utérus et le ligament suspenseur à la paroi du pelvis.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "355",
+     "page": 384
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ovarian-ligament",
+    "suspensory-ligament-ovary",
+    "uterus"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "volume avant la ménopause (échographie)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "10831351",
+     "doi": "10.1006/gyno.2000.5783",
+     "read": "abstract"
+    }
+   ],
+   "value": 4.9,
+   "sex": "female",
+   "population": "série de 13 963 femmes"
+  },
+  {
+   "label": "volume après la ménopause (échographie)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "10831351",
+     "doi": "10.1006/gyno.2000.5783",
+     "read": "abstract"
+    }
+   ],
+   "value": 2.2,
+   "sex": "female",
+   "population": "série de 13 963 femmes"
+  },
+  {
+   "label": "volume avant 30 ans (échographie)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "10831351",
+     "doi": "10.1006/gyno.2000.5783",
+     "read": "abstract"
+    }
+   ],
+   "value": 6.6,
+   "sex": "female",
+   "population": "série de 13 963 femmes"
+  },
+  {
+   "label": "volume à 70 ans et plus (échographie)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "10831351",
+     "doi": "10.1006/gyno.2000.5783",
+     "read": "abstract"
+    }
+   ],
+   "value": 1.8,
+   "sex": "female",
+   "population": "série de 13 963 femmes"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Artère ovarique et rameau ovarique de l'artère utérine.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "ovarian-artery",
+    "uterine-artery"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veine ovarique : vers la veine rénale à gauche, vers la veine cave à droite.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ovarian-vein",
+    "renal-vein",
+    "inferior-vena-cava"
+   ]
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Plexus ovarique, qui suit l'artère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "392",
+     "page": 421
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "ovarian-artery"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "broad-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "354",
+      "page": 383
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "ovarian-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "355",
+      "page": 384
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "uterus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "suspensory-ligament-ovary",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "354",
+   "page": 383
+  },
+  {
+   "plate": "355",
+   "page": 384
+  },
+  {
+   "plate": "384",
+   "page": 413
+  },
+  {
+   "plate": "392",
+   "page": 421
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Ovary_R/VH_F_right_ovary"
+    ],
+    "L": [
+     "VH_F_Ovary_L/VH_F_left_ovary"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "lymphatic",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Les écarts publiés avec ces volumes sont très petits (0,01 à 0,19) : sans doute des erreurs types, non reportées comme écarts-types."
+ ]
+}

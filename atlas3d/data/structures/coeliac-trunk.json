@@ -1,0 +1,211 @@
+{
+ "id": "coeliac-trunk",
+ "ta2": 4211,
+ "synonyms": [
+  "Tronc cœliaque"
+ ],
+ "description": [
+  {
+   "text": "Tronc court né de l'aorte, origine des artères de l'étage sus-mésocolique.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    },
+    {
+     "type": "atlas",
+     "plate": "284",
+     "page": 308
+    },
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la face antérieure de l'aorte abdominale, sous le hiatus aortique.",
+   "evidence": "image",
+   "targets": [
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    }
+   ]
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Se divise en artères gastrique gauche, hépatique commune et splénique.",
+   "evidence": "label",
+   "targets": [
+    "left-gastric-artery",
+    "common-hepatic-artery",
+    "splenic-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    },
+    {
+     "type": "atlas",
+     "plate": "284",
+     "page": 308
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "abdominal-aorta",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "superior-mesenteric-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     },
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   },
+   {
+    "target": "pancreas",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "283",
+      "page": 307
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Disposition habituelle à trois branches",
+   "frequency": "89,1 %",
+   "population": "5002 patients, TDM et angiographie",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20308464",
+     "doi": "10.1148/radiol.09090389",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Variantes anatomiques du tronc",
+   "frequency": "9,64 %",
+   "population": "5002 patients, TDM et angiographie",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20308464",
+     "doi": "10.1148/radiol.09090389",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "celiac trunk"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Blood_Vasculature/VH_F_celiac_trunk"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "path",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "283",
+   "page": 307
+  },
+  {
+   "plate": "284",
+   "page": 308
+  },
+  {
+   "plate": "310",
+   "page": 335
+  }
+ ]
+}

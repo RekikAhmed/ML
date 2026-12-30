@@ -1,0 +1,297 @@
+{
+ "id": "internal-pudendal-artery",
+ "ta2": 4341,
+ "synonyms": [
+  "Artère honteuse interne"
+ ],
+ "description": [
+  {
+   "text": "Artère du périnée et des organes génitaux externes.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la division antérieure de l'artère iliaque interne.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Quitte le pelvis, contourne l'épine ischiatique et entre dans le canal pudendal avec le nerf pudendal.",
+   "evidence": "image",
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "378",
+     "page": 407
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ]
+  },
+  {
+   "text": "Passe ensuite au-dessus de la membrane périnéale.",
+   "evidence": "label",
+   "targets": [
+    "perineal-membrane"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Donne les artères rectale inférieure, périnéale, du bulbe et profonde du pénis, puis l'artère dorsale du pénis.",
+   "sex": "male",
+   "evidence": "image",
+   "targets": [
+    "anal-canal",
+    "corpus-spongiosum",
+    "corpus-cavernosum",
+    "dorsal-artery-penis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ]
+  },
+  {
+   "text": "Donne les artères rectale inférieure, périnéale, du bulbe du vestibule, profonde et dorsale du clitoris.",
+   "sex": "female",
+   "evidence": "image",
+   "targets": [
+    "anal-canal",
+    "vulva",
+    "clitoris"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Prostatectomie totale : la préservation d'une artère pudendale accessoire doublait les chances de garder l'érection dans une série (RR 2,65).",
+   "sex": "male",
+   "evidence": "text",
+   "targets": [
+    "corpus-cavernosum"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15245954",
+     "doi": "10.1016/j.urology.2004.02.035",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "text": "Une autre série ne mesure pas d'effet de sa section sur l'érection.",
+   "sex": "male",
+   "evidence": "text",
+   "targets": [
+    "corpus-cavernosum"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28859491",
+     "doi": "10.1089/end.2017.0542",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "perineal-membrane",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "383",
+      "page": 412
+     },
+     {
+      "type": "atlas",
+      "plate": "385",
+      "page": 414
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "obturator-internus",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "379",
+      "page": 408
+     },
+     {
+      "type": "atlas",
+      "plate": "384",
+      "page": 413
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Artère pudendale accessoire",
+   "frequency": "28,5 % des patients",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28202357",
+     "doi": "10.1016/j.juro.2017.01.080",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Origine de l'accessoire sur l'artère obturatrice",
+   "frequency": "48,9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28202357",
+     "doi": "10.1016/j.juro.2017.01.080",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Origine de l'accessoire sur l'artère vésicale inférieure",
+   "frequency": "29,6 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28202357",
+     "doi": "10.1016/j.juro.2017.01.080",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Internal pudendal artery.r"
+    ],
+    "L": [
+     "Internal pudendal artery.l"
+    ]
+   },
+   "note": "S'arrête vers z 814 : pas les branches périnéales."
+  }
+ ],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "378",
+   "page": 407
+  },
+  {
+   "plate": "379",
+   "page": 408
+  },
+  {
+   "plate": "382",
+   "page": 411
+  },
+  {
+   "plate": "383",
+   "page": 412
+  },
+  {
+   "plate": "384",
+   "page": 413
+  },
+  {
+   "plate": "385",
+   "page": 414
+  }
+ ],
+ "notes": [
+  "Intérêt de préserver l'artère pudendale accessoire : résultats opposés (PMID 15245954 et 28859491). Non tranché.",
+  "Fréquence de l'artère accessoire : 28,5 % (PMID 28202357) contre 4 % repérée en chirurgie ouverte (PMID 15245954).",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

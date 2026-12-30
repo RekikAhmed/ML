@@ -1,0 +1,265 @@
+{
+ "id": "toldt-fascia",
+ "ta2": null,
+ "synonyms": [
+  "fascia de coalescence du mésocôlon",
+  "ligne de Toldt (bord latéral)"
+ ],
+ "description": [
+  {
+   "text": "Lame conjonctive lâche située entre le mésocôlon accolé et le rétropéritoine ; de petits vaisseaux la parcourent.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30522847",
+     "doi": "10.1016/j.asjsur.2018.11.006",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "24441808",
+     "doi": "10.1097/SLA.0000000000000323",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Deux couches mésothéliales la bordent : celle du mésocôlon et celle du rétropéritoine.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24441808",
+     "doi": "10.1097/SLA.0000000000000323",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "30522847",
+     "doi": "10.1016/j.asjsur.2018.11.006",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Elle commence à la racine du mésentère iléo-cæcal.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30522847",
+     "doi": "10.1016/j.asjsur.2018.11.006",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "side": "R",
+   "targets": [
+    "mesentery"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Elle sépare du rétropéritoine toute la partie accolée du mésocôlon, ascendant et descendant.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22230129",
+     "doi": "10.1111/j.1463-1318.2012.02935.x",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "42462154",
+     "doi": "10.1590/S1677-5538.IBJU.2026.9913",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "ascending-colon",
+    "descending-colon"
+   ]
+  },
+  {
+   "text": "Devant le rein, elle fusionne avec le fascia rénal antérieur.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30522847",
+     "doi": "10.1016/j.asjsur.2018.11.006",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "renal-fascia-anterior",
+    "kidney"
+   ]
+  },
+  {
+   "text": "En haut, elle gagne la face dorsale du duodénum, du foie et du pancréas ; en dedans, elle fusionne avec l'adventice de l'aorte.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30522847",
+     "doi": "10.1016/j.asjsur.2018.11.006",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "duodenum",
+    "liver",
+    "pancreas",
+    "abdominal-aorta"
+   ]
+  },
+  {
+   "text": "En bas, elle devient une membrane mince qui recouvre l'uretère et les vaisseaux gonadiques.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30522847",
+     "doi": "10.1016/j.asjsur.2018.11.006",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "ureter"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "En dehors, elle s'amincit sous la ligne de réflexion du péritoine.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30522847",
+     "doi": "10.1016/j.asjsur.2018.11.006",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "parietal-peritoneum"
+   ]
+  },
+  {
+   "text": "En bas, elle finit au haut rectum, à la jonction du fascia endopelvien et du fascia propre du rectum.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30522847",
+     "doi": "10.1016/j.asjsur.2018.11.006",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "rectum",
+    "endopelvic-fascia"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Des vaisseaux lymphatiques sont présents dans ce fascia (diamètre moyen 4,3 µm).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25040735",
+     "doi": "10.1111/joa.12219",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "C'est le plan de décollement de l'exérèse complète du mésocôlon ; le clivage se fait dans le fascia, pas à son contact avec le mésocôlon ou le rétropéritoine.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30522847",
+     "doi": "10.1016/j.asjsur.2018.11.006",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "renal-fascia-anterior",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "30522847",
+      "doi": "10.1016/j.asjsur.2018.11.006",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   },
+   {
+    "target": "ureter",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "30522847",
+      "doi": "10.1016/j.asjsur.2018.11.006",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "30522847",
+      "doi": "10.1016/j.asjsur.2018.11.006",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [],
+ "meshes": [],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "nerve"
+ ],
+ "notes": [
+  "Structure absente de l'atlas : trajet tiré d'articles seulement. Maillage à modéliser de façon schématique.",
+  "Aucun maillage retenu pour le modèle masculin ni pour le modèle féminin."
+ ]
+}

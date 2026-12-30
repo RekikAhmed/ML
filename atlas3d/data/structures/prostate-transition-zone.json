@@ -1,0 +1,114 @@
+{
+ "id": "prostate-transition-zone",
+ "ta2": 3648,
+ "synonyms": [
+  "zone de transition",
+  "zone transitionnelle"
+ ],
+ "description": [
+  {
+   "text": "Petite zone glandulaire de la région préprostatique, au contact de l'urètre en amont du colliculus séminal.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7279811",
+     "doi": "10.1002/pros.2990020105",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "urethra-male",
+    "prostate"
+   ]
+  },
+  {
+   "text": "Son volume et sa place changent quand il existe une hyperplasie bénigne.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18049129",
+     "doi": "10.1097/PAP.0b013e3181597a9c",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "L'hyperplasie bénigne naît seulement dans cette région et ses petits conduits péri-urétraux.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7279811",
+     "doi": "10.1002/pros.2990020105",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "urethra-male"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "prostate-anterior-stroma",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "7279811",
+      "doi": "10.1002/pros.2990020105",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "hubmap_m",
+   "objects": {
+    "M": [
+     "VH_M_Prostate/VH_M_transition_zone__of_prostate_L",
+     "VH_M_Prostate/VH_M_transition_zone_of_prostate_R"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "dimensions"
+ ],
+ "notes": [
+  "L'atlas ne montre pas cette zone."
+ ]
+}

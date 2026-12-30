@@ -1,0 +1,237 @@
+{
+ "id": "retroperitoneal-space",
+ "ta2": 3814,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Région située derrière le péritoine pariétal postérieur, devant les muscles de la paroi.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    },
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    },
+    {
+     "type": "atlas",
+     "plate": "330",
+     "page": 355
+    }
+   ],
+   "targets": [
+    "parietal-peritoneum",
+    "quadratus-lumborum",
+    "psoas-major"
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Contient reins, surrénales, uretères, gros vaisseaux, vaisseaux gonadiques et une grande partie du duodénum et du pancréas.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "264",
+     "page": 288
+    },
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    },
+    {
+     "type": "atlas",
+     "plate": "270",
+     "page": 294
+    }
+   ],
+   "targets": [
+    "kidney",
+    "adrenal-gland",
+    "ureter",
+    "abdominal-aorta",
+    "inferior-vena-cava",
+    "duodenum",
+    "pancreas"
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Le fascia rénal y sépare la graisse périrénale de la graisse pararénale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "targets": [
+    "renal-fascia-anterior",
+    "renal-fascia-posterior",
+    "perirenal-fat",
+    "pararenal-fat"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Au scanner et en dissection, l'espace pararénal postérieur se poursuit jusqu'à l'espace de Bogros ; la graisse de la loge rénale accompagne l'uretère vers la vessie.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "2072340",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "retroinguinal-space",
+    "ureter",
+    "urinary-bladder"
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "parietal-peritoneum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "quadratus-lumborum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "psoas-major",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "diaphragm",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Laparoscopie du haut appareil, de la surrénale ou des nœuds rétropéritonéaux : plaie digestive dans 0,75 % de 1 073 opérations.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20639022",
+     "doi": "10.1016/j.juro.2010.03.133",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney",
+    "adrenal-gland"
+   ],
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "264",
+   "page": 288
+  },
+  {
+   "plate": "266",
+   "page": 290
+  },
+  {
+   "plate": "270",
+   "page": 294
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "330",
+   "page": 355
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "Aucun maillage : espace virtuel, à définir par ses parois."
+ ]
+}

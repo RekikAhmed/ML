@@ -1,0 +1,398 @@
+{
+ "id": "ductus-deferens",
+ "ta2": 3621,
+ "synonyms": [
+  "canal déférent",
+  "vas deferens"
+ ],
+ "description": [
+  {
+   "text": "Conduit pair qui mène les spermatozoïdes de l'épididyme au conduit éjaculateur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "370",
+     "page": 399
+    },
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "epididymis",
+    "ejaculatory-duct"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "segment épididymaire, longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16519146",
+     "read": "abstract"
+    }
+   ],
+   "value": 45.3,
+   "sd": 7.9,
+   "sex": "male",
+   "population": "18 cadavres adultes fixés"
+  },
+  {
+   "label": "segment sous-inguinal, longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16519146",
+     "read": "abstract"
+    }
+   ],
+   "value": 73.1,
+   "sd": 17.8,
+   "sex": "male",
+   "population": "18 cadavres adultes fixés"
+  },
+  {
+   "label": "segment inguinal, longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16519146",
+     "read": "abstract"
+    }
+   ],
+   "value": 55.2,
+   "sd": 7.4,
+   "sex": "male",
+   "population": "18 cadavres adultes fixés"
+  },
+  {
+   "label": "segment rétropéritonéal, longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16519146",
+     "read": "abstract"
+    }
+   ],
+   "value": 167.5,
+   "sd": 18.7,
+   "sex": "male",
+   "population": "18 cadavres adultes fixés"
+  },
+  {
+   "label": "segment ampullaire, longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16519146",
+     "read": "abstract"
+    }
+   ],
+   "value": 36.3,
+   "sd": 2.3,
+   "sex": "male",
+   "population": "18 cadavres adultes fixés"
+  },
+  {
+   "label": "diamètre, limite supérieure de référence (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33244893",
+     "doi": "10.1111/andr.12951",
+     "read": "abstract"
+    }
+   ],
+   "value": 4.5,
+   "sex": "male",
+   "population": "248 hommes sains et fertiles"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Il prolonge la queue de l'épididyme.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "370",
+     "page": 399
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "epididymis"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il monte en dedans de l'épididyme, puis dans le cordon spermatique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "370",
+     "page": 399
+    },
+    {
+     "type": "atlas",
+     "plate": "367",
+     "page": 396
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "epididymis",
+    "spermatic-cord"
+   ]
+  },
+  {
+   "text": "À l'anneau inguinal profond, il quitte les vaisseaux testiculaires et croise les vaisseaux iliaques externes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "347",
+     "page": 376
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "deep-inguinal-ring",
+    "external-iliac-artery",
+    "external-iliac-vein"
+   ]
+  },
+  {
+   "text": "Il croise la fin de l'uretère par-dessus, puis longe la face postérieure de la vessie.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "315",
+     "page": 340
+    },
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ureter",
+    "urinary-bladder"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Son ampoule rejoint le conduit de la vésicule séminale et forme le conduit éjaculateur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "seminal-vesicle",
+    "ejaculatory-duct"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère du conduit déférent.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "367",
+     "page": 396
+    },
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "artery-ductus-deferens"
+   ]
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Plexus déférentiel, relié au plexus hypogastrique inférieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    },
+    {
+     "type": "atlas",
+     "plate": "396",
+     "page": 425
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Lésion dans 6,12 % des cures laparoscopiques transabdominales de hernie inguinale irréductible ; aucune avec la technique hybride.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36642546",
+     "doi": "10.1016/j.asjsur.2022.12.040",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "inguinal-canal"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "urinary-bladder",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "364",
+      "page": 393
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "ureter",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "seminal-vesicle",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "364",
+      "page": 393
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "epididymis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "370",
+      "page": 399
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "315",
+   "page": 340
+  },
+  {
+   "plate": "347",
+   "page": 376
+  },
+  {
+   "plate": "364",
+   "page": 393
+  },
+  {
+   "plate": "367",
+   "page": 396
+  },
+  {
+   "plate": "370",
+   "page": 399
+  },
+  {
+   "plate": "381",
+   "page": 410
+  },
+  {
+   "plate": "383",
+   "page": 412
+  },
+  {
+   "plate": "390",
+   "page": 419
+  },
+  {
+   "plate": "396",
+   "page": 425
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Ductus deferens.r"
+    ],
+    "L": [
+     "Ductus deferens.l"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à bp3d : recaler avant usage."
+  }
+ ],
+ "undocumented": [
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "La planche 364 montre l'ampoule sur la face postérieure de la vessie : la vessie est donc en avant à ce niveau seulement.",
+  "Le taux de lésion vient d'une petite série rétrospective (88 patients) de hernies irréductibles."
+ ]
+}

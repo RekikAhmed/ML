@@ -1,0 +1,152 @@
+{
+ "id": "deep-circumflex-iliac-artery",
+ "ta2": 4364,
+ "synonyms": [
+  "Artère circonflexe iliaque profonde"
+ ],
+ "description": [
+  {
+   "text": "Artère pariétale qui suit le ligament inguinal puis la crête iliaque.",
+   "evidence": "image",
+   "targets": [
+    "iliacus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de l'artère iliaque externe, près du ligament inguinal.",
+   "evidence": "image",
+   "targets": [
+    "external-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Monte en dehors vers la crête iliaque et donne une branche ascendante sur le muscle transverse.",
+   "evidence": "label",
+   "targets": [
+    "transversus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se termine dans la paroi abdominale latérale.",
+   "evidence": "image",
+   "targets": [
+    "transversus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "iliacus",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Une ou deux grosses branches pour le muscle oblique externe",
+   "frequency": "33 cadavres sur 35",
+   "population": "35 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "9105361",
+     "doi": "10.1097/00006534-199704001-00021",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "249",
+   "page": 273
+  },
+  {
+   "plate": "257",
+   "page": 281
+  }
+ ],
+ "notes": [
+  "Aucun maillage masculin exploitable dans bp3d ni zanatomy.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

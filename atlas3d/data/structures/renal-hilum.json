@@ -1,0 +1,224 @@
+{
+ "id": "renal-hilum",
+ "ta2": 3361,
+ "synonyms": [
+  "hile du rein"
+ ],
+ "description": [
+  {
+   "text": "Fente du bord médial du rein, par où passent l'artère, la veine et le pelvis rénal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "kidney",
+    "renal-artery",
+    "renal-vein",
+    "renal-pelvis"
+   ]
+  },
+  {
+   "text": "Sur la vue antérieure du rein droit, l'atlas montre l'artère au-dessus, la veine au milieu, le pelvis en bas et en arrière.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "image",
+   "side": "R",
+   "targets": [
+    "renal-artery",
+    "renal-vein",
+    "renal-pelvis"
+   ]
+  },
+  {
+   "text": "Le pelvis est l'élément le plus postérieur dans 66,3 % des cas.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "renal-pelvis"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Veine, division antérieure, pelvis, veine, division postérieure (d'avant en arrière)",
+   "frequency": "30,3 % (16,5 % à droite, 42,6 % à gauche)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "population": "205 reins de cadavres, Inde"
+  },
+  {
+   "name": "Division antérieure, veine, division postérieure, veine, pelvis",
+   "frequency": "26,3 % (30,9 % à droite, 22,2 % à gauche)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "population": "205 reins de cadavres, Inde"
+  },
+  {
+   "name": "Division antérieure, veine, division postérieure, pelvis",
+   "frequency": "20 % (21,6 % à droite, 18,5 % à gauche)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "population": "205 reins de cadavres, Inde"
+  },
+  {
+   "name": "Veine, division antérieure, division postérieure, pelvis",
+   "frequency": "10,7 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "population": "205 reins de cadavres, Inde"
+  },
+  {
+   "name": "Ordre classique : veine, artère, pelvis",
+   "frequency": "9,3 % (10,3 % à droite, 8,3 % à gauche)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "population": "205 reins de cadavres, Inde"
+  },
+  {
+   "name": "Veine, division antérieure, pelvis, division postérieure",
+   "frequency": "3,4 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "population": "205 reins de cadavres, Inde"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "L'ordre des éléments est imprévisible : disséquer puis clamper séparément l'artère et la veine, car le clampage en bloc expose à une fistule artérioveineuse.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "renal-artery",
+    "renal-vein"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "kidney",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "311",
+   "page": 336
+  },
+  {
+   "plate": "329",
+   "page": 354
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Kidney_R/VH_F_hilum_of_kidney_R"
+    ],
+    "L": [
+     "VH_F_Kidney_L/VH_F_hilum_of_kidney_L"
+    ]
+   }
+  }
+ ],
+ "undocumented": [],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "dimensions"
+ ],
+ "notes": [
+  "La planche 317 montre la veine en avant de l'artère ; le pelvis rénal est légendé sur la planche 329. L'ordre strict veine, artère, pelvis n'est retrouvé que dans 9,3 % des 205 reins ; 19 à 46 % dans d'autres séries citées par l'article.",
+  "Dans cet article, le quatrième type vaut 10,7 % dans les résultats et 13 % dans la discussion.",
+  "Aucun maillage retenu pour le modèle masculin."
+ ]
+}

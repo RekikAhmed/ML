@@ -1,0 +1,319 @@
+{
+ "id": "anal-canal",
+ "ta2": 3009,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Conduit terminal, avec colonnes, sinus et ligne pectinée.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Entouré du sphincter interne puis du sphincter externe ; les faisceaux du sphincter externe sont variables et souvent mal séparés.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "371",
+     "page": 400
+    },
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "targets": [
+    "external-anal-sphincter"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Canal anal chirurgical (jusqu'à la ligne anorectale)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "min": 40,
+   "max": 50,
+   "population": "Valeur légendée dans l'atlas"
+  },
+  {
+   "label": "Canal anal anatomique (jusqu'à la ligne pectinée)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "min": 25,
+   "max": 30,
+   "population": "Valeur légendée dans l'atlas"
+  },
+  {
+   "label": "Longueur sphinctérienne en manométrie",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "1765365",
+     "read": "abstract"
+    }
+   ],
+   "value": 41,
+   "sd": 7,
+   "population": "40 hommes, Pays-Bas",
+   "sex": "male"
+  },
+  {
+   "label": "Longueur sphinctérienne en manométrie",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "1765365",
+     "read": "abstract"
+    }
+   ],
+   "value": 35,
+   "sd": 5,
+   "population": "40 femmes, Pays-Bas",
+   "sex": "female"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "rectum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     },
+     {
+      "type": "atlas",
+      "plate": "373",
+      "page": 402
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "external-anal-sphincter",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     },
+     {
+      "type": "atlas",
+      "plate": "373",
+      "page": 402
+     }
+    ]
+   },
+   {
+    "target": "levator-ani",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "371",
+      "page": 400
+     },
+     {
+      "type": "atlas",
+      "plate": "373",
+      "page": 402
+     }
+    ],
+    "note": "au niveau du faisceau puborectal"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "text": "Jonction anorectale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "targets": [
+    "rectum",
+    "levator-ani"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend à travers les sphincters.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "371",
+     "page": 400
+    },
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "targets": [
+    "external-anal-sphincter"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Marge anale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artères rectales inférieures, issues des pudendales internes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    },
+    {
+     "type": "atlas",
+     "plate": "378",
+     "page": 407
+    }
+   ],
+   "targets": [
+    "internal-pudendal-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Plexus rectaux interne et externe ; veines rectales inférieures vers les pudendales internes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ],
+   "targets": [
+    "internal-pudendal-vein",
+    "portocaval-anastomoses"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Lymphatiques du périnée, surtout vers les nœuds inguinaux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "targets": [
+    "inguinal-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Nerf anal inférieur, branche du nerf pudendal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    }
+   ],
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "296",
+   "page": 320
+  },
+  {
+   "plate": "371",
+   "page": 400
+  },
+  {
+   "plate": "373",
+   "page": 402
+  },
+  {
+   "plate": "378",
+   "page": 407
+  },
+  {
+   "plate": "379",
+   "page": 408
+  },
+  {
+   "plate": "390",
+   "page": 419
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Deux définitions coexistent planche 373 : canal « chirurgical » (4–5 cm) et « anatomique » (2,5–3 cm). Non tranché.",
+  "Pas de maillage : ni bp3d, ni Z-Anatomy, ni HuBMAP femme n'isolent le canal anal ; seul le sphincter externe existe dans les modèles masculins."
+ ]
+}

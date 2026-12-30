@@ -1,0 +1,257 @@
+{
+ "id": "pelvic-splanchnic-nerves",
+ "ta2": 6685,
+ "synonyms": [
+  "Nerfs érecteurs"
+ ],
+ "description": [
+  {
+   "text": "Nerfs parasympathiques nés des rameaux sacraux et destinés au plexus hypogastrique inférieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "487",
+     "page": 522
+    },
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    },
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "piriformis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "487",
+      "page": 522
+     },
+     {
+      "type": "article",
+      "pmid": "25048566",
+      "read": "abstract",
+      "doi": "10.1016/j.jmig.2014.07.006"
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "inferior-hypogastric-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "390",
+      "page": 419
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "rectum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "390",
+      "page": 419
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "sacral-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "390",
+      "page": 419
+     },
+     {
+      "type": "atlas",
+      "plate": "487",
+      "page": 522
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "meshes": [],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Rameaux antérieurs de S2, S3 et S4.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "487",
+     "page": 522
+    },
+    {
+     "type": "atlas",
+     "plate": "396",
+     "page": 425
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "sacral-plexus"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Naissent devant le piriforme et se dirigent en avant et en dedans vers le côté du rectum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "487",
+     "page": 522
+    },
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    },
+    {
+     "type": "article",
+     "pmid": "25048566",
+     "read": "abstract",
+     "doi": "10.1016/j.jmig.2014.07.006"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "piriformis",
+    "rectum"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Plexus hypogastrique inférieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "487",
+     "page": 522
+    },
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ]
+  },
+  {
+   "text": "Chez l'homme, des fibres rejoignent la bandelette neurovasculaire plus de 20 mm sous la jonction vésicoprostatique.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15311031",
+     "read": "abstract",
+     "doi": "10.1097/01.ju.0000135648.33110.df"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male",
+   "targets": [
+    "neurovascular-bundle-prostate"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "S2 participant au plexus hypogastrique inférieur",
+   "frequency": "47,1 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27956200",
+     "read": "abstract",
+     "doi": "10.1016/j.ajog.2016.12.002"
+    }
+   ],
+   "population": "34 hémibassins de femme"
+  },
+  {
+   "name": "Branche de S4 pour le rectum",
+   "frequency": "53 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27956200",
+     "read": "abstract",
+     "doi": "10.1016/j.ajog.2016.12.002"
+    }
+   ],
+   "population": "34 hémibassins de femme"
+  }
+ ],
+ "surgicalRisks": [],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "surgicalRisks"
+ ],
+ "plates": [
+  {
+   "plate": "319",
+   "page": 344
+  },
+  {
+   "plate": "320",
+   "page": 345
+  },
+  {
+   "plate": "390",
+   "page": 419
+  },
+  {
+   "plate": "392",
+   "page": 421
+  },
+  {
+   "plate": "396",
+   "page": 425
+  },
+  {
+   "plate": "487",
+   "page": 522
+  }
+ ],
+ "notes": [
+  "Racines : S2 à S4 sur les planches ; S3 et S4 constants, S2 inconstant dans PMID 27956200 ; S2 et S3, S4 probable dans PMID 25048566.",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

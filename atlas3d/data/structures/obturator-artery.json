@@ -1,0 +1,278 @@
+{
+ "id": "obturator-artery",
+ "ta2": 4323,
+ "synonyms": [
+  "Artère obturatrice"
+ ],
+ "description": [
+  {
+   "text": "Artère de la paroi latérale du pelvis, qui sort par le canal obturateur.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît le plus souvent de l'artère iliaque interne.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    },
+    {
+     "type": "article",
+     "pmid": "37568334",
+     "doi": "10.3390/jcm12154932",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Longe la paroi pelvienne avec le nerf obturateur, sous la veine iliaque externe.",
+   "evidence": "image",
+   "targets": [
+    "obturator-nerve",
+    "external-iliac-vein",
+    "obturator-internus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Quitte le pelvis par le canal obturateur.",
+   "evidence": "image",
+   "targets": [
+    "obturator-internus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "L'anastomose avec les vaisseaux épigastriques ou iliaques externes passe derrière la branche supérieure du pubis ; elle peut saigner en chirurgie herniaire ou pelvienne.",
+   "evidence": "text",
+   "targets": [
+    "inferior-epigastric-artery",
+    "retropubic-space"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29241998",
+     "doi": "10.1016/j.injury.2017.12.007",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "external-iliac-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "383",
+      "page": 412
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "obturator-internus",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     },
+     {
+      "type": "atlas",
+      "plate": "382",
+      "page": 411
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Origine sur l'axe iliaque interne",
+   "frequency": "77,7 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37568334",
+     "doi": "10.3390/jcm12154932",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Origine sur l'axe iliaque externe",
+   "frequency": "22,3 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37568334",
+     "doi": "10.3390/jcm12154932",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Origine sur la division antérieure de l'iliaque interne",
+   "frequency": "61,6 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37568334",
+     "doi": "10.3390/jcm12154932",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Anastomose artérielle rétropubienne (corona mortis)",
+   "frequency": "17,0 % des hémipelvis",
+   "population": "méta-analyse",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29241998",
+     "doi": "10.1016/j.injury.2017.12.007",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Corona mortis, artérielle ou veineuse",
+   "frequency": "49,3 % des hémipelvis",
+   "population": "méta-analyse",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29241998",
+     "doi": "10.1016/j.injury.2017.12.007",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Obturator artery.r"
+    ],
+    "L": [
+     "Obturator artery.l"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "380",
+   "page": 409
+  },
+  {
+   "plate": "382",
+   "page": 411
+  },
+  {
+   "plate": "383",
+   "page": 412
+  }
+ ],
+ "notes": [
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

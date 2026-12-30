@@ -1,0 +1,224 @@
+{
+ "id": "lumbar-arteries",
+ "ta2": 4208,
+ "synonyms": [
+  "Artères lombaires L1 à L4"
+ ],
+ "description": [
+  {
+   "text": "Artères pariétales étagées de L1 à L4, pour la paroi abdominale postérieure.",
+   "evidence": "label",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naissent par paires de l'aorte abdominale.",
+   "evidence": "image",
+   "targets": [
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "article",
+     "pmid": "25644404",
+     "doi": "10.1002/ca.22504",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Contournent les corps vertébraux et passent derrière le muscle grand psoas.",
+   "evidence": "image",
+   "targets": [
+    "psoas-major",
+    "vertebra-l1",
+    "vertebra-l2",
+    "vertebra-l3",
+    "vertebra-l4"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  },
+  {
+   "text": "Du côté droit, elles passent derrière la veine cave inférieure.",
+   "side": "R",
+   "evidence": "text",
+   "targets": [
+    "inferior-vena-cava"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32530478",
+     "doi": "10.5137/1019-5149.JTN.29021-20.1",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se terminent dans la paroi abdominale postérieure et latérale.",
+   "evidence": "image",
+   "targets": [
+    "quadratus-lumborum",
+    "transversus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Le repérage des artères lombaires réduit le risque de lésion lors de la chirurgie rétropéritonéale ; elles sont plus régulières que les veines lombaires.",
+   "evidence": "text",
+   "targets": [
+    "lumbar-veins"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25644404",
+     "doi": "10.1002/ca.22504",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "psoas-major",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ]
+   },
+   {
+    "target": "inferior-vena-cava",
+    "side": "R",
+    "evidence": "text",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "32530478",
+      "doi": "10.5137/1019-5149.JTN.29021-20.1",
+      "read": "abstract"
+     }
+    ]
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Quatrième artère lombaire droite absente",
+   "frequency": "10 %",
+   "population": "20 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35835568",
+     "doi": "10.14444/8298",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Cinquième artère lombaire présente",
+   "frequency": "10 %",
+   "population": "20 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35835568",
+     "doi": "10.14444/8298",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Cinquième artère lombaire présente",
+   "frequency": "3 cadavres sur 15",
+   "population": "15 cadavres frais",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32530478",
+     "doi": "10.5137/1019-5149.JTN.29021-20.1",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Lumbar arteries.r"
+    ],
+    "L": [
+     "Lumbar arteries.l"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  }
+ ],
+ "notes": [
+  "bp3d « lumbar artery » réunit les deux côtés : zanatomy utilisé.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

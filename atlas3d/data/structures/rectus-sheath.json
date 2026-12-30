@@ -1,0 +1,214 @@
+{
+ "id": "rectus-sheath",
+ "ta2": 2359,
+ "synonyms": [
+  "Gaine du muscle droit"
+ ],
+ "description": [
+  {
+   "text": "Au-dessus de la ligne arquée : deux feuillets, l'oblique interne se dédoublant, l'externe en avant et le transverse en arrière.",
+   "targets": [
+    "internal-oblique",
+    "external-oblique",
+    "transversus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "246",
+     "page": 270
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Au-dessous : les trois aponévroses passent devant le droit, qui repose sur le fascia transversalis.",
+   "targets": [
+    "transversalis-fascia",
+    "rectus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "246",
+     "page": 270
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Les artères épigastriques montent et descendent dans la gaine, derrière le muscle.",
+   "targets": [
+    "inferior-epigastric-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Les nerfs pénètrent la gaine par son bord latéral et perforent son feuillet antérieur vers la peau.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "251",
+     "page": 275
+    },
+    {
+     "type": "article",
+     "pmid": "7604088",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Trocart latéral : l'artère épigastrique inférieure est à 4,31 ± 0,38 cm de la ligne médiane au niveau des épines iliaques ; zone sûre à plus de 5 cm, au-dessus de ce niveau.",
+   "targets": [
+    "inferior-epigastric-artery"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35426468",
+     "read": "abstract",
+     "doi": "10.1002/ca.23886"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [
+  {
+   "name": "Feuillet postérieur aminci, complet ou mal limité vers le bas",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "1828798",
+     "read": "abstract"
+    }
+   ],
+   "population": "40 pièces"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "arcuate-line",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "245",
+      "page": 269
+     }
+    ],
+    "evidence": "image",
+    "note": "limite basse du feuillet postérieur"
+   }
+  ],
+  "medial": [
+   {
+    "target": "linea-alba",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "246",
+      "page": 270
+     }
+    ],
+    "evidence": "label"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "external-oblique",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "244",
+      "page": 268
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "internal-oblique",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "244",
+      "page": 268
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "transversus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "245",
+      "page": 269
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "244",
+   "page": 268
+  },
+  {
+   "plate": "245",
+   "page": 269
+  },
+  {
+   "plate": "246",
+   "page": 270
+  },
+  {
+   "plate": "249",
+   "page": 273
+  },
+  {
+   "plate": "251",
+   "page": 275
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "lymphatic"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Aucun maillage masculin ni féminin disponible dans les sources."
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "portocaval-anastomoses",
+ "ta2": null,
+ "synonyms": [
+  "Anastomoses porto-systémiques"
+ ],
+ "description": [
+  {
+   "text": "Communications entre le système porte et le système cave.",
+   "evidence": "label",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "292",
+     "page": 316
+    }
+   ]
+  },
+  {
+   "text": "Site œsophagien : entre veines gastriques et veines de l'œsophage.",
+   "evidence": "label",
+   "targets": [
+    "abdominal-oesophagus",
+    "stomach"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "292",
+     "page": 316
+    }
+   ]
+  },
+  {
+   "text": "Site para-ombilical : entre la branche gauche de la veine porte et les veines de la paroi abdominale.",
+   "evidence": "label",
+   "targets": [
+    "portal-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "292",
+     "page": 316
+    },
+    {
+     "type": "atlas",
+     "plate": "250",
+     "page": 274
+    }
+   ]
+  },
+  {
+   "text": "Site rectal : entre la veine rectale supérieure et les veines rectales moyenne et inférieure.",
+   "evidence": "label",
+   "targets": [
+    "superior-rectal-vein",
+    "rectum",
+    "internal-iliac-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "292",
+     "page": 316
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  },
+  {
+   "text": "Site rétropéritonéal : entre veines coliques et veines de la paroi postérieure.",
+   "evidence": "label",
+   "targets": [
+    "ascending-colon",
+    "descending-colon"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "292",
+     "page": 316
+    }
+   ]
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [],
+ "undocumented": [
+  "ta2",
+  "surgicalRisks",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "dimensions",
+  "lymphatic",
+  "nerve",
+  "origin",
+  "path",
+  "relations",
+  "termination",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "250",
+   "page": 274
+  },
+  {
+   "plate": "292",
+   "page": 316
+  },
+  {
+   "plate": "379",
+   "page": 408
+  }
+ ],
+ "notes": [
+  "Ensemble de communications, pas un vaisseau unique : origine, trajet et terminaison sans objet.",
+  "Aucun maillage masculin exploitable dans bp3d ni zanatomy.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

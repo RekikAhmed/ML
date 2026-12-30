@@ -1,0 +1,231 @@
+{
+ "id": "clitoris",
+ "ta2": 3565,
+ "synonyms": [
+  "organe érectile féminin"
+ ],
+ "description": [
+  {
+   "text": "Organe érectile fait d'un gland, d'un corps, de deux piliers et, selon des dissections modernes, des deux bulbes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "359",
+     "page": 388
+    },
+    {
+     "type": "article",
+     "pmid": "16145367",
+     "doi": "10.1097/01.ju.0000173639.38898.cd",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Seul le gland est visible ; il n'est pas érectile et porte de nombreux nerfs.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16145367",
+     "doi": "10.1097/01.ju.0000173639.38898.cd",
+     "read": "abstract"
+    },
+    {
+     "type": "atlas",
+     "plate": "356",
+     "page": 385
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "vulva"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "taille totale, avec les parties internes",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25727497",
+     "doi": "10.1002/ca.22524",
+     "read": "abstract"
+    }
+   ],
+   "min": 90.0,
+   "max": 110.0,
+   "sex": "female",
+   "population": "revue"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Ses piliers s'attachent aux branches ischiopubiennes, sous les muscles ischiocaverneux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "359",
+     "page": 388
+    },
+    {
+     "type": "atlas",
+     "plate": "352",
+     "page": 381
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "hip-bone",
+    "ischiocavernosus"
+   ]
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Le corps finit par le gland, sous le prépuce, à l'avant du vestibule.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "356",
+     "page": 385
+    },
+    {
+     "type": "atlas",
+     "plate": "359",
+     "page": 388
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "vulva"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artères dorsale et profonde du clitoris, issues de la pudendale interne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "359",
+     "page": 388
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "internal-pudendal-artery"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veine dorsale profonde du clitoris.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "359",
+     "page": 388
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "dorsal-venous-complex"
+   ]
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerf dorsal du clitoris, branche du nerf pudendal ; il passe au-dessus de la membrane périnéale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "393",
+     "page": 422
+    },
+    {
+     "type": "atlas",
+     "plate": "359",
+     "page": 388
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "pudendal-nerve",
+    "perineal-membrane"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "La chirurgie de la vulve peut blesser le nerf dorsal et altérer la réponse sexuelle.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37429431",
+     "doi": "10.1016/j.ajog.2023.07.004",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "pudendal-nerve"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "urethra-female",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "356",
+      "page": 385
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "352",
+   "page": 381
+  },
+  {
+   "plate": "356",
+   "page": 385
+  },
+  {
+   "plate": "359",
+   "page": 388
+  },
+  {
+   "plate": "393",
+   "page": 422
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [
+  "path"
+ ],
+ "notes": [
+  "Bulbes : l'atlas les nomme bulbes du vestibule ; des dissections (PMID 9598482, 16145367) proposent de les rattacher au clitoris.",
+  "Aucun maillage retenu pour le modèle féminin."
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "middle-suprarenal-artery",
+ "ta2": 4268,
+ "synonyms": [
+  "Artère capsulaire moyenne"
+ ],
+ "description": [
+  {
+   "text": "Artère courte entre l'aorte et la glande surrénale.",
+   "evidence": "image",
+   "targets": [
+    "adrenal-gland"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la face latérale de l'aorte abdominale.",
+   "evidence": "label",
+   "targets": [
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "322",
+     "page": 347
+    }
+   ]
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Se divise en rameaux au bord médial de la glande surrénale.",
+   "evidence": "image",
+   "targets": [
+    "adrenal-gland"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "abdominal-aorta",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ],
+  "lateral": [
+   {
+    "target": "adrenal-gland",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Groupe variable : moins que les artères inférieures, plus que les supérieures",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35046145",
+     "doi": "10.5115/acb.21.211",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right middle suprarenal artery"
+    ],
+    "L": [
+     "left middle suprarenal artery"
+    ]
+   },
+   "note": "L'objet droit va de x -55 à +7 : il dépasse légèrement la ligne médiane à son origine aortique."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "path",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "322",
+   "page": 347
+  }
+ ],
+ "notes": [
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

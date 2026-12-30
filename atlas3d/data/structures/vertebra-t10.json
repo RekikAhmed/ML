@@ -1,0 +1,113 @@
+{
+ "id": "vertebra-t10",
+ "ta2": null,
+ "synonyms": [
+  "T10"
+ ],
+ "description": [
+  {
+   "text": "Une côte typique s'articule par sa tête avec sa vertèbre, la vertèbre du dessus et le disque, et par son tubercule avec le processus transverse de même numéro.",
+   "targets": [
+    "rib-10"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "180",
+     "page": 199
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "vertebra-t11",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "rib-10",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "180",
+      "page": 199
+     }
+    ],
+    "evidence": "label"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "180",
+   "page": 199
+  },
+  {
+   "plate": "241",
+   "page": 265
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "tenth thoracic vertebra"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Vertebrae/VH_F_thoracic_vertebra_10"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Pas d'entrée TA2 propre à cette vertèbre retenue."
+ ]
+}

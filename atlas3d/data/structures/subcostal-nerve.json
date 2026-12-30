@@ -1,0 +1,233 @@
+{
+ "id": "subcostal-nerve",
+ "ta2": 6485,
+ "synonyms": [
+  "Douzième nerf intercostal",
+  "Nerf T12"
+ ],
+ "description": [
+  {
+   "text": "Rameau antérieur du douzième nerf thoracique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "486",
+     "page": 521
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "quadratus-lumborum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "rib-12",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "39426671",
+      "read": "abstract",
+      "doi": "10.1016/j.avsg.2024.09.051"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "iliohypogastric-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [
+  {
+   "label": "Longueur moyenne",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32879578",
+     "read": "abstract",
+     "doi": "10.1016/j.jcot.2019.12.018"
+    }
+   ],
+   "value": 221.5,
+   "population": "5 cadavres"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Rameau antérieur de T12.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "vertebra-t12"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Croise la face antérieure du carré des lombes, sous la douzième côte, puis gagne le muscle transverse.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "article",
+     "pmid": "39426671",
+     "read": "abstract",
+     "doi": "10.1016/j.avsg.2024.09.051"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "quadratus-lumborum",
+    "transversus-abdominis"
+   ]
+  },
+  {
+   "text": "Son axe forme en moyenne 18° avec la douzième côte et se projette 3,3 cm sous l'ombilic sur la ligne médiane.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39426671",
+     "read": "abstract",
+     "doi": "10.1016/j.avsg.2024.09.051"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Paroi abdominale antérolatérale et rameau cutané latéral.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "251",
+     "page": 275
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Communications avec le onzième nerf intercostal",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39426671",
+     "read": "abstract",
+     "doi": "10.1016/j.avsg.2024.09.051"
+    }
+   ],
+   "population": "12 dissections"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Sa section dénerve les muscles larges et provoque une voussure du flanc (pseudo-hernie).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30579276",
+     "read": "abstract",
+     "doi": "10.3171/2018.7.JNS18532"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "external-oblique",
+    "internal-oblique",
+    "transversus-abdominis"
+   ]
+  },
+  {
+   "text": "Pour le préserver, inciser au bord supérieur de la douzième côte vers un point situé 1 cm sous l'ombilic.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39426671",
+     "read": "abstract",
+     "doi": "10.1016/j.avsg.2024.09.051"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "plates": [
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "251",
+   "page": 275
+  },
+  {
+   "plate": "486",
+   "page": 521
+  }
+ ],
+ "notes": [
+  "zanatomy : l'objet « Intercostal nerves » réunit tous les nerfs intercostaux ; le subcostal n'est pas isolable.",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

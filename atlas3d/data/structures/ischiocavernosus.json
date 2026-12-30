@@ -1,0 +1,258 @@
+{
+ "id": "ischiocavernosus",
+ "ta2": 2417,
+ "synonyms": [
+  "Ischio-caverneux"
+ ],
+ "description": [
+  {
+   "text": "Il recouvre le pilier du pénis.",
+   "sex": "male",
+   "targets": [
+    "corpus-cavernosum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Il recouvre le pilier du clitoris.",
+   "sex": "female",
+   "targets": [
+    "clitoris"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "357",
+     "page": 386
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Branche ischio-pubienne, près de la tubérosité ischiatique.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "357",
+     "page": 386
+    },
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Il longe la branche ischio-pubienne sur le pilier.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "357",
+     "page": 386
+    },
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Corps caverneux du pénis ou du clitoris.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "357",
+     "page": 386
+    },
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Branches périnéales de l'artère pudendale interne.",
+   "targets": [
+    "internal-pudendal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines périnéales vers la veine pudendale interne.",
+   "targets": [
+    "internal-pudendal-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Branches périnéales du nerf pudendal.",
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "391",
+     "page": 420
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "superficial-transverse-perineal",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "357",
+      "page": 386
+     },
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "perineal-membrane",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "bulbospongiosus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "357",
+      "page": 386
+     },
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "hip-bone",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "357",
+      "page": 386
+     },
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image",
+    "note": "branche ischio-pubienne"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "357",
+   "page": 386
+  },
+  {
+   "plate": "361",
+   "page": 390
+  },
+  {
+   "plate": "384",
+   "page": 413
+  },
+  {
+   "plate": "385",
+   "page": 414
+  },
+  {
+   "plate": "391",
+   "page": 420
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "lymphatic",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Aucun maillage masculin ni féminin disponible dans les sources."
+ ]
+}

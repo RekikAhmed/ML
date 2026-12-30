@@ -1,0 +1,121 @@
+{
+ "id": "vertebra-t11",
+ "ta2": null,
+ "synonyms": [
+  "T11"
+ ],
+ "description": [
+  {
+   "text": "Onzième vertèbre thoracique, entre T10 et T12 ; elle porte la onzième côte.",
+   "targets": [
+    "rib-11"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "241",
+     "page": 265
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "vertebra-t10",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "vertebra-t12",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "rib-11",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "241",
+   "page": 265
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "eleventh thoracic vertebra"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Vertebrae/VH_F_thoracic_vertebra_11"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Pas d'entrée TA2 propre à cette vertèbre retenue."
+ ]
+}

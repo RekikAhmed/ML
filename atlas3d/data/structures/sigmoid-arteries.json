@@ -1,0 +1,144 @@
+{
+ "id": "sigmoid-arteries",
+ "ta2": 4295,
+ "synonyms": [
+  "Artères sigmoïdiennes"
+ ],
+ "description": [
+  {
+   "text": "Groupe d'artères du côlon sigmoïde.",
+   "evidence": "image",
+   "targets": [
+    "sigmoid-colon"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    },
+    {
+     "type": "atlas",
+     "plate": "378",
+     "page": 407
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naissent de l'artère mésentérique inférieure.",
+   "evidence": "image",
+   "targets": [
+    "inferior-mesenteric-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Cheminent dans le mésocôlon sigmoïde.",
+   "evidence": "image",
+   "targets": [
+    "sigmoid-mesocolon"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se terminent sur le côlon sigmoïde.",
+   "evidence": "image",
+   "targets": [
+    "sigmoid-colon"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "sigmoid artery"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Blood_Vasculature/VH_F_sigmoid_artery_a",
+     "VH_F_Blood_Vasculature/VH_F_sigmoid_artery_b",
+     "VH_F_Blood_Vasculature/VH_F_sigmoid_artery_c"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "relations",
+  "surgicalRisks",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "378",
+   "page": 407
+  }
+ ]
+}

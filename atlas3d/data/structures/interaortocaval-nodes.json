@@ -1,0 +1,221 @@
+{
+ "id": "interaortocaval-nodes",
+ "ta2": 5274,
+ "synonyms": [
+  "Nœuds lombaires intermédiaires",
+  "Nœuds inter-aortico-caves"
+ ],
+ "description": [
+  {
+   "text": "Nœuds logés entre l'aorte et la veine cave inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    },
+    {
+     "type": "atlas",
+     "plate": "330",
+     "page": 355
+    },
+    {
+     "type": "atlas",
+     "plate": "386",
+     "page": 415
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "318",
+      "page": 343
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     },
+     {
+      "type": "atlas",
+      "plate": "386",
+      "page": 415
+     }
+    ],
+    "evidence": "image",
+    "side": "L",
+    "note": "À gauche du groupe."
+   }
+  ],
+  "lateral": [
+   {
+    "target": "inferior-vena-cava",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "318",
+      "page": 343
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     },
+     {
+      "type": "atlas",
+      "plate": "386",
+      "page": 415
+     }
+    ],
+    "evidence": "image",
+    "side": "R",
+    "note": "À droite du groupe."
+   }
+  ]
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Intermediate lumbar nodes"
+    ]
+   },
+   "note": "Boîte vérifiée : entre la veine cave et l'aorte (x de −4 à 3 mm)."
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Première zone de drainage des tumeurs du testicule droit.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39977396",
+     "read": "abstract",
+     "doi": "10.1097/JU.0000000000004483"
+    }
+   ],
+   "evidence": "text",
+   "side": "R",
+   "targets": [
+    "testis"
+   ]
+  },
+  {
+   "text": "Reçoivent des lymphatiques du rein droit passés devant la veine cave inférieure.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16724507",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "side": "R",
+   "targets": [
+    "kidney"
+   ]
+  },
+  {
+   "text": "Site métastatique initial des tumeurs des deux tiers supérieurs de l'uretère droit, avec les nœuds rétrocaves.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17320661",
+     "read": "abstract",
+     "doi": "10.1016/j.urology.2006.10.014"
+    }
+   ],
+   "evidence": "text",
+   "side": "R",
+   "targets": [
+    "ureter"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Le curage lomboaortique expose à une ascite chyleuse et à une perte de l'éjaculation antégrade par lésion des fibres sympathiques.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8411415",
+     "read": "abstract",
+     "doi": "10.1016/s0022-5347(17)35797-x"
+    },
+    {
+     "type": "article",
+     "pmid": "2165181",
+     "read": "abstract",
+     "doi": "10.1016/s0022-5347(17)39434-x"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Les nerfs splanchniques lombaires destinés au plexus aortique passent le plus souvent en avant et en dedans des veines lombaires : les repérer avant le curage.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27389330",
+     "read": "abstract",
+     "doi": "10.1016/j.juro.2016.06.091"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "lumbar-veins"
+   ]
+  }
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "nerve",
+  "variants"
+ ],
+ "plates": [
+  {
+   "plate": "318",
+   "page": 343
+  },
+  {
+   "plate": "330",
+   "page": 355
+  },
+  {
+   "plate": "386",
+   "page": 415
+  }
+ ],
+ "notes": [
+  "Équivalence retenue avec les nœuds lombaires intermédiaires de la TA2 : même position entre aorte et veine cave, noms différents.",
+  "Aucun maillage féminin disponible."
+ ]
+}

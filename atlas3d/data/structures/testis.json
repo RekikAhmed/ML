@@ -1,0 +1,267 @@
+{
+ "id": "testis",
+ "ta2": 3576,
+ "synonyms": [
+  "testicule",
+  "gonade masculine"
+ ],
+ "description": [
+  {
+   "text": "Glande paire du scrotum, entourée d'une albuginée ; des cloisons la divisent en lobules de tubes séminifères.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "370",
+     "page": 399
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Les tubes rejoignent un réseau dans le médiastin, puis des conduits efférents vers la tête de l'épididyme.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "370",
+     "page": 399
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "epididymis"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "volume moyen (échographie)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33244893",
+     "doi": "10.1111/andr.12951",
+     "read": "abstract"
+    }
+   ],
+   "value": 17.0,
+   "sex": "male",
+   "population": "248 hommes sains et fertiles"
+  },
+  {
+   "label": "volume, limite inférieure de référence",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33244893",
+     "doi": "10.1111/andr.12951",
+     "read": "abstract"
+    }
+   ],
+   "value": 12.0,
+   "side": "R",
+   "sex": "male",
+   "population": "248 hommes sains et fertiles"
+  },
+  {
+   "label": "volume, limite inférieure de référence",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33244893",
+     "doi": "10.1111/andr.12951",
+     "read": "abstract"
+    }
+   ],
+   "value": 11.0,
+   "side": "L",
+   "sex": "male",
+   "population": "248 hommes sains et fertiles"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Artère testiculaire.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "367",
+     "page": 396
+    },
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "testicular-artery"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "Plexus pampiniforme puis veine testiculaire : vers la veine rénale à gauche, vers la veine cave à droite.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "testicular-vein",
+    "renal-vein",
+    "inferior-vena-cava"
+   ]
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Le long des vaisseaux testiculaires, vers les nœuds préaortiques et lombaires.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "preaortic-nodes",
+    "testicular-artery"
+   ]
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus testiculaire, qui suit l'artère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "396",
+     "page": 425
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "testicular-artery"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "L'artère testiculaire peut être blessée pendant une cure de varicocèle.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12532185",
+     "doi": "10.1358/dot.2002.38.1.677133",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "testicular-artery"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "epididymis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "367",
+      "page": 396
+     },
+     {
+      "type": "atlas",
+      "plate": "370",
+      "page": 399
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "spermatic-cord",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "367",
+      "page": 396
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "367",
+   "page": 396
+  },
+  {
+   "plate": "370",
+   "page": 399
+  },
+  {
+   "plate": "381",
+   "page": 410
+  },
+  {
+   "plate": "388",
+   "page": 417
+  },
+  {
+   "plate": "396",
+   "page": 425
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right testis"
+    ],
+    "L": [
+     "left testis"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ]
+}

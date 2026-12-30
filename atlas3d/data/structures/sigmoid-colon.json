@@ -1,0 +1,364 @@
+{
+ "id": "sigmoid-colon",
+ "ta2": 2987,
+ "synonyms": [
+  "Côlon pelvien"
+ ],
+ "description": [
+  {
+   "text": "Segment mobile entre côlon descendant et rectum, porté par le mésocôlon sigmoïde.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "276",
+     "page": 300
+    }
+   ],
+   "targets": [
+    "sigmoid-mesocolon"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur au coloscanner",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17885044",
+     "doi": "10.2214/AJR.07.2048",
+     "read": "abstract"
+    }
+   ],
+   "value": 487,
+   "population": "100 patients avec coloscopie complète"
+  },
+  {
+   "label": "Longueur entre le détroit supérieur et le rectum",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26435933",
+     "doi": "10.7860/JCDR/2015/13850.6364",
+     "read": "abstract"
+    }
+   ],
+   "value": 152,
+   "sd": 44,
+   "population": "31 cadavres, Inde du Sud"
+  },
+  {
+   "label": "Longueur mesurée depuis la racine du mésocôlon",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26435933",
+     "doi": "10.7860/JCDR/2015/13850.6364",
+     "read": "abstract"
+    }
+   ],
+   "value": 192,
+   "sd": 60,
+   "population": "31 cadavres, Inde du Sud"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "uterus",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "ureter",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     }
+    ],
+    "note": "derrière le mésocôlon, au récessus intersigmoïde"
+   },
+   {
+    "target": "common-iliac-artery",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     }
+    ]
+   },
+   {
+    "target": "sigmoid-mesocolon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "rectum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "276",
+      "page": 300
+     }
+    ]
+   },
+   {
+    "target": "rectouterine-pouch",
+    "sex": "female",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Fait suite au côlon descendant.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    }
+   ],
+   "targets": [
+    "descending-colon"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Boucle mobile vers le bassin.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "276",
+     "page": 300
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Jonction rectosigmoïdienne, où les ténias s'étalent et se réunissent.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "276",
+     "page": 300
+    }
+   ],
+   "targets": [
+    "rectum"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Jonction légendée à 15–17 cm de la marge anale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artères sigmoïdes, branches de la mésentérique inférieure, dans le mésocôlon.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ],
+   "targets": [
+    "sigmoid-arteries",
+    "inferior-mesenteric-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines sigmoïdes, vers la mésentérique inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ],
+   "targets": [
+    "inferior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds sigmoïdiens, puis mésentériques inférieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "targets": [
+    "inferior-mesenteric-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus mésentérique inférieur et nerfs venus des plexus hypogastriques inférieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "302",
+     "page": 326
+    }
+   ],
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Forme classique",
+   "frequency": "47,6 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26435933",
+     "doi": "10.7860/JCDR/2015/13850.6364",
+     "read": "abstract"
+    }
+   ],
+   "population": "31 cadavres, Inde du Sud"
+  },
+  {
+   "name": "Sigmoïde long, étroit et sus-pelvien, prédominant chez les sujets africains",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21480385",
+     "doi": "10.1002/ca.21100",
+     "read": "abstract"
+    }
+   ],
+   "population": "590 cadavres, Durban"
+  }
+ ],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "263",
+   "page": 287
+  },
+  {
+   "plate": "276",
+   "page": 300
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "296",
+   "page": 320
+  },
+  {
+   "plate": "302",
+   "page": 326
+  },
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "373",
+   "page": 402
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "SBU_F_Intestine_Large/VH_F_sigmoid_colon"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Pas de maillage masculin fiable : bp3d n'a pas de concept sigmoïde ; l'objet « Sigmoid colon » de Z-Anatomy a la même forme et la même étendue que le rectum de bp3d (erreur de nom probable). Le sigmoïde semble inclus dans « descending colon ».",
+  "Longueurs très différentes selon la méthode : 487 mm au coloscanner, 152 à 192 mm sur cadavre. Le sigmoïde est plus long chez la femme (PMID 19124562) ou chez l'homme (PMID 26435933) selon la série ; pas de différence dans une troisième (PMID 21480385). Non tranché."
+ ]
+}

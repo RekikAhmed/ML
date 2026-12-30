@@ -1,0 +1,230 @@
+{
+ "id": "internal-iliac-nodes",
+ "ta2": 5334,
+ "synonyms": [
+  "Nœuds iliaques internes",
+  "Nœuds hypogastriques"
+ ],
+ "description": [
+  {
+   "text": "Nœuds disposés le long des vaisseaux iliaques internes et de leurs branches.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    },
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    },
+    {
+     "type": "atlas",
+     "plate": "386",
+     "page": 415
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "common-iliac-nodes",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "259",
+      "page": 283
+     },
+     {
+      "type": "atlas",
+      "plate": "386",
+      "page": 415
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Superior gluteal nodes.r",
+     "Inferior gluteal nodes.r"
+    ],
+    "L": [
+     "Superior gluteal nodes.l",
+     "Inferior gluteal nodes.l"
+    ]
+   },
+   "note": "Représentation partielle : seuls les sous-groupes glutéaux existent, pas les nœuds du tronc iliaque interne."
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Petit axe médian d'un nœud pelvien normal (au plus)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7824709",
+     "read": "abstract",
+     "doi": "10.1148/radiology.194.2.7824709"
+    }
+   ],
+   "value": 5,
+   "population": "40 hommes, scanner après lymphographie",
+   "sex": "male"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Voie principale de la prostate, le long des vaisseaux vésicaux inférieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "prostate",
+    "inferior-vesical-artery"
+   ],
+   "sex": "male"
+  },
+  {
+   "text": "Reçoivent, par les vaisseaux pudendaux internes, la lymphe du bas de la prostate et de l'urètre membranacé.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "prostate",
+    "internal-pudendal-artery"
+   ],
+   "sex": "male"
+  },
+  {
+   "text": "Reçoivent des lymphatiques de la base et du trigone de la vessie.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder",
+    "bladder-trigone"
+   ]
+  },
+  {
+   "text": "Un curage étendu doit inclure les territoires médial et latéral aux vaisseaux iliaques internes.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17709171",
+     "read": "abstract",
+     "doi": "10.1016/j.eururo.2007.07.035"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "prostate"
+   ],
+   "sex": "male"
+  },
+  {
+   "text": "Atteints dans 6,5 % des côtés droits et aucun côté gauche dans une série de 31 cystectomies.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21607828",
+     "read": "abstract",
+     "doi": "10.1007/s10147-011-0257-8"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "urinary-bladder"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Lymphocèle symptomatique après curage pelvien et prostatectomie : 2 à 10 % des cas ; l'étendue du curage augmente les complications.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37541915",
+     "read": "abstract",
+     "doi": "10.1016/j.euf.2023.07.007"
+    },
+    {
+     "type": "article",
+     "pmid": "33745687",
+     "read": "abstract",
+     "doi": "10.1016/j.euo.2021.02.001"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male"
+  }
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "nerve",
+  "variants"
+ ],
+ "plates": [
+  {
+   "plate": "259",
+   "page": 283
+  },
+  {
+   "plate": "318",
+   "page": 343
+  },
+  {
+   "plate": "386",
+   "page": 415
+  },
+  {
+   "plate": "388",
+   "page": 417
+  }
+ ],
+ "notes": [
+  "Aucun maillage féminin disponible."
+ ]
+}

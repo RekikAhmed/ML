@@ -1,0 +1,155 @@
+{
+ "id": "glans-penis",
+ "ta2": 3668,
+ "synonyms": [
+  "gland",
+  "balanus"
+ ],
+ "description": [
+  {
+   "text": "Extrémité renflée du corps spongieux ; elle coiffe les bouts des corps caverneux et porte l'orifice de l'urètre.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "362",
+     "page": 391
+    },
+    {
+     "type": "atlas",
+     "plate": "365",
+     "page": 394
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "corpus-spongiosum",
+    "corpus-cavernosum",
+    "urethra-male"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Les vaisseaux du pénis vont aux nœuds inguinaux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "inguinal-nodes"
+   ]
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Nerf dorsal du pénis, branche du nerf pudendal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    },
+    {
+     "type": "atlas",
+     "plate": "396",
+     "page": 425
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "pudendal-nerve"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "corpus-cavernosum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "362",
+      "page": 391
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "corpus-spongiosum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "362",
+      "page": 391
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "362",
+   "page": 391
+  },
+  {
+   "plate": "365",
+   "page": 394
+  },
+  {
+   "plate": "388",
+   "page": 417
+  },
+  {
+   "plate": "390",
+   "page": 419
+  },
+  {
+   "plate": "396",
+   "page": 425
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "glans penis"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Direction : « postérieur » signifie proximal, vers la racine du pénis."
+ ]
+}

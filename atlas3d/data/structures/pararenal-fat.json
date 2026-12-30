@@ -1,0 +1,128 @@
+{
+ "id": "pararenal-fat",
+ "ta2": 3815,
+ "synonyms": [
+  "corps adipeux pararénal",
+  "graisse rétropéritonéale"
+ ],
+ "description": [
+  {
+   "text": "Graisse rétropéritonéale située en dehors du fascia rénal, surtout derrière son feuillet postérieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "renal-fascia-posterior"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [
+  {
+   "text": "Elle s'étend derrière le feuillet postérieur, devant la paroi musculaire lombaire et son fascia.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "renal-fascia-posterior",
+    "quadratus-lumborum",
+    "transversalis-fascia"
+   ]
+  }
+ ],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "renal-fascia-posterior",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "kidney",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "transversalis-fascia",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "quadratus-lumborum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "317",
+   "page": 342
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "origin",
+  "termination"
+ ],
+ "notes": [
+  "Aucun maillage retenu pour le modèle masculin ni pour le modèle féminin."
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "id": "corpus-cavernosum",
+ "ta2": 3678,
+ "synonyms": [
+  "corps caverneux du pénis"
+ ],
+ "description": [
+  {
+   "text": "Colonne érectile paire, dorsale, au-dessus du corps spongieux ; une artère profonde en occupe le centre.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "corpus-spongiosum"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Son pilier s'attache à la branche ischiopubienne, sous le muscle ischiocaverneux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    },
+    {
+     "type": "atlas",
+     "plate": "362",
+     "page": 391
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "hip-bone",
+    "ischiocavernosus"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Les deux corps se rejoignent et courent côte à côte sur le dos du pénis.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    },
+    {
+     "type": "atlas",
+     "plate": "362",
+     "page": 391
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Son extrémité est coiffée par le gland.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "362",
+     "page": 391
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "glans-penis"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère profonde du pénis, issue de la pudendale interne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "internal-pudendal-artery"
+   ]
+  }
+ ],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Les vaisseaux du pénis vont aux nœuds inguinaux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "inguinal-nodes"
+   ]
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Nerfs caverneux du pénis.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    },
+    {
+     "type": "atlas",
+     "plate": "396",
+     "page": 425
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "cavernous-nerves"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "corpus-spongiosum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     },
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "361",
+   "page": 390
+  },
+  {
+   "plate": "362",
+   "page": 391
+  },
+  {
+   "plate": "385",
+   "page": 414
+  },
+  {
+   "plate": "388",
+   "page": 417
+  },
+  {
+   "plate": "390",
+   "page": 419
+  },
+  {
+   "plate": "396",
+   "page": 425
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Direction : le pénis est décrit pendant ; « inférieur » désigne ici la face ventrale (urétrale).",
+  "Les maillages bp3d (FJ3132) et Z-Anatomy réunissent les deux corps en un seul objet : aucun n'est rattaché tant qu'il n'est pas coupé sur la ligne médiane.",
+  "Aucun maillage retenu pour le modèle masculin."
+ ]
+}

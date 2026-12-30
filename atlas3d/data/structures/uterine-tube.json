@@ -1,0 +1,184 @@
+{
+ "id": "uterine-tube",
+ "ta2": 3486,
+ "synonyms": [
+  "trompe de Fallope",
+  "salpinx"
+ ],
+ "description": [
+  {
+   "text": "Conduit pair logé au bord supérieur du ligament large.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "354",
+     "page": 383
+    },
+    {
+     "type": "atlas",
+     "plate": "355",
+     "page": 384
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "broad-ligament"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Il part de la corne de l'utérus, qu'il traverse par sa partie utérine.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "353",
+     "page": 382
+    },
+    {
+     "type": "atlas",
+     "plate": "355",
+     "page": 384
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterus"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il se compose ensuite d'un isthme, d'une ampoule puis d'un infundibulum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "355",
+     "page": 384
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "termination": [
+  {
+   "text": "L'infundibulum s'ouvre par des franges près de l'ovaire.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "355",
+     "page": 384
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ovary"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Branches tubaires des artères utérine et ovarique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "uterine-artery",
+    "ovarian-artery"
+   ]
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "broad-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "354",
+      "page": 383
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "uterus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "355",
+      "page": 384
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "353",
+   "page": 382
+  },
+  {
+   "plate": "354",
+   "page": 383
+  },
+  {
+   "plate": "355",
+   "page": 384
+  },
+  {
+   "plate": "384",
+   "page": 413
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Fallopian_Tube_R/VH_F_isthmus_of_fallopian_tube_R",
+     "VH_F_Fallopian_Tube_R/VH_F_ampulla_of_uterine_tube_R",
+     "VH_F_Fallopian_Tube_R/VH_F_uterine_tube_infundibulum_R",
+     "VH_F_Fallopian_Tube_R/VH_F_fibria_of_uterine_tube_R"
+    ],
+    "L": [
+     "VH_F_Fallopian_Tube_L/VH_F_isthmus_of_fallopian_tube_L",
+     "VH_F_Fallopian_Tube_L/VH_F_ampulla_of_uterine_tube_L",
+     "VH_F_Fallopian_Tube_L/VH_F_uterine_tube_infundibulum_L",
+     "VH_F_Fallopian_Tube_L/VH_F_fibria_of_uterine_tube_L"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Aucune longueur chiffrée trouvée avec résumé lisible."
+ ]
+}

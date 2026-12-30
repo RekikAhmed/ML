@@ -1,0 +1,153 @@
+{
+ "id": "rib-11",
+ "ta2": null,
+ "synonyms": [
+  "11e côte"
+ ],
+ "description": [
+  {
+   "text": "Côte flottante : extrémité antérieure libre, sans union au rebord costal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "241",
+     "page": 265
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Accès percutané au-dessus de la 11e côte : les 2 complications pleurales de la série y sont survenues (6 gestes) ; aucune au-dessus de la 12e (24 gestes).",
+   "targets": [
+    "kidney"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18095859",
+     "read": "abstract",
+     "doi": "10.1089/end.2007.0054"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Voie rétropéritonéale pour anévrisme aortique : voussure du flanc chez 6 patients sur 31 après incision dans le 11e espace intercostal, contre 1 sur 32 sans cette extension. Effectif faible, signification incertaine (voir note).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8024457",
+     "read": "abstract",
+     "doi": "10.1001/archsurg.1994.01420310085015"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "La voussure est rapportée à la lésion du 11e nerf intercostal.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8024457",
+     "read": "abstract",
+     "doi": "10.1001/archsurg.1994.01420310085015"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "rib-10",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "rib-12",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "vertebra-t11",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "241",
+   "page": 265
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right eleventh rib"
+    ],
+    "L": [
+     "left eleventh rib"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "TA2 ne donne que la côte en général : identifiant laissé vide.",
+  "PMID 8024457 : le résumé publie P = 0,53 pour 6/31 contre 1/32. Notre recalcul (test exact de Fisher bilatéral) donne P = 0,053 : coquille probable, à vérifier dans le texte intégral."
+ ]
+}

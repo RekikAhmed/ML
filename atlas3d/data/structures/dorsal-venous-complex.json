@@ -1,0 +1,238 @@
+{
+ "id": "dorsal-venous-complex",
+ "ta2": null,
+ "synonyms": [
+  "Plexus de Santorini",
+  "Complexe vasculaire dorsal"
+ ],
+ "description": [
+  {
+   "text": "Ensemble veineux formé par la veine dorsale profonde du pénis et le plexus qui la prolonge devant la prostate.",
+   "evidence": "image",
+   "targets": [
+    "prostate"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "La veine dorsale profonde est médiane, entre les deux artères dorsales du pénis.",
+   "evidence": "image",
+   "targets": [
+    "corpus-cavernosum",
+    "dorsal-artery-penis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Passe sous la symphyse, entre le ligament arqué du pubis et le ligament transverse du périnée.",
+   "evidence": "image",
+   "targets": [
+    "perineal-membrane"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "S'épanouit devant la prostate et la vessie, puis rejoint le plexus veineux vésical.",
+   "evidence": "image",
+   "targets": [
+    "vesical-venous-plexus",
+    "prostate"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Prostatectomie laparoscopique : sectionner et suturer le complexe avant la dissection prostatique réduisait la perte sanguine estimée (250 contre 350 mL).",
+   "evidence": "text",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33447562",
+     "doi": "10.21037/gs-20-813",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "text": "Une technique sans ligature ne changeait pas la perte sanguine (191 contre 185 mL) dans une série de 233 patients.",
+   "evidence": "text",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27380209",
+     "doi": "10.1007/s00345-016-1889-0",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Largeur (IRM, niveau du ligament puboprostatique)",
+   "value": 20,
+   "unit": "mm",
+   "population": "731 patients avant prostatectomie",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22441311",
+     "doi": "10.1007/s00345-012-0857-6",
+     "read": "abstract"
+    }
+   ],
+   "sd": 4
+  },
+  {
+   "label": "Hauteur (IRM, niveau du ligament puboprostatique)",
+   "value": 12,
+   "unit": "mm",
+   "population": "731 patients avant prostatectomie",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22441311",
+     "doi": "10.1007/s00345-012-0857-6",
+     "read": "abstract"
+    }
+   ],
+   "sd": 3
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "prostate",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "dorsal-artery-penis",
+    "evidence": "image",
+    "note": "partie pénienne",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     },
+     {
+      "type": "atlas",
+      "plate": "385",
+      "page": 414
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "deep dorsal vein of penis"
+    ]
+   },
+   "note": "Partie pénienne seulement (veine dorsale profonde) : le plexus rétropubien n'est pas modélisé."
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "361",
+   "page": 390
+  },
+  {
+   "plate": "383",
+   "page": 412
+  },
+  {
+   "plate": "385",
+   "page": 414
+  }
+ ],
+ "notes": [
+  "TA2 nomme la veine dorsale profonde du pénis (5044) et le plexus prostatique (5043), pas le complexe entier."
+ ]
+}

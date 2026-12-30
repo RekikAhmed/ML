@@ -1,0 +1,419 @@
+{
+ "id": "urinary-bladder",
+ "ta2": 3401,
+ "synonyms": [
+  "vésicule urinaire"
+ ],
+ "description": [
+  {
+   "text": "Réservoir musculaire du petit bassin, derrière la symphyse pubienne et l'espace rétropubien.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "atlas",
+     "plate": "348",
+     "page": 377
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "retropubic-space"
+   ]
+  },
+  {
+   "text": "Son sommet se prolonge par l'ouraque ; son fond porte le trigone, son col mène à l'urètre.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "atlas",
+     "plate": "350",
+     "page": 379
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "median-umbilical-ligament",
+    "bladder-trigone",
+    "urethra-male",
+    "urethra-female"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Artères vésicales supérieures et inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "superior-vesical-arteries",
+    "inferior-vesical-artery"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "Plexus veineux vésical, dans l'espace paravésical.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "350",
+     "page": 379
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "vesical-venous-plexus"
+   ]
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Vers les nœuds iliaques internes, externes et communs ; des nœuds vésicaux latéraux et prévésicaux servent de relais.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "internal-iliac-nodes",
+    "external-iliac-nodes",
+    "common-iliac-nodes"
+   ]
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus vésical : fibres sympathiques par les nerfs hypogastriques, parasympathiques par les nerfs splanchniques pelviens (S2 à S4).",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "397",
+     "page": 426
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "hypogastric-nerve",
+    "pelvic-splanchnic-nerves",
+    "inferior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Plaie vésicale dans 0,05 à 0,66 % des hystérectomies laparoscopiques selon le geste.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24462595",
+     "doi": "10.1016/j.jmig.2014.01.006",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female",
+   "targets": [
+    "uterus"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "retropubic-space",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     },
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "seminal-vesicle",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image",
+    "sex": "male"
+   },
+   {
+    "target": "rectoprostatic-fascia",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "376",
+      "page": 405
+     }
+    ],
+    "evidence": "image",
+    "sex": "male"
+   },
+   {
+    "target": "ductus-deferens",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "364",
+      "page": 393
+     }
+    ],
+    "evidence": "image",
+    "sex": "male"
+   },
+   {
+    "target": "uterine-cervix",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     },
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   },
+   {
+    "target": "vagina",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     },
+     {
+      "type": "atlas",
+      "plate": "380",
+      "page": 409
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   },
+   {
+    "target": "uterus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   }
+  ],
+  "superior": [
+   {
+    "target": "vesicouterine-pouch",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "prostate",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     },
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image",
+    "sex": "male"
+   },
+   {
+    "target": "urethra-female",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     },
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "levator-ani",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "obturator-internus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "vesical-venous-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "318",
+   "page": 343
+  },
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "348",
+   "page": 377
+  },
+  {
+   "plate": "350",
+   "page": 379
+  },
+  {
+   "plate": "364",
+   "page": 393
+  },
+  {
+   "plate": "376",
+   "page": 405
+  },
+  {
+   "plate": "380",
+   "page": 409
+  },
+  {
+   "plate": "382",
+   "page": 411
+  },
+  {
+   "plate": "383",
+   "page": 412
+  },
+  {
+   "plate": "397",
+   "page": 426
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "urinary bladder"
+    ]
+   },
+   "note": "Maillage grossier (226 faces)."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Urinary_Bladder/VH_F_fundus_of_urinary_bladder_base",
+     "VH_F_Urinary_Bladder/VH_F_fundus_of_urinary_bladder_dome",
+     "VH_F_Urinary_Bladder/VH_F_trigone_of_urinary_bladder",
+     "VH_F_Urinary_Bladder/VH_F_urinary_bladder_neck_smooth_muscle"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Volume et dimensions non renseignés : ils dépendent du remplissage et aucune valeur normale n'a été relevée."
+ ]
+}

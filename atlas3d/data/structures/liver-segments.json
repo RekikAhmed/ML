@@ -1,0 +1,142 @@
+{
+ "id": "liver-segments",
+ "ta2": null,
+ "synonyms": [
+  "Segments de Couinaud"
+ ],
+ "description": [
+  {
+   "text": "Découpage par les trois veines hépatiques et un plan passant par la bifurcation portale.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24388431",
+     "doi": "10.1016/j.diii.2013.11.004",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "hepatic-veins",
+    "portal-vein"
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Huit segments : I dorsal (caudé) ; II et III à gauche ; IV ; V et VIII paramédians droits ; VI et VII latéraux droits.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "3883884",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "liver"
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Le schéma à huit segments ne rend pas compte de toutes les ramifications portales observées en 3D",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39853656",
+     "doi": "10.1007/s13304-025-02064-w",
+     "read": "abstract"
+    }
+   ],
+   "population": "197 patients"
+  },
+  {
+   "name": "Branche portale ventrale du segment IV (P4b) naissant de la corne droite",
+   "frequency": "59,9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39853656",
+     "doi": "10.1007/s13304-025-02064-w",
+     "read": "abstract"
+    }
+   ],
+   "population": "197 patients"
+  }
+ ],
+ "surgicalRisks": [],
+ "plates": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "FJ2816",
+     "FJ2818",
+     "FJ2819",
+     "FJ2820",
+     "FJ2821",
+     "FJ2822",
+     "FJ2823",
+     "FJ2824"
+    ]
+   },
+   "note": "Ordre : I, II, III, IV, V, VI, VII, VIII. VII et VIII attribués par la position, pas par le nom source."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Liver/VH_F_caudate_lobe",
+     "VH_F_Liver/VH_F_left_superomedial_segment",
+     "VH_F_Liver/VH_F_left_anterolateral_segment",
+     "VH_F_Liver/VH_F_left_superomedial_segment1",
+     "VH_F_Liver/VH_F_left_inferomedial_segment",
+     "VH_F_Liver/VH_F_right_anteroinferior_segment",
+     "VH_F_Liver/VH_F_right_posteroinferior_segment",
+     "VH_F_Liver/VH_F_right_posterosuperior_segment",
+     "VH_F_Liver/VH_F_right_anterosuperior_segment"
+    ]
+   },
+   "note": "Noms sources douteux : « left_superomedial_segment » est placé comme le segment II. Numérotation à valider avant affichage."
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "relations",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "dimensions",
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "L'atlas ne décrit pas les segments de Couinaud (aucune occurrence).",
+  "TA2 n'a pas d'entrée unique ; chaque segment a la sienne (I 3073, II 3068, III 3069, IV 3071, V 3076, VI 3079, VII 3080, VIII 3077).",
+  "bp3d : « segment vii » (FJ2409) recouvre « segment vi » (écart médian 1 mm) ; « segment viii » réunit FJ2823, postérieur, et FJ2824, antérieur ; « segment ix » double FJ2823. Noms à ne pas reprendre tels quels."
+ ]
+}

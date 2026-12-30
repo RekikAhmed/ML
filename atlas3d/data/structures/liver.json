@@ -1,0 +1,466 @@
+{
+ "id": "liver",
+ "ta2": 3023,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Organe de l'hypochondre droit, étendu vers la gauche, appliqué au diaphragme.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    },
+    {
+     "type": "atlas",
+     "plate": "277",
+     "page": 301
+    }
+   ],
+   "targets": [
+    "diaphragm"
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Face viscérale : hile (veine porte, artère hépatique propre, conduits), fosse de la vésicule et empreintes des organes voisins.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "277",
+     "page": 301
+    }
+   ],
+   "targets": [
+    "portal-vein",
+    "proper-hepatic-artery",
+    "gallbladder"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "L'aire nue est au contact direct du diaphragme, sans péritoine.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "277",
+     "page": 301
+    },
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "targets": [
+    "diaphragm"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Volume au scanner",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "27316699",
+     "doi": "10.1007/s12664-016-0662-z",
+     "read": "abstract"
+    }
+   ],
+   "value": 1178,
+   "sd": 246.8,
+   "population": "59 donneurs vivants sains, Inde de l'Ouest"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "kidney",
+    "side": "R",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     },
+     {
+      "type": "atlas",
+      "plate": "327",
+      "page": 352
+     }
+    ],
+    "note": "empreinte rénale"
+   },
+   {
+    "target": "adrenal-gland",
+    "side": "R",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     }
+    ],
+    "note": "empreinte surrénalienne"
+   },
+   {
+    "target": "inferior-vena-cava",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     },
+     {
+      "type": "atlas",
+      "plate": "327",
+      "page": 352
+     }
+    ]
+   },
+   {
+    "target": "hepatorenal-recess",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     },
+     {
+      "type": "atlas",
+      "plate": "327",
+      "page": 352
+     }
+    ]
+   },
+   {
+    "target": "abdominal-oesophagus",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     },
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     }
+    ]
+   },
+   {
+    "target": "stomach",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     },
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     }
+    ],
+    "note": "empreinte gastrique"
+   }
+  ],
+  "superior": [
+   {
+    "target": "diaphragm",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   }
+  ],
+  "inferior": [
+   {
+    "target": "duodenum",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     }
+    ],
+    "note": "empreinte duodénale"
+   },
+   {
+    "target": "transverse-colon",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     }
+    ],
+    "note": "empreinte colique"
+   },
+   {
+    "target": "gallbladder",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     },
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     },
+     {
+      "type": "atlas",
+      "plate": "280",
+      "page": 304
+     }
+    ]
+   },
+   {
+    "target": "lesser-omentum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     },
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Artère hépatique propre, qui entre par le hile.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "277",
+     "page": 301
+    },
+    {
+     "type": "atlas",
+     "plate": "278",
+     "page": 302
+    }
+   ],
+   "targets": [
+    "proper-hepatic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Apport par la veine porte.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "277",
+     "page": 301
+    },
+    {
+     "type": "atlas",
+     "plate": "278",
+     "page": 302
+    }
+   ],
+   "targets": [
+    "portal-vein"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Drainage par les veines hépatiques dans la VCI.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "278",
+     "page": 302
+    },
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    }
+   ],
+   "targets": [
+    "hepatic-veins",
+    "inferior-vena-cava"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds hépatiques, le long des conduits biliaires et de l'artère hépatique propre, puis nœuds cœliaques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "294",
+     "page": 318
+    }
+   ],
+   "targets": [
+    "coeliac-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus hépatique, issu du plexus cœliaque.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "306",
+     "page": 331
+    }
+   ],
+   "targets": [
+    "coeliac-plexus"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Rameau hépatique du tronc vagal antérieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "306",
+     "page": 331
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Thrombus cave rétro-hépatique d'une tumeur rénale : l'exposition peut demander la ligature de veines hépatiques accessoires et la mobilisation du lobe droit, voire des deux lobes (22 patients, voie robotique ; 63,6 % transfusés).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29223604",
+     "doi": "10.1016/j.eururo.2017.11.017",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "inferior-vena-cava",
+    "hepatic-veins"
+   ],
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "261",
+   "page": 285
+  },
+  {
+   "plate": "267",
+   "page": 291
+  },
+  {
+   "plate": "277",
+   "page": 301
+  },
+  {
+   "plate": "278",
+   "page": 302
+  },
+  {
+   "plate": "280",
+   "page": 304
+  },
+  {
+   "plate": "289",
+   "page": 313
+  },
+  {
+   "plate": "294",
+   "page": 318
+  },
+  {
+   "plate": "306",
+   "page": 331
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "327",
+   "page": 352
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "liver"
+    ]
+   },
+   "note": "Agrège 60 éléments (segments, vaisseaux et voies internes). Le parenchyme seul : voir liver-segments."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Liver/VH_F_capsule_of_the_liver"
+    ]
+   },
+   "note": "Capsule, donc surface externe de l'organe."
+  }
+ ],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ]
+}

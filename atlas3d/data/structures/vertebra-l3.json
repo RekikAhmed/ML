@@ -1,0 +1,195 @@
+{
+ "id": "vertebra-l3",
+ "ta2": null,
+ "synonyms": [
+  "L3"
+ ],
+ "description": [
+  {
+   "text": "Vertèbre lombaire : corps en avant, pédicules, lames, processus transverses, articulaires et épineux ; s'y ajoutent les processus mamillaires et accessoires.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "152",
+     "page": 169
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Les corps sont séparés par les disques et reliés par les ligaments longitudinaux, antérieur devant les corps et postérieur derrière eux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "155",
+     "page": 172
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Abord transpsoas au disque L3-L4 : le nerf génito-fémoral émerge à ce niveau et traverse les zones moyennes.",
+   "targets": [
+    "genitofemoral-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38725353",
+     "read": "abstract",
+     "doi": "10.1002/ca.24177"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "inferior-vena-cava",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image",
+    "note": "à droite, coupe au disque L3-L4"
+   },
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image",
+    "note": "coupe au disque L3-L4"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "erector-spinae",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "vertebra-l2",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "vertebra-l4",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "152",
+   "page": 169
+  },
+  {
+   "plate": "155",
+   "page": 172
+  },
+  {
+   "plate": "241",
+   "page": 265
+  },
+  {
+   "plate": "330",
+   "page": 355
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "third lumbar vertebra"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Vertebrae/VH_F_lumbar_vertebra_3"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Le modèle féminin HuBMAP possède six vertèbres lombaires (L1 à L6) au-dessus du sacrum : numérotation à trancher (variante transitionnelle possible).",
+  "Pas d'entrée TA2 propre à cette vertèbre retenue.",
+  "Morphométrie lombaire détaillée publiée (PMID 1566168, 11956922) mais valeurs non accessibles dans les résumés : dimensions laissées vides."
+ ]
+}

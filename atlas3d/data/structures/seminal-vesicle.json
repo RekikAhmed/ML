@@ -1,0 +1,226 @@
+{
+ "id": "seminal-vesicle",
+ "ta2": 3631,
+ "synonyms": [
+  "glande séminale"
+ ],
+ "description": [
+  {
+   "text": "Glande paire située derrière la vessie, au-dessus de la prostate et devant le rectum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder",
+    "prostate",
+    "rectum"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "largeur (scanner, coupe axiale)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20235741",
+     "doi": "10.3109/02841851003652583",
+     "read": "abstract"
+    }
+   ],
+   "value": 15.3,
+   "sd": 2.9,
+   "sex": "male",
+   "population": "68 hommes témoins"
+  },
+  {
+   "label": "largeur (scanner, coupe coronale)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20235741",
+     "doi": "10.3109/02841851003652583",
+     "read": "abstract"
+    }
+   ],
+   "value": 16.8,
+   "sd": 4.3,
+   "sex": "male",
+   "population": "68 hommes témoins"
+  },
+  {
+   "label": "largeur (scanner, coupe sagittale)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20235741",
+     "doi": "10.3109/02841851003652583",
+     "read": "abstract"
+    }
+   ],
+   "value": 14.8,
+   "sd": 3.1,
+   "sex": "male",
+   "population": "68 hommes témoins"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [
+  {
+   "text": "Son conduit s'unit à celui du déférent à la base de la prostate et forme le conduit éjaculateur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ductus-deferens",
+    "ejaculatory-duct",
+    "prostate"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "urinary-bladder",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "rectoprostatic-fascia",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "rectum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "rectovesical-pouch",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "prostate",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     },
+     {
+      "type": "atlas",
+      "plate": "364",
+      "page": 393
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "ductus-deferens",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "364",
+      "page": 393
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "364",
+   "page": 393
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right seminal vesicle"
+    ],
+    "L": [
+     "left seminal vesicle"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "path",
+  "origin"
+ ]
+}

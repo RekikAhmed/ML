@@ -1,0 +1,251 @@
+{
+ "id": "urethra-male",
+ "ta2": 3442,
+ "synonyms": [
+  "urètre masculin"
+ ],
+ "description": [
+  {
+   "text": "Canal qui va du col vésical au bout du gland ; il compte des parties prostatique, membranacée et spongieuse.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "365",
+     "page": 394
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "urinary-bladder",
+    "glans-penis"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "longueur moyenne (sonde)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37968700",
+     "doi": "10.1186/s12894-023-01360-0",
+     "read": "abstract"
+    }
+   ],
+   "value": 213.2,
+   "sex": "male",
+   "population": "450 hommes adultes, Nigeria"
+  },
+  {
+   "label": "longueur, étendue (sonde)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37968700",
+     "doi": "10.1186/s12894-023-01360-0",
+     "read": "abstract"
+    }
+   ],
+   "min": 165.0,
+   "max": 280.0,
+   "sex": "male",
+   "population": "450 hommes adultes, Nigeria"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Il naît au col de la vessie.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "365",
+     "page": 394
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il traverse la prostate, où s'ouvrent les conduits éjaculateurs et prostatiques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    },
+    {
+     "type": "atlas",
+     "plate": "365",
+     "page": 394
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "prostate",
+    "ejaculatory-duct"
+   ]
+  },
+  {
+   "text": "Il passe ensuite dans le sphincter et la membrane périnéale, puis dans le corps spongieux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "363",
+     "page": 392
+    },
+    {
+     "type": "atlas",
+     "plate": "365",
+     "page": 394
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "external-urethral-sphincter",
+    "perineal-membrane",
+    "corpus-spongiosum"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il s'élargit dans la fosse naviculaire et s'ouvre au bout du gland.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "365",
+     "page": 394
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "glans-penis"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère urétrale, issue de la pudendale interne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "internal-pudendal-artery"
+   ]
+  }
+ ],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "La partie membranacée se draine le long des vaisseaux pudendaux internes, vers les nœuds iliaques internes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "388",
+     "page": 417
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "internal-pudendal-artery",
+    "internal-iliac-nodes"
+   ]
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Le nerf pudendal commande le sphincter urétral.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "397",
+     "page": 426
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "pudendal-nerve",
+    "external-urethral-sphincter"
+   ]
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "urinary-bladder",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "365",
+      "page": 394
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "363",
+   "page": 392
+  },
+  {
+   "plate": "364",
+   "page": 393
+  },
+  {
+   "plate": "365",
+   "page": 394
+  },
+  {
+   "plate": "385",
+   "page": 414
+  },
+  {
+   "plate": "388",
+   "page": 417
+  },
+  {
+   "plate": "397",
+   "page": 426
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "urethra"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "venous",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Longueur mesurée par sonde sur une seule population."
+ ]
+}

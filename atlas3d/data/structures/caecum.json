@@ -1,0 +1,249 @@
+{
+ "id": "caecum",
+ "ta2": 2970,
+ "synonyms": [
+  "Cæcum"
+ ],
+ "description": [
+  {
+   "text": "Segment initial du gros intestin, en bas à droite, sous l'abouchement de l'iléum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "273",
+     "page": 297
+    }
+   ],
+   "targets": [
+    "ileum"
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "L'orifice iléal a deux aspects : papillaire, le plus courant chez le vivant, ou labial, souvent observé après la mort.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "274",
+     "page": 298
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "ascending-colon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     },
+     {
+      "type": "atlas",
+      "plate": "273",
+      "page": 297
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "ileum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "273",
+      "page": 297
+     }
+    ]
+   },
+   {
+    "target": "external-iliac-artery",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "273",
+      "page": 297
+     }
+    ]
+   }
+  ],
+  "lateral": [
+   {
+    "target": "paracolic-gutter",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "273",
+      "page": 297
+     }
+    ]
+   }
+  ]
+ },
+ "origin": [
+  {
+   "text": "Cul-de-sac inférieur du côlon droit ; l'appendice s'ouvre sous l'orifice iléal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "274",
+     "page": 298
+    }
+   ],
+   "targets": [
+    "appendix"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Se poursuit par le côlon ascendant.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "273",
+     "page": 297
+    }
+   ],
+   "targets": [
+    "ascending-colon"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artères caecales antérieure et postérieure, issues de l'iléo-colique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "273",
+     "page": 297
+    }
+   ],
+   "targets": [
+    "ileocolic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines caecales, vers l'iléo-colique puis la mésentérique supérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds précaecaux et iléo-coliques, puis mésentériques supérieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus mésentérique supérieur, le long de l'artère iléo-colique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "302",
+     "page": 326
+    }
+   ],
+   "targets": [
+    "ileocolic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "263",
+   "page": 287
+  },
+  {
+   "plate": "273",
+   "page": 297
+  },
+  {
+   "plate": "274",
+   "page": 298
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "296",
+   "page": 320
+  },
+  {
+   "plate": "302",
+   "page": 326
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "SBU_F_Intestine_Large/VH_F_caecum"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "path",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Pas de maillage masculin fiable : dans bp3d, « cecum » désigne FJ2599, qui est aussi « wall of ileum » et occupe la place de l'iléum terminal. Le caecum paraît inclus dans « ascending colon » (z 868 à 1054).",
+  "Position sous-hépatique du caecum et de l'appendice : signalée seulement par des cas isolés."
+ ]
+}

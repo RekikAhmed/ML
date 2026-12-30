@@ -1,0 +1,139 @@
+{
+ "id": "superior-suprarenal-arteries",
+ "ta2": 4207,
+ "synonyms": [
+  "Artères capsulaires supérieures"
+ ],
+ "description": [
+  {
+   "text": "Groupe de petits rameaux pour la partie supérieure et médiale de la glande surrénale.",
+   "evidence": "image",
+   "targets": [
+    "adrenal-gland"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naissent en série de l'artère phrénique inférieure.",
+   "evidence": "label",
+   "targets": [
+    "inferior-phrenic-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "322",
+     "page": 347
+    }
+   ]
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Pénètrent le bord supéro-médial de la glande surrénale.",
+   "evidence": "image",
+   "targets": [
+    "adrenal-gland"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "inferior-phrenic-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ],
+  "lateral": [
+   {
+    "target": "adrenal-gland",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Des trois groupes d'artères surrénales, le supérieur est celui qui varie le moins",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35046145",
+     "doi": "10.5115/acb.21.211",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "path",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "322",
+   "page": 347
+  }
+ ],
+ "notes": [
+  "Aucun maillage masculin exploitable dans bp3d ni zanatomy.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

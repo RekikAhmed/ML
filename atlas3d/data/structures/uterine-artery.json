@@ -1,0 +1,246 @@
+{
+ "id": "uterine-artery",
+ "ta2": 4330,
+ "synonyms": [
+  "Artère utérine"
+ ],
+ "description": [
+  {
+   "text": "Artère principale de l'utérus.",
+   "evidence": "image",
+   "targets": [
+    "uterus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    },
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la division antérieure de l'artère iliaque interne.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Va vers le col dans le paramètre et croise l'uretère au-dessus et en avant.",
+   "evidence": "image",
+   "targets": [
+    "parametrium",
+    "ureter",
+    "uterine-cervix"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "352",
+     "page": 381
+    },
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Remonte sur le bord de l'utérus et donne des rameaux au fundus, à la trompe, à l'ovaire et au vagin.",
+   "evidence": "label",
+   "targets": [
+    "uterus",
+    "uterine-tube",
+    "ovary",
+    "vagina"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "L'uretère passe à environ 2 cm du col, mais à 0,5 cm dans 3,2 % des cas.",
+   "evidence": "text",
+   "targets": [
+    "ureter",
+    "uterine-cervix"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29908340",
+     "doi": "10.1016/j.jmig.2018.05.023",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "text": "Lésion urétérale dans 0,02 à 0,4 % des hystérectomies, surtout lors de la section de l'artère utérine.",
+   "evidence": "text",
+   "targets": [
+    "ureter"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29908340",
+     "doi": "10.1016/j.jmig.2018.05.023",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "ureter",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     },
+     {
+      "type": "atlas",
+      "plate": "352",
+      "page": 381
+     },
+     {
+      "type": "atlas",
+      "plate": "380",
+      "page": 409
+     }
+    ]
+   }
+  ],
+  "medial": [
+   {
+    "target": "uterine-cervix",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "384",
+      "page": 413
+     }
+    ]
+   },
+   {
+    "target": "uterus",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "384",
+      "page": 413
+     }
+    ]
+   }
+  ],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Première branche antérieure de l'artère iliaque interne",
+   "frequency": "80,9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32294549",
+     "doi": "10.1016/j.jmig.2019.07.031",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Blood_Vasculature/VH_F_right_uterine_artery"
+    ],
+    "L": [
+     "VH_F_Blood_Vasculature/VH_F_left_uterine_artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "352",
+   "page": 381
+  },
+  {
+   "plate": "380",
+   "page": 409
+  },
+  {
+   "plate": "382",
+   "page": 411
+  },
+  {
+   "plate": "384",
+   "page": 413
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "prostate-anterior-stroma",
+ "ta2": null,
+ "synonyms": [
+  "stroma fibromusculaire antérieur",
+  "tablier antérieur de la prostate"
+ ],
+ "description": [
+  {
+   "text": "Lame épaisse sans glande qui forme toute la face antérieure de la prostate et cache les trois régions glandulaires.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7279811",
+     "doi": "10.1002/pros.2990020105",
+     "read": "abstract"
+    },
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "prostate"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "retropubic-space",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "prostate-transition-zone",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "7279811",
+      "doi": "10.1002/pros.2990020105",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   },
+   {
+    "target": "prostate-central-zone",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "7279811",
+      "doi": "10.1002/pros.2990020105",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   },
+   {
+    "target": "prostate-peripheral-zone",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "7279811",
+      "doi": "10.1002/pros.2990020105",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   },
+   {
+    "target": "urethra-male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "364",
+      "page": 393
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "364",
+   "page": 393
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "hubmap_m",
+   "objects": {
+    "M": [
+     "VH_M_Prostate/VH_M_anterior_fibromuscular_stroma_L",
+     "VH_M_Prostate/VH_M_anterior_fibromuscular_stroma_R"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "dimensions"
+ ],
+ "notes": [
+  "TA2 3653 désigne le tissu fibromusculaire de toute la prostate, pas le stroma antérieur : non retenu."
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "id": "transversus-abdominis",
+ "ta2": 2375,
+ "synonyms": [
+  "Transverse de l'abdomen"
+ ],
+ "description": [
+  {
+   "text": "Muscle large le plus profond, le plus mince, doublé en dedans par le fascia transversalis.",
+   "targets": [
+    "transversalis-fascia"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "173",
+     "page": 190
+    },
+    {
+     "type": "atlas",
+     "plate": "245",
+     "page": 269
+    },
+    {
+     "type": "article",
+     "pmid": "31889321",
+     "read": "abstract",
+     "doi": "10.1002/ca.23548"
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "En arrière, aponévrose postérieure liée au fascia thoraco-lombaire ; en bas, crête iliaque.",
+   "targets": [
+    "thoracolumbar-fascia",
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "169",
+     "page": 186
+    },
+    {
+     "type": "atlas",
+     "plate": "173",
+     "page": 190
+    },
+    {
+     "type": "atlas",
+     "plate": "245",
+     "page": 269
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Fibres horizontales vers l'avant.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "245",
+     "page": 269
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Feuillet postérieur de la gaine au-dessus de la ligne arquée, antérieur au-dessous, puis ligne blanche.",
+   "targets": [
+    "rectus-sheath",
+    "arcuate-line",
+    "linea-alba"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "246",
+     "page": 270
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Réseau du plan du transverse : intercostales, subcostale et lombaires, anastomosées avec les épigastriques et la circonflexe iliaque profonde.",
+   "targets": [
+    "lumbar-arteries",
+    "deep-circumflex-iliac-artery",
+    "inferior-epigastric-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerfs thoraco-abdominaux, subcostal, ilio-hypogastrique et ilio-inguinal, cheminant entre oblique interne et transverse.",
+   "targets": [
+    "subcostal-nerve",
+    "iliohypogastric-nerve",
+    "ilioinguinal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "251",
+     "page": 275
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Nerfs intercostaux, subcostal et ilio-hypogastrique dans le plan entre oblique interne et transverse : leur section dénerve la paroi.",
+   "targets": [
+    "subcostal-nerve",
+    "iliohypogastric-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "251",
+     "page": 275
+    },
+    {
+     "type": "article",
+     "pmid": "22841228",
+     "read": "abstract",
+     "doi": "10.1016/j.transproceed.2012.04.017"
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "quadratus-lumborum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "transversalis-fascia",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     },
+     {
+      "type": "atlas",
+      "plate": "245",
+      "page": 269
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "rectus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "245",
+      "page": 269
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "internal-oblique",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "169",
+   "page": 186
+  },
+  {
+   "plate": "173",
+   "page": 190
+  },
+  {
+   "plate": "245",
+   "page": 269
+  },
+  {
+   "plate": "246",
+   "page": 270
+  },
+  {
+   "plate": "249",
+   "page": 273
+  },
+  {
+   "plate": "251",
+   "page": 275
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Transversus abdominis muscle.r"
+    ],
+    "L": [
+     "Transversus abdominis muscle.l"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à BodyParts3D : recalage nécessaire avant affichage."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "Absent de BodyParts3D."
+ ]
+}

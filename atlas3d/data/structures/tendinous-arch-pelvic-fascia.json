@@ -1,0 +1,279 @@
+{
+ "id": "tendinous-arch-pelvic-fascia",
+ "ta2": 2439,
+ "synonyms": [
+  "arcus tendineus fasciae pelvis",
+  "ligne blanche du pelvis"
+ ],
+ "description": [
+  {
+   "text": "Bande fibreuse, épaississement du fascia pelvien, posée sur le fascia supérieur du diaphragme pelvien.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    },
+    {
+     "type": "atlas",
+     "plate": "348",
+     "page": 377
+    },
+    {
+     "type": "article",
+     "pmid": "11451551",
+     "doi": "10.1016/s0301-2115(00)00527-3",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "endopelvic-fascia",
+    "levator-ani"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11451551",
+     "doi": "10.1016/s0301-2115(00)00527-3",
+     "read": "abstract"
+    }
+   ],
+   "value": 100.0,
+   "sex": "female",
+   "population": "2 bassins féminins fixés"
+  },
+  {
+   "label": "distance de l'attache antérieure à la symphyse",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12589667",
+     "doi": "10.1002/ca.10102",
+     "read": "abstract"
+    }
+   ],
+   "value": 4.0,
+   "sex": "female",
+   "population": "10 hémibassins féminins embaumés"
+  }
+ ],
+ "origin": [
+  {
+   "text": "En avant, elle s'attache à la face interne et basse du corps du pubis, à 4 mm environ de la symphyse.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12589667",
+     "doi": "10.1002/ca.10102",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female",
+   "targets": [
+    "hip-bone"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Elle va d'avant en arrière, en dedans de l'obturateur interne ; son tiers postérieur fusionne avec celui de l'arcade de l'élévateur de l'anus.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11451551",
+     "doi": "10.1016/s0301-2115(00)00527-3",
+     "read": "abstract"
+    },
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    }
+   ],
+   "evidence": "image",
+   "sex": "female",
+   "targets": [
+    "obturator-internus",
+    "levator-ani"
+   ]
+  },
+  {
+   "text": "Une lame fibreuse de 2 à 3 cm en part vers l'urètre.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12589667",
+     "doi": "10.1002/ca.10102",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female",
+   "targets": [
+    "urethra-female"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "En arrière, elle s'attache à la face médiale de l'épine ischiatique.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12589667",
+     "doi": "10.1002/ca.10102",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "11451551",
+     "doi": "10.1016/s0301-2115(00)00527-3",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female",
+   "targets": [
+    "hip-bone"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Arcade non retrouvée à la dissection",
+   "frequency": "4 cas sur 10 hémibassins",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "14746961",
+     "doi": "10.1016/j.ejogrb.2003.06.015",
+     "read": "abstract"
+    }
+   ],
+   "population": "5 cadavres féminins fixés"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Les vaisseaux pudendaux sont proches de l'extrémité postérieure (2 cm) : les points de suspension doivent rester en avant de ce tiers.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11451551",
+     "doi": "10.1016/s0301-2115(00)00527-3",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female",
+   "targets": [
+    "internal-pudendal-artery"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "urinary-bladder",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "345",
+      "page": 374
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   },
+   {
+    "target": "urethra-female",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "12589667",
+      "doi": "10.1002/ca.10102",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text",
+    "sex": "female"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "obturator-internus",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "11451551",
+      "doi": "10.1016/s0301-2115(00)00527-3",
+      "read": "abstract"
+     },
+     {
+      "type": "atlas",
+      "plate": "350",
+      "page": 379
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   },
+   {
+    "target": "levator-ani",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "345",
+      "page": 374
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "345",
+   "page": 374
+  },
+  {
+   "plate": "348",
+   "page": 377
+  },
+  {
+   "plate": "350",
+   "page": 379
+  }
+ ],
+ "meshes": [],
+ "undocumented": [],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "Contradiction : attaches constantes sur 10 hémibassins (PMID 12589667) ; arcade absente dans 4 cas sur 10 ailleurs (PMID 14746961).",
+  "Les dimensions et attaches chiffrées ne concernent que la femme.",
+  "Aucun maillage retenu pour le modèle masculin ni pour le modèle féminin."
+ ]
+}

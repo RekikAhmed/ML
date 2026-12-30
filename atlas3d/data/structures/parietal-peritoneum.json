@@ -1,0 +1,252 @@
+{
+ "id": "parietal-peritoneum",
+ "ta2": 3734,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Feuillet séreux qui tapisse la paroi abdominale, en dedans du fascia transversalis.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "255",
+     "page": 279
+    },
+    {
+     "type": "atlas",
+     "plate": "330",
+     "page": 355
+    }
+   ],
+   "targets": [
+    "transversalis-fascia"
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "En arrière, il passe devant les organes rétropéritonéaux et se prolonge par les mésos.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    }
+   ],
+   "targets": [
+    "retroperitoneal-space",
+    "mesentery"
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Dans le bassin, il descend sur la vessie puis remonte sur le rectum ou l'utérus.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "342",
+     "page": 371
+    },
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    }
+   ],
+   "targets": [
+    "urinary-bladder",
+    "rectum",
+    "uterus"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "transversalis-fascia",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "255",
+      "page": 279
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     },
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "note": "paroi antérieure"
+   },
+   {
+    "target": "median-umbilical-ligament",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "247",
+      "page": 271
+     },
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "retroperitoneal-space",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     }
+    ],
+    "note": "paroi postérieure"
+   },
+   {
+    "target": "kidney",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   },
+   {
+    "target": "ureter",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     }
+    ]
+   },
+   {
+    "target": "common-iliac-artery",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     }
+    ]
+   },
+   {
+    "target": "external-iliac-artery",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Péritoine diaphragmatique : nerf phrénique droit.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "306",
+     "page": 331
+    }
+   ],
+   "targets": [
+    "diaphragm"
+   ],
+   "evidence": "label",
+   "side": "R"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "247",
+   "page": 271
+  },
+  {
+   "plate": "255",
+   "page": 279
+  },
+  {
+   "plate": "266",
+   "page": 290
+  },
+  {
+   "plate": "306",
+   "page": 331
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "330",
+   "page": 355
+  },
+  {
+   "plate": "342",
+   "page": 371
+  },
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "348",
+   "page": 377
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Aucun maillage : l'objet « peritoneum » de bp3d ne contient que des mésos."
+ ]
+}

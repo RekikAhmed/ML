@@ -1,0 +1,168 @@
+{
+ "id": "obturator-nodes",
+ "ta2": 5333,
+ "synonyms": [
+  "Nœuds obturateurs"
+ ],
+ "description": [
+  {
+   "text": "Nœuds situés en dedans de la veine iliaque externe, contre la paroi latérale du bassin.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "386",
+     "page": 415
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "external-iliac-vein",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "386",
+      "page": 415
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Obturator nodes.r"
+    ],
+    "L": [
+     "Obturator nodes.l"
+    ]
+   }
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Petit axe médian d'un nœud pelvien normal (au plus)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7824709",
+     "read": "abstract",
+     "doi": "10.1148/radiology.194.2.7824709"
+    }
+   ],
+   "value": 5,
+   "population": "40 hommes, scanner après lymphographie",
+   "sex": "male"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Relais de la prostate, à inclure dans le curage pelvien.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17709171",
+     "read": "abstract",
+     "doi": "10.1016/j.eururo.2007.07.035"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "prostate"
+   ],
+   "sex": "male"
+  },
+  {
+   "text": "Atteints dans 13 % des côtés gauches et 10 % des côtés droits au cours des cystectomies pour cancer.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21607828",
+     "read": "abstract",
+     "doi": "10.1007/s10147-011-0257-8"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "urinary-bladder"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Lésion du nerf obturateur pendant le curage : 7 cas sur 342 (2 %).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36088200",
+     "read": "abstract",
+     "doi": "10.1016/j.purol.2022.07.138"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "obturator-nerve"
+   ],
+   "sex": "male"
+  },
+  {
+   "text": "Lymphocèle symptomatique après curage pelvien et prostatectomie : 2 à 10 % des cas ; l'étendue du curage augmente les complications.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37541915",
+     "read": "abstract",
+     "doi": "10.1016/j.euf.2023.07.007"
+    },
+    {
+     "type": "article",
+     "pmid": "33745687",
+     "read": "abstract",
+     "doi": "10.1016/j.euo.2021.02.001"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male"
+  }
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "nerve",
+  "variants"
+ ],
+ "plates": [
+  {
+   "plate": "386",
+   "page": 415
+  }
+ ],
+ "notes": [
+  "Aucun maillage féminin disponible."
+ ]
+}

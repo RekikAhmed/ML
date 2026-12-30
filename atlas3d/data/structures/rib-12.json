@@ -1,0 +1,279 @@
+{
+ "id": "rib-12",
+ "ta2": null,
+ "synonyms": [
+  "12e côte"
+ ],
+ "description": [
+  {
+   "text": "Dernière côte, flottante, à extrémité antérieure libre.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "241",
+     "page": 265
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Elle reçoit le ligament arqué latéral du diaphragme, tendu par-dessus le carré des lombes.",
+   "targets": [
+    "diaphragm",
+    "quadratus-lumborum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "189",
+     "page": 208
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Lombotomie extrapleurale : libérer les insertions du diaphragme le long de la 12e côte jusqu'à l'arcade lombo-costale.",
+   "targets": [
+    "diaphragm"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "2930910",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Le pneumothorax vient du décollement de la plèvre du diaphragme ou d'une dissection dans l'espace intercostal.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "2930910",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Le 12e nerf chemine 1,5 à 2 cm en dedans et au-dessous de la pointe ; inciser au-dessus de la ligne pointe de la 12e côte–ombilic limite sa lésion.",
+   "targets": [
+    "subcostal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22841228",
+     "read": "abstract",
+     "doi": "10.1016/j.transproceed.2012.04.017"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Accès percutané au-dessus de la 11e côte : les 2 complications pleurales de la série y sont survenues (6 gestes) ; aucune au-dessus de la 12e (24 gestes).",
+   "targets": [
+    "kidney"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18095859",
+     "read": "abstract",
+     "doi": "10.1089/end.2007.0054"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur (os et cartilage), étendue observée",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8091946",
+     "read": "abstract"
+    }
+   ],
+   "min": 30,
+   "max": 182,
+   "population": "Japon, 380 côtés"
+  },
+  {
+   "label": "Longueur du type « normal »",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8091946",
+     "read": "abstract"
+    }
+   ],
+   "min": 51,
+   "max": 134,
+   "population": "Japon, 380 côtés"
+  }
+ ],
+ "variants": [
+  {
+   "name": "12e côte absente",
+   "frequency": "9 côtés sur 380 (2 %)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8091946",
+     "read": "abstract"
+    }
+   ],
+   "population": "Japon, adultes"
+  },
+  {
+   "name": "Anomalies costales congénitales, la plus fréquente étant l'hypoplasie de la 12e côte",
+   "frequency": "18,57 % (toutes anomalies)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42646911",
+     "read": "abstract",
+     "doi": "10.3390/tomography12080109"
+    }
+   ],
+   "population": "Turquie, 517 adultes, TDM"
+  },
+  {
+   "name": "Côte courte associée à un plexus lombaire décalé vers le haut, côte longue à un décalage vers le bas",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32898660",
+     "read": "abstract",
+     "doi": "10.1016/j.aanat.2020.151592"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "rib-11",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "quadratus-lumborum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "170",
+      "page": 187
+     },
+     {
+      "type": "atlas",
+      "plate": "256",
+      "page": 280
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "subcostal-nerve",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "22841228",
+      "read": "abstract",
+      "doi": "10.1016/j.transproceed.2012.04.017"
+     }
+    ],
+    "evidence": "text",
+    "note": "sous la pointe et en dedans"
+   }
+  ],
+  "medial": [
+   {
+    "target": "vertebra-t12",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "241",
+      "page": 265
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "170",
+   "page": 187
+  },
+  {
+   "plate": "189",
+   "page": 208
+  },
+  {
+   "plate": "241",
+   "page": 265
+  },
+  {
+   "plate": "256",
+   "page": 280
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right twelfth rib"
+    ],
+    "L": [
+     "left twelfth rib"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "TA2 ne donne que la côte en général : identifiant laissé vide.",
+  "Compter les côtes avant l'abord : longueur très variable, absence possible."
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "id": "omental-bursa",
+ "ta2": 3703,
+ "synonyms": [
+  "Arrière-cavité des épiploons"
+ ],
+ "description": [
+  {
+   "text": "Recoin péritonéal derrière l'estomac et le petit omentum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "264",
+     "page": 288
+    },
+    {
+     "type": "atlas",
+     "plate": "265",
+     "page": 289
+    },
+    {
+     "type": "atlas",
+     "plate": "323",
+     "page": 348
+    }
+   ],
+   "targets": [
+    "stomach",
+    "lesser-omentum"
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Communique avec la grande cavité par le foramen omental, entre la veine porte en avant et la VCI en arrière.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "264",
+     "page": 288
+    },
+    {
+     "type": "atlas",
+     "plate": "265",
+     "page": 289
+    },
+    {
+     "type": "atlas",
+     "plate": "327",
+     "page": 352
+    }
+   ],
+   "targets": [
+    "portal-vein",
+    "inferior-vena-cava"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "stomach",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   },
+   {
+    "target": "lesser-omentum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "pancreas",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   },
+   {
+    "target": "adrenal-gland",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "327",
+      "page": 352
+     }
+    ]
+   },
+   {
+    "target": "kidney",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "327",
+      "page": 352
+     }
+    ]
+   },
+   {
+    "target": "abdominal-aorta",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "327",
+      "page": 352
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "liver",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     }
+    ],
+    "note": "lobe caudé"
+   },
+   {
+    "target": "diaphragm",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     }
+    ]
+   }
+  ],
+  "inferior": [
+   {
+    "target": "transverse-mesocolon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "spleen",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     },
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     }
+    ]
+   }
+  ]
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "264",
+   "page": 288
+  },
+  {
+   "plate": "265",
+   "page": 289
+  },
+  {
+   "plate": "266",
+   "page": 290
+  },
+  {
+   "plate": "323",
+   "page": 348
+  },
+  {
+   "plate": "327",
+   "page": 352
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "dimensions"
+ ],
+ "notes": [
+  "Aucun maillage : espace virtuel, à définir par ses parois."
+ ]
+}

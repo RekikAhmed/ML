@@ -1,0 +1,291 @@
+{
+ "id": "superficial-transverse-perineal",
+ "ta2": 2416,
+ "synonyms": [
+  "Transverse superficiel du périnée"
+ ],
+ "description": [
+  {
+   "text": "Faisceau étroit au bord postérieur de l'espace superficiel.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "357",
+     "page": 386
+    },
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Chez la femme, il est plus haut situé que chez l'homme en IRM.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11058634",
+     "read": "abstract",
+     "doi": "10.1148/radiology.217.2.r00nv13395"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Tubérosité ischiatique.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "357",
+     "page": 386
+    },
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Transversal, vers la ligne médiane.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "357",
+     "page": 386
+    },
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Corps périnéal.",
+   "targets": [
+    "perineal-body"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "357",
+     "page": 386
+    },
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Ses fibres y croisent celles du côté opposé.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16158980",
+     "read": "abstract",
+     "doi": "10.1111/j.1447-073x.2005.00109.x"
+    },
+    {
+     "type": "article",
+     "pmid": "17909903",
+     "read": "abstract",
+     "doi": "10.1007/s10350-007-9064-8"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère transverse du périnée, issue de la pudendale interne.",
+   "sex": "male",
+   "targets": [
+    "internal-pudendal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines périnéales vers la veine pudendale interne.",
+   "targets": [
+    "internal-pudendal-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Branches périnéales du nerf pudendal.",
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "391",
+     "page": 420
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Déchirure périnéale sévère : ce muscle, le sphincter externe et l'élévateur convergent entre vagin et anus et peuvent être lésés ensemble.",
+   "sex": "female",
+   "targets": [
+    "external-anal-sphincter",
+    "levator-ani"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38995424",
+     "read": "abstract",
+     "doi": "10.1007/s00192-024-05851-y"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "bulbospongiosus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "ischiocavernosus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "external-anal-sphincter",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "perineal-body",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "357",
+      "page": 386
+     },
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "hip-bone",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "357",
+      "page": 386
+     },
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "357",
+   "page": 386
+  },
+  {
+   "plate": "361",
+   "page": 390
+  },
+  {
+   "plate": "385",
+   "page": 414
+  },
+  {
+   "plate": "391",
+   "page": 420
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Aucun maillage masculin ni féminin disponible dans les sources."
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "id": "lumbosacral-trunk",
+ "ta2": 6504,
+ "synonyms": [
+  "Tronc lombo-sacral"
+ ],
+ "description": [
+  {
+   "text": "Cordon qui relie le plexus lombaire au plexus sacral.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    },
+    {
+     "type": "atlas",
+     "plate": "487",
+     "page": 522
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "sacrum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     },
+     {
+      "type": "atlas",
+      "plate": "487",
+      "page": 522
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "sacral-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     },
+     {
+      "type": "atlas",
+      "plate": "487",
+      "page": 522
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "superior-gluteal-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "487",
+      "page": 522
+     }
+    ],
+    "evidence": "label",
+    "note": "Passe entre le tronc et S1."
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "obturator-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     },
+     {
+      "type": "atlas",
+      "plate": "487",
+      "page": 522
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "487",
+      "page": 522
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "meshes": [],
+ "dimensions": [
+  {
+   "label": "Distance à l'articulation sacro-iliaque, au point le plus haut",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37856449",
+     "read": "abstract",
+     "doi": "10.1371/journal.pone.0292620"
+    }
+   ],
+   "value": 20.0,
+   "sd": 3.05,
+   "population": "60 patients, IRM"
+  },
+  {
+   "label": "Distance à l'articulation sacro-iliaque, au point le plus bas",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37856449",
+     "read": "abstract",
+     "doi": "10.1371/journal.pone.0292620"
+    }
+   ],
+   "value": 12.3,
+   "sd": 2.49,
+   "population": "60 patients, IRM"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Rameaux antérieurs de L4 (en partie) et de L5.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "486",
+     "page": 521
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "vertebra-l4",
+    "vertebra-l5"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend en dedans du psoas et du nerf obturateur, devant l'aile du sacrum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "487",
+     "page": 522
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "psoas-major",
+    "obturator-nerve",
+    "sacrum"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Rejoint S1 et le plexus sacral.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "487",
+     "page": 522
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "sacral-plexus"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Absence de contribution de L4",
+   "frequency": "un cas publié",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29308337",
+     "read": "abstract",
+     "doi": "10.7759/cureus.1809"
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Menacé lors de l'ostéosynthèse antérieure de l'articulation sacro-iliaque : la marge de sécurité diminue vers le bas.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "34642441",
+     "read": "abstract",
+     "doi": "10.1038/s41598-021-99851-3"
+    },
+    {
+     "type": "article",
+     "pmid": "37856449",
+     "read": "abstract",
+     "doi": "10.1371/journal.pone.0292620"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "sacrum"
+   ]
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "plates": [
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "390",
+   "page": 419
+  },
+  {
+   "plate": "485",
+   "page": 520
+  },
+  {
+   "plate": "486",
+   "page": 521
+  },
+  {
+   "plate": "487",
+   "page": 522
+  }
+ ],
+ "notes": [
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

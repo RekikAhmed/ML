@@ -1,0 +1,195 @@
+{
+ "id": "deep-inguinal-ring",
+ "ta2": 2390,
+ "synonyms": [
+  "Anneau inguinal profond"
+ ],
+ "description": [
+  {
+   "text": "Orifice du fascia transversalis ; point de départ du fascia spermatique interne.",
+   "targets": [
+    "transversalis-fascia"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "245",
+     "page": 269
+    },
+    {
+     "type": "atlas",
+     "plate": "253",
+     "page": 277
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Il est à environ 3 cm de profondeur.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35426468",
+     "read": "abstract",
+     "doi": "10.1002/ca.23886"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [
+  {
+   "text": "Les vaisseaux épigastriques inférieurs bordent l'anneau en dedans : ils sont exposés lors de sa dissection.",
+   "targets": [
+    "inferior-epigastric-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "247",
+     "page": 271
+    },
+    {
+     "type": "atlas",
+     "plate": "253",
+     "page": 277
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Diamètre",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29643962",
+     "read": "abstract",
+     "doi": "10.5114/wiitm.2018.72579"
+    }
+   ],
+   "value": 21,
+   "sex": "male",
+   "population": "45 hommes caucasiens"
+  },
+  {
+   "label": "Diamètre",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29643962",
+     "read": "abstract",
+     "doi": "10.5114/wiitm.2018.72579"
+    }
+   ],
+   "value": 22,
+   "sex": "male",
+   "population": "44 hommes d'Afrique centrale"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Élargissement à 15–70 mm en cas de hernie indirecte",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8997902",
+     "read": "abstract"
+    }
+   ],
+   "population": "78 patients"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "internal-oblique",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "254",
+      "page": 278
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "inguinal-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "253",
+      "page": 277
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "inferior-epigastric-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "247",
+      "page": 271
+     },
+     {
+      "type": "atlas",
+      "plate": "253",
+      "page": 277
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "245",
+   "page": 269
+  },
+  {
+   "plate": "247",
+   "page": 271
+  },
+  {
+   "plate": "253",
+   "page": 277
+  },
+  {
+   "plate": "254",
+   "page": 278
+  }
+ ],
+ "meshes": [],
+ "undocumented": [],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "Aucun maillage masculin ni féminin disponible dans les sources."
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "id": "internal-oblique",
+ "ta2": 2373,
+ "synonyms": [
+  "Petit oblique"
+ ],
+ "description": [
+  {
+   "text": "Muscle large intermédiaire, entre oblique externe et transverse ; il a la plus grande surface de section de la paroi.",
+   "targets": [
+    "external-oblique",
+    "transversus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "173",
+     "page": 190
+    },
+    {
+     "type": "article",
+     "pmid": "31889321",
+     "read": "abstract",
+     "doi": "10.1002/ca.23548"
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Il affleure au fond du triangle de Petit.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "168",
+     "page": 185
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Crête iliaque et région du ligament inguinal ; attache postérieure au fascia thoraco-lombaire.",
+   "targets": [
+    "hip-bone",
+    "inguinal-ligament",
+    "thoracolumbar-fascia"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "173",
+     "page": 190
+    },
+    {
+     "type": "atlas",
+     "plate": "244",
+     "page": 268
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Fibres montant en éventail ; les plus basses passent au-dessus du cordon et participent au crémaster.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "244",
+     "page": 268
+    },
+    {
+     "type": "atlas",
+     "plate": "254",
+     "page": 278
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Au-dessus de la ligne arquée, l'aponévrose se dédouble autour du droit ; au-dessous, elle passe entière en avant.",
+   "targets": [
+    "rectus-sheath",
+    "arcuate-line",
+    "linea-alba"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "246",
+     "page": 270
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Réseau du plan du transverse : intercostales, subcostale et lombaires, anastomosées avec les épigastriques et la circonflexe iliaque profonde.",
+   "targets": [
+    "lumbar-arteries",
+    "deep-circumflex-iliac-artery",
+    "inferior-epigastric-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerfs thoraco-abdominaux, subcostal, ilio-hypogastrique et ilio-inguinal, cheminant entre oblique interne et transverse.",
+   "targets": [
+    "subcostal-nerve",
+    "iliohypogastric-nerve",
+    "ilioinguinal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "251",
+     "page": 275
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Nerfs intercostaux, subcostal et ilio-hypogastrique dans le plan entre oblique interne et transverse : leur section dénerve la paroi.",
+   "targets": [
+    "subcostal-nerve",
+    "iliohypogastric-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "251",
+     "page": 275
+    },
+    {
+     "type": "article",
+     "pmid": "22841228",
+     "read": "abstract",
+     "doi": "10.1016/j.transproceed.2012.04.017"
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Point de perforation du muscle : nerf ilio-inguinal 3,3 cm en dedans et 3,3 cm au-dessous de l'épine iliaque ; ilio-hypogastrique 2,3 et 1,2 cm.",
+   "targets": [
+    "ilioinguinal-nerve",
+    "iliohypogastric-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19617174",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "spermatic-cord",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "254",
+      "page": 278
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "transversus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "rectus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "244",
+      "page": 268
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "external-oblique",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     },
+     {
+      "type": "atlas",
+      "plate": "244",
+      "page": 268
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "168",
+   "page": 185
+  },
+  {
+   "plate": "173",
+   "page": 190
+  },
+  {
+   "plate": "244",
+   "page": 268
+  },
+  {
+   "plate": "246",
+   "page": 270
+  },
+  {
+   "plate": "249",
+   "page": 273
+  },
+  {
+   "plate": "251",
+   "page": 275
+  },
+  {
+   "plate": "254",
+   "page": 278
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Internal abdominal oblique muscle.r"
+    ],
+    "L": [
+     "Internal abdominal oblique muscle.l"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à BodyParts3D : recalage nécessaire avant affichage."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "lymphatic",
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "Absent de BodyParts3D."
+ ]
+}

@@ -1,0 +1,529 @@
+{
+ "id": "psoas-major",
+ "ta2": 2595,
+ "synonyms": [
+  "Grand psoas"
+ ],
+ "description": [
+  {
+   "text": "Muscle fusiforme latéral aux corps lombaires, uni à l'iliaque pour former l'ilio-psoas.",
+   "targets": [
+    "iliacus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "256",
+     "page": 280
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Faces latérales des corps, disques et processus transverses de T12 à L4.",
+   "targets": [
+    "vertebra-t12",
+    "vertebra-l1",
+    "vertebra-l2",
+    "vertebra-l3",
+    "vertebra-l4"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "478",
+     "page": 513
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Il descend le long du détroit supérieur puis sous le ligament inguinal.",
+   "targets": [
+    "inguinal-ligament"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "253",
+     "page": 277
+    },
+    {
+     "type": "atlas",
+     "plate": "256",
+     "page": 280
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Petit trochanter, avec l'iliaque.",
+   "targets": [
+    "iliacus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "478",
+     "page": 513
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Rameaux musculaires du plexus lombaire.",
+   "targets": [
+    "lumbar-plexus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Vessie psoïque : le nerf génito-fémoral longe le site de suture en dedans (55,5 % des branches) ou en dehors (40,7 %) ; repérer aussi le nerf fémoral.",
+   "sex": "female",
+   "targets": [
+    "genitofemoral-nerve",
+    "femoral-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25019482",
+     "read": "abstract",
+     "doi": "10.1016/j.ajog.2014.07.008"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Neuropathie fémorale rapportée après vessie psoïque.",
+   "targets": [
+    "femoral-nerve"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23386020",
+     "read": "abstract",
+     "doi": "10.1590/s1679-45082012000300020"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Éviter les nerfs visibles et ne pas piquer à plus de 3 mm dans le muscle.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8851298",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Les nerfs sont plus denses dans la moitié postérieure du muscle, de L1 à L5.",
+   "targets": [
+    "lumbar-plexus"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38725353",
+     "read": "abstract",
+     "doi": "10.1002/ca.24177"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Largeur au site de fixation vésicale au psoas, médiane",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25019482",
+     "read": "abstract",
+     "doi": "10.1016/j.ajog.2014.07.008"
+    }
+   ],
+   "value": 21.5,
+   "sex": "female",
+   "population": "17 cadavres féminins"
+  },
+  {
+   "label": "Largeur au même site, étendue",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25019482",
+     "read": "abstract",
+     "doi": "10.1016/j.ajog.2014.07.008"
+    }
+   ],
+   "min": 10,
+   "max": 35,
+   "sex": "female",
+   "population": "17 cadavres féminins"
+  },
+  {
+   "label": "Épaisseur au même site, médiane",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25019482",
+     "read": "abstract",
+     "doi": "10.1016/j.ajog.2014.07.008"
+    }
+   ],
+   "value": 20.0,
+   "sex": "female",
+   "population": "17 cadavres féminins"
+  },
+  {
+   "label": "Épaisseur au même site, étendue",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25019482",
+     "read": "abstract",
+     "doi": "10.1016/j.ajog.2014.07.008"
+    }
+   ],
+   "min": 11.5,
+   "max": 32,
+   "sex": "female",
+   "population": "17 cadavres féminins"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Petit psoas présent",
+   "frequency": "65,6 % des hanches (32)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25227908",
+     "read": "abstract",
+     "doi": "10.1002/ca.22467"
+    }
+   ]
+  },
+  {
+   "name": "Petit psoas présent",
+   "frequency": "6 cadavres sur 10",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29888151",
+     "read": "abstract",
+     "doi": "10.7759/cureus.2447"
+    }
+   ],
+   "population": "Bulgarie"
+  },
+  {
+   "name": "Petit psoas présent",
+   "frequency": "6,67 % (2 cadavres sur 30)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42502531",
+     "read": "abstract",
+     "doi": "10.7759/cureus.111450"
+    }
+   ],
+   "population": "Inde de l'Ouest"
+  },
+  {
+   "name": "Tendon du petit psoas absent d'au moins un côté",
+   "frequency": "64,7 % (11 sur 17)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25019482",
+     "read": "abstract",
+     "doi": "10.1016/j.ajog.2014.07.008"
+    }
+   ],
+   "population": "Cadavres féminins"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "kidney",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image",
+    "note": "partie latérale"
+   },
+   {
+    "target": "ureter",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "genitofemoral-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "testicular-artery",
+    "sex": "male",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "lumbar-arteries",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "diaphragm",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "189",
+      "page": 208
+     }
+    ],
+    "evidence": "image",
+    "note": "arcade médiale"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "vertebra-l2",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "vertebra-l3",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "obturator-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "lumbar-sympathetic-trunk",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "external-iliac-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "quadratus-lumborum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "173",
+      "page": 190
+     },
+     {
+      "type": "atlas",
+      "plate": "256",
+      "page": 280
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "iliacus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "256",
+      "page": 280
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "femoral-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "lateral-femoral-cutaneous-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "173",
+   "page": 190
+  },
+  {
+   "plate": "189",
+   "page": 208
+  },
+  {
+   "plate": "253",
+   "page": 277
+  },
+  {
+   "plate": "256",
+   "page": 280
+  },
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "330",
+   "page": 355
+  },
+  {
+   "plate": "478",
+   "page": 513
+  },
+  {
+   "plate": "485",
+   "page": 520
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right psoas major"
+    ],
+    "L": [
+     "left psoas major"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "Fréquence du petit psoas très variable selon les populations (6,67 à 65,6 %)."
+ ]
+}

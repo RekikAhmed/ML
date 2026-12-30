@@ -1,0 +1,234 @@
+{
+ "id": "cavernous-nerves",
+ "ta2": 6725,
+ "synonyms": [
+  "Nerfs érecteurs caverneux",
+  "Nerfs caverneux grand et petits"
+ ],
+ "description": [
+  {
+   "text": "Nerfs autonomes du plexus prostatique destinés aux tissus érectiles du pénis.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    },
+    {
+     "type": "atlas",
+     "plate": "396",
+     "page": 425
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "inferior-hypogastric-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "390",
+      "page": 419
+     },
+     {
+      "type": "atlas",
+      "plate": "396",
+      "page": 425
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "prostate",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "390",
+      "page": 419
+     },
+     {
+      "type": "article",
+      "pmid": "12690518",
+      "read": "abstract",
+      "doi": "10.1007/s00276-002-0083-9"
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Plexus prostatique, prolongement du plexus hypogastrique inférieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    },
+    {
+     "type": "atlas",
+     "plate": "396",
+     "page": 425
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ]
+  },
+  {
+   "text": "Un nerf caverneux sort du bord antéro-inférieur du plexus hypogastrique inférieur.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12690518",
+     "read": "abstract",
+     "doi": "10.1007/s00276-002-0083-9"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Longe la face postérolatérale de la prostate, après un contact avec la vésicule séminale.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12690518",
+     "read": "abstract",
+     "doi": "10.1007/s00276-002-0083-9"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "prostate",
+    "seminal-vesicle"
+   ]
+  },
+  {
+   "text": "Les branches latérales traversent le diaphragme urogénital à 4 à 7 mm du sphincter strié.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8367921",
+     "read": "abstract",
+     "doi": "10.1016/0090-4295(93)90637-p"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "external-urethral-sphincter",
+    "perineal-membrane"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Corps caverneux du pénis.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    },
+    {
+     "type": "atlas",
+     "plate": "396",
+     "page": 425
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "corpus-cavernosum"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Communications avec le nerf dorsal du pénis",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8367921",
+     "read": "abstract",
+     "doi": "10.1016/0090-4295(93)90637-p"
+    }
+   ],
+   "population": "4 cadavres"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Exposés pendant la prostatectomie radicale, surtout au contact de la vésicule séminale.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12690518",
+     "read": "abstract",
+     "doi": "10.1007/s00276-002-0083-9"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "seminal-vesicle",
+    "prostate"
+   ]
+  },
+  {
+   "text": "Un greffon entre les segments proximal et distal est très difficile à placer avec précision.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15541130",
+     "read": "abstract",
+     "doi": "10.1111/j.1464-410X.2004.05106.x"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "plates": [
+  {
+   "plate": "390",
+   "page": 419
+  },
+  {
+   "plate": "396",
+   "page": 425
+  }
+ ],
+ "notes": [
+  "Parfois confondus avec la bandelette neurovasculaire, qui contient aussi d'autres fibres (PMID 17053519).",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

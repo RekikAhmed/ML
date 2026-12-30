@@ -1,0 +1,502 @@
+{
+ "id": "transverse-colon",
+ "ta2": 2984,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Segment mobile, suspendu au mésocôlon transverse et couvert par le grand omentum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "261",
+     "page": 285
+    },
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    }
+   ],
+   "targets": [
+    "transverse-mesocolon",
+    "greater-omentum"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "C'est le segment le plus mobile entre les deux positions du coloscanner : 4,6 cm chez l'homme, 4,1 cm chez la femme.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19124562",
+     "doi": "10.1259/bjr/91937173",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17885044",
+     "doi": "10.2214/AJR.07.2048",
+     "read": "abstract"
+    }
+   ],
+   "value": 492,
+   "population": "100 patients avec coloscopie complète, coloscanner"
+  },
+  {
+   "label": "Longueur colorectale totale",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19670134",
+     "doi": "10.1055/s-0029-1214899",
+     "read": "abstract"
+    }
+   ],
+   "value": 1895,
+   "sd": 263,
+   "population": "505 adultes asymptomatiques, coloscanner"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "greater-omentum",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "rectus-abdominis",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "note": "derrière la paroi antérieure"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "transverse-mesocolon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "276",
+      "page": 300
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   },
+   {
+    "target": "duodenum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     }
+    ],
+    "note": "croisement de la partie descendante"
+   },
+   {
+    "target": "pancreas",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "stomach",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     },
+     {
+      "type": "atlas",
+      "plate": "264",
+      "page": 288
+     }
+    ]
+   },
+   {
+    "target": "liver",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     },
+     {
+      "type": "atlas",
+      "plate": "328",
+      "page": 353
+     }
+    ],
+    "note": "empreinte colique"
+   },
+   {
+    "target": "gallbladder",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "280",
+      "page": 304
+     }
+    ]
+   },
+   {
+    "target": "spleen",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "282",
+      "page": 306
+     }
+    ],
+    "note": "face colique, angle gauche"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "jejunum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     },
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Angle colique droit, sous le foie.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "277",
+     "page": 301
+    },
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "targets": [
+    "ascending-colon",
+    "liver"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Traverse l'abdomen derrière la paroi antérieure, sous l'estomac.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "261",
+     "page": 285
+    },
+    {
+     "type": "atlas",
+     "plate": "330",
+     "page": 355
+    }
+   ],
+   "targets": [
+    "stomach"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Angle colique gauche, sous la rate.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    },
+    {
+     "type": "atlas",
+     "plate": "282",
+     "page": 306
+    }
+   ],
+   "targets": [
+    "descending-colon",
+    "spleen"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère colique moyenne, dans le mésocôlon transverse.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ],
+   "targets": [
+    "middle-colic-artery",
+    "transverse-mesocolon"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Près de l'angle gauche : artère colique gauche et arcade marginale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ],
+   "targets": [
+    "left-colic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veine colique moyenne, vers la mésentérique supérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds épicoliques, paracoliques et coliques moyens, puis mésentériques supérieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus mésentérique supérieur, le long de l'artère colique moyenne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "302",
+     "page": 326
+    }
+   ],
+   "targets": [
+    "middle-colic-artery"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Angle gauche : nerfs montant des plexus hypogastriques inférieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "302",
+     "page": 326
+    }
+   ],
+   "targets": [
+    "inferior-hypogastric-plexus"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Mobilisation de l'angle gauche en néphrectomie : c'est à ce temps ou en levant des adhérences que la rate a été blessée dans une série de 234 néphrectomies gauches (12 splénectomies, 5,13 %).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21701137",
+     "doi": "10.1159/000326761",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "spleen",
+    "kidney"
+   ],
+   "side": "L",
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "261",
+   "page": 285
+  },
+  {
+   "plate": "263",
+   "page": 287
+  },
+  {
+   "plate": "264",
+   "page": 288
+  },
+  {
+   "plate": "265",
+   "page": 289
+  },
+  {
+   "plate": "267",
+   "page": 291
+  },
+  {
+   "plate": "270",
+   "page": 294
+  },
+  {
+   "plate": "276",
+   "page": 300
+  },
+  {
+   "plate": "277",
+   "page": 301
+  },
+  {
+   "plate": "280",
+   "page": 304
+  },
+  {
+   "plate": "282",
+   "page": 306
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "296",
+   "page": 320
+  },
+  {
+   "plate": "302",
+   "page": 326
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "323",
+   "page": 348
+  },
+  {
+   "plate": "328",
+   "page": 353
+  },
+  {
+   "plate": "330",
+   "page": 355
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "transverse colon"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "SBU_F_Intestine_Large/VH_F_transverse_colon"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": []
+}

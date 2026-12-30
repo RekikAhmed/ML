@@ -1,0 +1,158 @@
+{
+ "id": "minor-calyces",
+ "ta2": 3389,
+ "synonyms": [
+  "petits calices"
+ ],
+ "description": [
+  {
+   "text": "Petites coupes qui coiffent les papilles rénales et recueillent l'urine.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "kidney"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Ils s'attachent autour des papilles des pyramides.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Ils s'ouvrent dans les calices majeurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "major-calyces"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "major-calyces",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "311",
+   "page": 336
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "hubmap_m",
+   "objects": {
+    "R": [
+     "VH_M_Ureter_R/VH_M_minor_calyx_R_a",
+     "VH_M_Ureter_R/VH_M_minor_calyx_R_b",
+     "VH_M_Ureter_R/VH_M_minor_calyx_R_c",
+     "VH_M_Ureter_R/VH_M_minor_calyx_R_d",
+     "VH_M_Ureter_R/VH_M_minor_calyx_R_e",
+     "VH_M_Ureter_R/VH_M_minor_calyx_R_f",
+     "VH_M_Ureter_R/VH_M_minor_calyx_R_g",
+     "VH_M_Ureter_R/VH_M_minor_calyx_R_h",
+     "VH_M_Ureter_R/VH_M_minor_calyx_R_i"
+    ],
+    "L": [
+     "VH_M_Ureter_L/VH_M_minor_calyx_L_a",
+     "VH_M_Ureter_L/VH_M_minor_calyx_L_b",
+     "VH_M_Ureter_L/VH_M_minor_calyx_L_c",
+     "VH_M_Ureter_L/VH_M_minor_calyx_L_d",
+     "VH_M_Ureter_L/VH_M_minor_calyx_L_e",
+     "VH_M_Ureter_L/VH_M_minor_calyx_L_f",
+     "VH_M_Ureter_L/VH_M_minor_calyx_L_g",
+     "VH_M_Ureter_L/VH_M_minor_calyx_L_h",
+     "VH_M_Ureter_L/VH_M_minor_calyx_L_i"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Ureter_R/VH_F_minor_calyx_R_a",
+     "VH_F_Ureter_R/VH_F_minor_calyx_R_b",
+     "VH_F_Ureter_R/VH_F_minor_calyx_R_c",
+     "VH_F_Ureter_R/VH_F_minor_calyx_R_d",
+     "VH_F_Ureter_R/VH_F_minor_calyx_R_e",
+     "VH_F_Ureter_R/VH_F_minor_calyx_R_f",
+     "VH_F_Ureter_R/VH_F_minor_calyx_R_g",
+     "VH_F_Ureter_R/VH_F_minor_calyx_R_h",
+     "VH_F_Ureter_R/VH_F_minor_calyx_R_i",
+     "VH_F_Ureter_R/VH_F_minor_calyx_R_j"
+    ],
+    "L": [
+     "VH_F_Ureter_L/VH_F_minor_calyx_L_a",
+     "VH_F_Ureter_L/VH_F_minor_calyx_L_b",
+     "VH_F_Ureter_L/VH_F_minor_calyx_L_c",
+     "VH_F_Ureter_L/VH_F_minor_calyx_L_d",
+     "VH_F_Ureter_L/VH_F_minor_calyx_L_e",
+     "VH_F_Ureter_L/VH_F_minor_calyx_L_f",
+     "VH_F_Ureter_L/VH_F_minor_calyx_L_g",
+     "VH_F_Ureter_L/VH_F_minor_calyx_L_h",
+     "VH_F_Ureter_L/VH_F_minor_calyx_L_i",
+     "VH_F_Ureter_L/VH_F_minor_calyx_L_j"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "path"
+ ]
+}

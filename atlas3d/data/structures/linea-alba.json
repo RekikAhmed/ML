@@ -1,0 +1,237 @@
+{
+ "id": "linea-alba",
+ "ta2": 2377,
+ "synonyms": [
+  "Ligne blanche"
+ ],
+ "description": [
+  {
+   "text": "Raphé médian où s'unissent les aponévroses des trois muscles larges.",
+   "targets": [
+    "external-oblique",
+    "internal-oblique",
+    "transversus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "246",
+     "page": 270
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Processus xiphoïde.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "244",
+     "page": 268
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Elle descend sur la ligne médiane, par l'ombilic.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "244",
+     "page": 268
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Symphyse pubienne.",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "244",
+     "page": 268
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [
+  {
+   "label": "Largeur au xiphoïde",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19637295",
+     "read": "abstract",
+     "doi": "10.1002/ca.20836"
+    }
+   ],
+   "value": 7,
+   "sd": 5,
+   "sex": "female",
+   "population": "150 nullipares"
+  },
+  {
+   "label": "Largeur 3 cm au-dessus de l'ombilic",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19637295",
+     "read": "abstract",
+     "doi": "10.1002/ca.20836"
+    }
+   ],
+   "value": 13,
+   "sd": 7,
+   "sex": "female",
+   "population": "150 nullipares"
+  },
+  {
+   "label": "Largeur 2 cm au-dessous de l'ombilic",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19637295",
+     "read": "abstract",
+     "doi": "10.1002/ca.20836"
+    }
+   ],
+   "value": 8,
+   "sd": 6,
+   "sex": "female",
+   "population": "150 nullipares"
+  },
+  {
+   "label": "Largeur (TDM)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "31889321",
+     "read": "abstract",
+     "doi": "10.1002/ca.23548"
+    }
+   ],
+   "value": 20.3,
+   "sd": 12.0,
+   "population": "120 adultes"
+  }
+ ],
+ "variants": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "transversalis-fascia",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "median-umbilical-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "246",
+      "page": 270
+     }
+    ],
+    "evidence": "label",
+    "note": "sous l'ombilic"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "rectus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "244",
+      "page": 268
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "pyramidalis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "244",
+      "page": 268
+     }
+    ],
+    "evidence": "image",
+    "note": "partie basse"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "244",
+   "page": 268
+  },
+  {
+   "plate": "246",
+   "page": 270
+  },
+  {
+   "plate": "330",
+   "page": 355
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "linea alba"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "Seuils de largeur normale chez la nullipare (90e percentile) : 15, 22 et 16 mm aux trois niveaux (PMID 19637295)."
+ ]
+}

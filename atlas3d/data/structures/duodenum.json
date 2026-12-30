@@ -1,0 +1,530 @@
+{
+ "id": "duodenum",
+ "ta2": 2944,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Cadre en quatre parties (supérieure, descendante, horizontale, ascendante) autour de la tête du pancréas.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "270",
+     "page": 294
+    }
+   ],
+   "targets": [
+    "pancreas"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "La partie descendante reçoit la papille majeure ; la papille mineure est au-dessus.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    }
+   ],
+   "targets": [
+    "common-bile-duct",
+    "pancreatic-duct"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Distance pylore – papille majeure",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15695944",
+     "read": "abstract"
+    }
+   ],
+   "value": 97.6,
+   "sd": 8.8,
+   "population": "Cadavres, Bangladesh"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "superior-mesenteric-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "262",
+      "page": 286
+     },
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ],
+    "note": "partie horizontale"
+   },
+   {
+    "target": "superior-mesenteric-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     }
+    ],
+    "note": "partie horizontale"
+   },
+   {
+    "target": "transverse-mesocolon",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     }
+    ],
+    "note": "croise la partie descendante"
+   },
+   {
+    "target": "mesentery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     }
+    ],
+    "note": "racine"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "kidney",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "note": "partie descendante devant le hile et la partie médiale du rein droit"
+   },
+   {
+    "target": "inferior-vena-cava",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ],
+    "note": "partie horizontale"
+   },
+   {
+    "target": "abdominal-aorta",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "262",
+      "page": 286
+     },
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     },
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     }
+    ],
+    "note": "partie horizontale"
+   },
+   {
+    "target": "common-bile-duct",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "280",
+      "page": 304
+     }
+    ],
+    "note": "derrière la partie supérieure"
+   },
+   {
+    "target": "psoas-major",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "gallbladder",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     }
+    ],
+    "note": "au-dessus de la partie supérieure"
+   },
+   {
+    "target": "liver",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     }
+    ],
+    "note": "empreinte duodénale"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "inferior-mesenteric-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     }
+    ],
+    "note": "naît sous la partie horizontale"
+   }
+  ],
+  "medial": [
+   {
+    "target": "pancreas",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "270",
+      "page": 294
+     },
+     {
+      "type": "atlas",
+      "plate": "280",
+      "page": 304
+     },
+     {
+      "type": "atlas",
+      "plate": "281",
+      "page": 305
+     }
+    ],
+    "note": "tête, en dedans de la partie descendante"
+   }
+  ],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Pylore.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    },
+    {
+     "type": "atlas",
+     "plate": "270",
+     "page": 294
+    }
+   ],
+   "targets": [
+    "stomach"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Partie descendante à droite de la tête du pancréas, puis passage horizontal devant la VCI et l'aorte, sous l'artère mésentérique supérieure, puis remontée à gauche de l'aorte.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "262",
+     "page": 286
+    },
+    {
+     "type": "atlas",
+     "plate": "270",
+     "page": 294
+    }
+   ],
+   "targets": [
+    "pancreas",
+    "inferior-vena-cava",
+    "abdominal-aorta",
+    "superior-mesenteric-artery"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Angle duodéno-jéjunal, fixé par le muscle suspenseur venu du pilier droit du diaphragme.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "262",
+     "page": 286
+    }
+   ],
+   "targets": [
+    "jejunum",
+    "diaphragm"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artères pancréatico-duodénales supérieures, issues de la gastroduodénale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "286",
+     "page": 310
+    }
+   ],
+   "targets": [
+    "gastroduodenal-artery"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Artères pancréatico-duodénales inférieures, issues de la mésentérique supérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "286",
+     "page": 310
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines pancréatico-duodénales vers la veine mésentérique supérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds pancréatico-duodénaux et pyloriques, vers les nœuds cœliaques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "294",
+     "page": 318
+    }
+   ],
+   "targets": [
+    "coeliac-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus cœliaque et troncs vagaux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "298",
+     "page": 322
+    },
+    {
+     "type": "atlas",
+     "plate": "299",
+     "page": 323
+    }
+   ],
+   "targets": [
+    "coeliac-plexus"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Plaie du duodénum lors de la néphrectomie laparoscopique : 1 cas sur 121 et 1 cas sur 25 dans deux séries.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16218528",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "9258067",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney"
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Risque à anticiper à droite si la tumeur est polaire supérieure, avec hématome ou adhérences ; la perforation peut se révéler après l'opération (cas rapporté).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42003969",
+     "doi": "10.3389/fonc.2026.1792626",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney"
+   ],
+   "side": "R",
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "262",
+   "page": 286
+  },
+  {
+   "plate": "267",
+   "page": 291
+  },
+  {
+   "plate": "270",
+   "page": 294
+  },
+  {
+   "plate": "277",
+   "page": 301
+  },
+  {
+   "plate": "280",
+   "page": 304
+  },
+  {
+   "plate": "281",
+   "page": 305
+  },
+  {
+   "plate": "286",
+   "page": 310
+  },
+  {
+   "plate": "289",
+   "page": 313
+  },
+  {
+   "plate": "294",
+   "page": 318
+  },
+  {
+   "plate": "298",
+   "page": 322
+  },
+  {
+   "plate": "299",
+   "page": 323
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "323",
+   "page": 348
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "duodenum"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Small_Intestine/VH_F_duodenum_superior",
+     "VH_F_Small_Intestine/VH_F_duodenum_descending",
+     "VH_F_Small_Intestine/VH_F_duodenum_horizontal",
+     "VH_F_Small_Intestine/VH_F_duodenum_ascending"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Contradiction interne de l'atlas : la 4e partie est légendée « horizontale » planche 262 et « ascendante » planche 270. Non tranché.",
+  "Le muscle suspenseur du duodénum (Treitz) n'est pas au registre."
+ ]
+}

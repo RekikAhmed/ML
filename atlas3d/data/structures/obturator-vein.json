@@ -1,0 +1,201 @@
+{
+ "id": "obturator-vein",
+ "ta2": 5027,
+ "synonyms": [
+  "Veine obturatrice"
+ ],
+ "description": [
+  {
+   "text": "Veine satellite de l'artère obturatrice.",
+   "evidence": "image",
+   "targets": [
+    "obturator-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Entre dans le pelvis par le canal obturateur.",
+   "evidence": "image",
+   "targets": [
+    "obturator-internus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Longe la paroi latérale du pelvis avec l'artère obturatrice.",
+   "evidence": "image",
+   "targets": [
+    "obturator-artery",
+    "obturator-internus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se jette dans la veine iliaque interne.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "L'anastomose veineuse derrière la branche supérieure du pubis peut saigner en chirurgie herniaire ou pelvienne.",
+   "evidence": "text",
+   "targets": [
+    "external-iliac-vein",
+    "retropubic-space"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29241998",
+     "doi": "10.1016/j.injury.2017.12.007",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "external-iliac-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "383",
+      "page": 412
+     }
+    ]
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "obturator-internus",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "383",
+      "page": 412
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Corona mortis veineuse",
+   "frequency": "41,7 % des hémipelvis",
+   "population": "méta-analyse",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29241998",
+     "doi": "10.1016/j.injury.2017.12.007",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right obturator vein"
+    ],
+    "L": [
+     "left obturator vein"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "379",
+   "page": 408
+  },
+  {
+   "plate": "383",
+   "page": 412
+  }
+ ],
+ "notes": [
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

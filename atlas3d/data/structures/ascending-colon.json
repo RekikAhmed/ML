@@ -1,0 +1,375 @@
+{
+ "id": "ascending-colon",
+ "ta2": 2982,
+ "synonyms": [
+  "Côlon droit"
+ ],
+ "description": [
+  {
+   "text": "Segment vertical droit, accolé à la paroi postérieure : aire dépourvue de péritoine derrière lui.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    },
+    {
+     "type": "atlas",
+     "plate": "330",
+     "page": 355
+    }
+   ],
+   "targets": [
+    "retroperitoneal-space"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur colorectale totale",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19670134",
+     "doi": "10.1055/s-0029-1214899",
+     "read": "abstract"
+    }
+   ],
+   "value": 1895,
+   "sd": 263,
+   "population": "505 adultes asymptomatiques, coloscanner"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "quadratus-lumborum",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "psoas-major",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   },
+   {
+    "target": "retroperitoneal-space",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   }
+  ],
+  "superior": [
+   {
+    "target": "liver",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     }
+    ],
+    "note": "empreinte colique ; angle colique droit"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "caecum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     },
+     {
+      "type": "atlas",
+      "plate": "273",
+      "page": 297
+     }
+    ]
+   }
+  ],
+  "medial": [
+   {
+    "target": "ureter",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "266",
+      "page": 290
+     }
+    ]
+   }
+  ],
+  "lateral": [
+   {
+    "target": "paracolic-gutter",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "263",
+      "page": 287
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ]
+   }
+  ]
+ },
+ "origin": [
+  {
+   "text": "Au-dessus de l'abouchement iléal, à la suite du caecum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "273",
+     "page": 297
+    }
+   ],
+   "targets": [
+    "caecum"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Monte dans le flanc droit, en dehors de l'uretère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    }
+   ],
+   "targets": [
+    "ureter"
+   ],
+   "evidence": "image",
+   "side": "R"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Angle colique droit, devant ou en dehors du rein droit.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "targets": [
+    "transverse-colon",
+    "kidney"
+   ],
+   "evidence": "image",
+   "side": "R"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artères colique droite et iléo-colique, branches de la mésentérique supérieure ; arcade marginale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ],
+   "targets": [
+    "right-colic-artery",
+    "ileocolic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines colique droite et iléo-colique, vers la mésentérique supérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds épicoliques, paracoliques et coliques droits, puis mésentériques supérieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus mésentérique supérieur, le long des artères coliques droite, moyenne et iléo-colique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "302",
+     "page": 326
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Côlon rétrorénal au scanner : 6,9 % de 394 patients (4,6 % à gauche, 1,0 % à droite, 1,3 % des deux côtés) ; perforation 0,3 % lors de la chirurgie percutanée.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26005968",
+     "doi": "10.1590/S1677-5538.IBJU.2015.02.13",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney"
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Côlon postérolatéral ou rétrorénal : 15,7 % en décubitus dorsal, 24,5 % en décubitus ventral (102 patients). Risque accru après 68 ans, si IMC bas et graisse périrénale mince.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "34057536",
+     "doi": "10.1007/s00240-021-01272-4",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "kidney",
+    "perirenal-fat"
+   ],
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "263",
+   "page": 287
+  },
+  {
+   "plate": "266",
+   "page": 290
+  },
+  {
+   "plate": "273",
+   "page": 297
+  },
+  {
+   "plate": "277",
+   "page": 301
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "296",
+   "page": 320
+  },
+  {
+   "plate": "302",
+   "page": 326
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "330",
+   "page": 355
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "ascending colon"
+    ]
+   },
+   "note": "S'étend jusqu'à z 868 : inclut probablement le caecum."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "SBU_F_Intestine_Large/VH_F_ascending_colon",
+     "SBU_F_Intestine_Large/VH_F_hepatic_flexure_of_colon"
+    ]
+   },
+   "note": "Avec l'angle colique droit."
+  }
+ ],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Longueur segmentaire : non trouvée dans un résumé ; seule la longueur totale est donnée.",
+  "Le côlon ascendant est plus long chez l'homme dans une série de 20 patients (PMID 19124562), sans chiffre dans le résumé."
+ ]
+}

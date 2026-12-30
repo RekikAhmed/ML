@@ -1,0 +1,208 @@
+{
+ "id": "lateral-aortic-nodes",
+ "ta2": 5271,
+ "synonyms": [
+  "Nœuds latéro-aortiques",
+  "Nœuds para-aortiques gauches"
+ ],
+ "description": [
+  {
+   "text": "Nœuds lombaires alignés le long du bord gauche de l'aorte abdominale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    },
+    {
+     "type": "atlas",
+     "plate": "386",
+     "page": 415
+    },
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "318",
+      "page": 343
+     },
+     {
+      "type": "atlas",
+      "plate": "259",
+      "page": 283
+     },
+     {
+      "type": "atlas",
+      "plate": "386",
+      "page": 415
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Reçoivent les lymphatiques antérieurs du rein gauche.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16724507",
+     "read": "abstract"
+    },
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    }
+   ],
+   "evidence": "image",
+   "side": "L",
+   "targets": [
+    "kidney"
+   ]
+  },
+  {
+   "text": "Première zone de drainage des tumeurs du testicule gauche.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39977396",
+     "read": "abstract",
+     "doi": "10.1097/JU.0000000000004483"
+    }
+   ],
+   "evidence": "text",
+   "side": "L",
+   "targets": [
+    "testis"
+   ]
+  },
+  {
+   "text": "Premier site des métastases des tumeurs du pyélon gauche, avec les nœuds du hile, et des deux tiers supérieurs de l'uretère gauche.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17320661",
+     "read": "abstract",
+     "doi": "10.1016/j.urology.2006.10.014"
+    }
+   ],
+   "evidence": "text",
+   "side": "L",
+   "targets": [
+    "renal-pelvis",
+    "ureter"
+   ]
+  },
+  {
+   "text": "Se drainent vers la citerne du chyle par les troncs lombaires.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "259",
+     "page": 283
+    },
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "cisterna-chyli"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Le curage lomboaortique expose à une ascite chyleuse et à une perte de l'éjaculation antégrade par lésion des fibres sympathiques.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8411415",
+     "read": "abstract",
+     "doi": "10.1016/s0022-5347(17)35797-x"
+    },
+    {
+     "type": "article",
+     "pmid": "2165181",
+     "read": "abstract",
+     "doi": "10.1016/s0022-5347(17)39434-x"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Compris, avec les nœuds hilaires et pré-aortiques, dans le curage le plus souvent réalisé pour un cancer du rein gauche.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30619877",
+     "read": "abstract",
+     "doi": "10.3389/fsurg.2018.00076"
+    }
+   ],
+   "evidence": "text",
+   "side": "L"
+  }
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "nerve",
+  "variants"
+ ],
+ "plates": [
+  {
+   "plate": "259",
+   "page": 283
+  },
+  {
+   "plate": "318",
+   "page": 343
+  },
+  {
+   "plate": "386",
+   "page": 415
+  }
+ ],
+ "notes": [
+  "Le maillage zanatomy « Lateral aortic nodes » (x de −13 à −10 mm) se trouve à droite, contre la veine cave : étiquette incompatible avec la planche 318, maillage écarté.",
+  "La légende de la planche 318 emploie « nœuds aortiques latéraux (lombaires) » dans un sens large, qui couvre aussi les nœuds précaves et rétrocaves.",
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

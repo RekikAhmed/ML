@@ -1,0 +1,2613 @@
+[
+ {
+  "id": "vertebra-t10",
+  "nameFr": "Vertèbre T10",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "vertebra-t11",
+  "nameFr": "Vertèbre T11",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "vertebra-t12",
+  "nameFr": "Vertèbre T12",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "vertebra-l1",
+  "nameFr": "Vertèbre L1",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "vertebra-l2",
+  "nameFr": "Vertèbre L2",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "vertebra-l3",
+  "nameFr": "Vertèbre L3",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "vertebra-l4",
+  "nameFr": "Vertèbre L4",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "vertebra-l5",
+  "nameFr": "Vertèbre L5",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "rib-10",
+  "nameFr": "Dixième côte",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "rib-11",
+  "nameFr": "Onzième côte",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "rib-12",
+  "nameFr": "Douzième côte",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "sacrum",
+  "nameFr": "Sacrum",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "coccyx",
+  "nameFr": "Coccyx",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "hip-bone",
+  "nameFr": "Os coxal",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "sacrospinous-ligament",
+  "nameFr": "Ligament sacro-épineux",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "sacrotuberous-ligament",
+  "nameFr": "Ligament sacro-tubéral",
+  "domain": "parietal",
+  "system": "skeleton",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "rectus-abdominis",
+  "nameFr": "Muscle droit de l'abdomen",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "pyramidalis",
+  "nameFr": "Muscle pyramidal",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "external-oblique",
+  "nameFr": "Muscle oblique externe",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "internal-oblique",
+  "nameFr": "Muscle oblique interne",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "transversus-abdominis",
+  "nameFr": "Muscle transverse de l'abdomen",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "rectus-sheath",
+  "nameFr": "Gaine du muscle droit",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "arcuate-line",
+  "nameFr": "Ligne arquée",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "linea-alba",
+  "nameFr": "Ligne blanche",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "transversalis-fascia",
+  "nameFr": "Fascia transversalis",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "inguinal-ligament",
+  "nameFr": "Ligament inguinal",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "inguinal-canal",
+  "nameFr": "Canal inguinal",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "deep-inguinal-ring",
+  "nameFr": "Anneau inguinal profond",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "superficial-inguinal-ring",
+  "nameFr": "Anneau inguinal superficiel",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "diaphragm",
+  "nameFr": "Diaphragme",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "quadratus-lumborum",
+  "nameFr": "Muscle carré des lombes",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "psoas-major",
+  "nameFr": "Muscle grand psoas",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "iliacus",
+  "nameFr": "Muscle iliaque",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "erector-spinae",
+  "nameFr": "Muscle érecteur du rachis",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "latissimus-dorsi",
+  "nameFr": "Muscle grand dorsal",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "serratus-posterior-inferior",
+  "nameFr": "Muscle dentelé postérieur inférieur",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "thoracolumbar-fascia",
+  "nameFr": "Fascia thoraco-lombaire",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "levator-ani",
+  "nameFr": "Muscle élévateur de l'anus",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "coccygeus",
+  "nameFr": "Muscle coccygien",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "obturator-internus",
+  "nameFr": "Muscle obturateur interne",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "piriformis",
+  "nameFr": "Muscle piriforme",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "external-urethral-sphincter",
+  "nameFr": "Muscle sphincter externe de l'urètre",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "external-anal-sphincter",
+  "nameFr": "Muscle sphincter externe de l'anus",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "bulbospongiosus",
+  "nameFr": "Muscle bulbo-spongieux",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "ischiocavernosus",
+  "nameFr": "Muscle ischio-caverneux",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "superficial-transverse-perineal",
+  "nameFr": "Muscle transverse superficiel du périnée",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "deep-transverse-perineal",
+  "nameFr": "Muscle transverse profond du périnée",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "perineal-body",
+  "nameFr": "Centre du périnée",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "perineal-membrane",
+  "nameFr": "Membrane du périnée",
+  "domain": "parietal",
+  "system": "wall",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "renal-fascia-anterior",
+  "nameFr": "Feuillet antérieur du fascia rénal (Gerota)",
+  "domain": "visceral",
+  "system": "fascia",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "renal-fascia-posterior",
+  "nameFr": "Feuillet postérieur du fascia rénal (Zuckerkandl)",
+  "domain": "visceral",
+  "system": "fascia",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "perirenal-fat",
+  "nameFr": "Capsule adipeuse périrénale",
+  "domain": "visceral",
+  "system": "fascia",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "pararenal-fat",
+  "nameFr": "Corps adipeux pararénal",
+  "domain": "visceral",
+  "system": "fascia",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "toldt-fascia",
+  "nameFr": "Fascia de Toldt",
+  "domain": "visceral",
+  "system": "fascia",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "endopelvic-fascia",
+  "nameFr": "Fascia endopelvien",
+  "domain": "visceral",
+  "system": "fascia",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "tendinous-arch-pelvic-fascia",
+  "nameFr": "Arcade tendineuse du fascia pelvien",
+  "domain": "visceral",
+  "system": "fascia",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "rectoprostatic-fascia",
+  "nameFr": "Fascia recto-prostatique (Denonvilliers)",
+  "domain": "visceral",
+  "system": "fascia",
+  "sex": "male",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "rectovaginal-septum",
+  "nameFr": "Septum recto-vaginal",
+  "domain": "visceral",
+  "system": "fascia",
+  "sex": "female",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "mesorectum",
+  "nameFr": "Mésorectum",
+  "domain": "visceral",
+  "system": "fascia",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "pubovesical-ligament",
+  "nameFr": "Ligament pubo-vésical / pubo-prostatique",
+  "domain": "visceral",
+  "system": "fascia",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "parietal-peritoneum",
+  "nameFr": "Péritoine pariétal",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "greater-omentum",
+  "nameFr": "Grand omentum",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "lesser-omentum",
+  "nameFr": "Petit omentum",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "omental-bursa",
+  "nameFr": "Bourse omentale",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "mesentery",
+  "nameFr": "Mésentère",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "transverse-mesocolon",
+  "nameFr": "Mésocôlon transverse",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "sigmoid-mesocolon",
+  "nameFr": "Mésocôlon sigmoïde",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "paracolic-gutter",
+  "nameFr": "Gouttière paracolique",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "hepatorenal-recess",
+  "nameFr": "Récessus hépato-rénal (Morison)",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "rectovesical-pouch",
+  "nameFr": "Cul-de-sac recto-vésical",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "male",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "rectouterine-pouch",
+  "nameFr": "Cul-de-sac recto-utérin (Douglas)",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "female",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "vesicouterine-pouch",
+  "nameFr": "Cul-de-sac vésico-utérin",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "female",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "retropubic-space",
+  "nameFr": "Espace rétropubien (Retzius)",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "retroinguinal-space",
+  "nameFr": "Espace rétro-inguinal (Bogros)",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "retroperitoneal-space",
+  "nameFr": "Espace rétropéritonéal",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "median-umbilical-ligament",
+  "nameFr": "Ligament ombilical médian",
+  "domain": "visceral",
+  "system": "peritoneum",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "kidney",
+  "nameFr": "Rein",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "renal-hilum",
+  "nameFr": "Hile rénal",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "renal-segments",
+  "nameFr": "Segments rénaux",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "renal-pelvis",
+  "nameFr": "Pelvis rénal",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "major-calyces",
+  "nameFr": "Calices rénaux majeurs",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "minor-calyces",
+  "nameFr": "Calices rénaux mineurs",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "adrenal-gland",
+  "nameFr": "Glande surrénale",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "ureter",
+  "nameFr": "Uretère",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "urinary-bladder",
+  "nameFr": "Vessie",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "bladder-trigone",
+  "nameFr": "Trigone vésical",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "urethra-male",
+  "nameFr": "Urètre masculin",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "male",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "urethra-female",
+  "nameFr": "Urètre féminin",
+  "domain": "visceral",
+  "system": "urinary",
+  "sex": "female",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "prostate",
+  "nameFr": "Prostate",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "prostate-peripheral-zone",
+  "nameFr": "Zone périphérique de la prostate",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "prostate-central-zone",
+  "nameFr": "Zone centrale de la prostate",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "prostate-transition-zone",
+  "nameFr": "Zone de transition de la prostate",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "prostate-anterior-stroma",
+  "nameFr": "Stroma fibromusculaire antérieur",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "seminal-vesicle",
+  "nameFr": "Vésicule séminale",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "ductus-deferens",
+  "nameFr": "Conduit déférent",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "ejaculatory-duct",
+  "nameFr": "Conduit éjaculateur",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "spermatic-cord",
+  "nameFr": "Cordon spermatique",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "testis",
+  "nameFr": "Testicule",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "epididymis",
+  "nameFr": "Épididyme",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "corpus-cavernosum",
+  "nameFr": "Corps caverneux du pénis",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "corpus-spongiosum",
+  "nameFr": "Corps spongieux du pénis",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "glans-penis",
+  "nameFr": "Gland du pénis",
+  "domain": "visceral",
+  "system": "male-genital",
+  "sex": "male",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "uterus",
+  "nameFr": "Utérus",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "uterine-cervix",
+  "nameFr": "Col de l'utérus",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "uterine-tube",
+  "nameFr": "Trompe utérine",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "ovary",
+  "nameFr": "Ovaire",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "vagina",
+  "nameFr": "Vagin",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "broad-ligament",
+  "nameFr": "Ligament large de l'utérus",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "round-ligament-uterus",
+  "nameFr": "Ligament rond de l'utérus",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "ovarian-ligament",
+  "nameFr": "Ligament propre de l'ovaire",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "suspensory-ligament-ovary",
+  "nameFr": "Ligament suspenseur de l'ovaire",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "uterosacral-ligament",
+  "nameFr": "Ligament utéro-sacral",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "cardinal-ligament",
+  "nameFr": "Ligament cardinal",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "parametrium",
+  "nameFr": "Paramètre",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "vulva",
+  "nameFr": "Vulve",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "clitoris",
+  "nameFr": "Clitoris",
+  "domain": "visceral",
+  "system": "female-genital",
+  "sex": "female",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "abdominal-oesophagus",
+  "nameFr": "Œsophage abdominal",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "stomach",
+  "nameFr": "Estomac",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "duodenum",
+  "nameFr": "Duodénum",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "jejunum",
+  "nameFr": "Jéjunum",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "ileum",
+  "nameFr": "Iléum",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "caecum",
+  "nameFr": "Caecum",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "appendix",
+  "nameFr": "Appendice vermiforme",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "ascending-colon",
+  "nameFr": "Côlon ascendant",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "transverse-colon",
+  "nameFr": "Côlon transverse",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "descending-colon",
+  "nameFr": "Côlon descendant",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "sigmoid-colon",
+  "nameFr": "Côlon sigmoïde",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "rectum",
+  "nameFr": "Rectum",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "anal-canal",
+  "nameFr": "Canal anal",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "liver",
+  "nameFr": "Foie",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "liver-segments",
+  "nameFr": "Segments hépatiques (Couinaud)",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "gallbladder",
+  "nameFr": "Vésicule biliaire",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "cystic-duct",
+  "nameFr": "Conduit cystique",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "common-hepatic-duct",
+  "nameFr": "Conduit hépatique commun",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "common-bile-duct",
+  "nameFr": "Conduit cholédoque",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "pancreas",
+  "nameFr": "Pancréas",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "pancreatic-duct",
+  "nameFr": "Conduit pancréatique principal",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "spleen",
+  "nameFr": "Rate",
+  "domain": "visceral",
+  "system": "digestive",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "abdominal-aorta",
+  "nameFr": "Aorte abdominale",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "inferior-phrenic-artery",
+  "nameFr": "Artère phrénique inférieure",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "coeliac-trunk",
+  "nameFr": "Tronc cœliaque",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "left-gastric-artery",
+  "nameFr": "Artère gastrique gauche",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "common-hepatic-artery",
+  "nameFr": "Artère hépatique commune",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "proper-hepatic-artery",
+  "nameFr": "Artère hépatique propre",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "gastroduodenal-artery",
+  "nameFr": "Artère gastro-duodénale",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "cystic-artery",
+  "nameFr": "Artère cystique",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "splenic-artery",
+  "nameFr": "Artère splénique",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "superior-mesenteric-artery",
+  "nameFr": "Artère mésentérique supérieure",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "middle-colic-artery",
+  "nameFr": "Artère colique moyenne",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "right-colic-artery",
+  "nameFr": "Artère colique droite",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "ileocolic-artery",
+  "nameFr": "Artère iléo-colique",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "inferior-mesenteric-artery",
+  "nameFr": "Artère mésentérique inférieure",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "left-colic-artery",
+  "nameFr": "Artère colique gauche",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "sigmoid-arteries",
+  "nameFr": "Artères sigmoïdiennes",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "superior-rectal-artery",
+  "nameFr": "Artère rectale supérieure",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "superior-suprarenal-arteries",
+  "nameFr": "Artères surrénales supérieures",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "middle-suprarenal-artery",
+  "nameFr": "Artère surrénale moyenne",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "inferior-suprarenal-artery",
+  "nameFr": "Artère surrénale inférieure",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "renal-artery",
+  "nameFr": "Artère rénale",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "renal-artery-anterior-division",
+  "nameFr": "Branche antérieure de l'artère rénale",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "renal-artery-posterior-division",
+  "nameFr": "Branche postérieure de l'artère rénale",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "renal-segmental-arteries",
+  "nameFr": "Artères segmentaires du rein",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "testicular-artery",
+  "nameFr": "Artère testiculaire",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "ovarian-artery",
+  "nameFr": "Artère ovarique",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "lumbar-arteries",
+  "nameFr": "Artères lombaires",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "median-sacral-artery",
+  "nameFr": "Artère sacrale médiane",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "common-iliac-artery",
+  "nameFr": "Artère iliaque commune",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "external-iliac-artery",
+  "nameFr": "Artère iliaque externe",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "inferior-epigastric-artery",
+  "nameFr": "Artère épigastrique inférieure",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "deep-circumflex-iliac-artery",
+  "nameFr": "Artère circonflexe iliaque profonde",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "internal-iliac-artery",
+  "nameFr": "Artère iliaque interne",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "iliolumbar-artery",
+  "nameFr": "Artère ilio-lombaire",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "lateral-sacral-arteries",
+  "nameFr": "Artères sacrales latérales",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "superior-gluteal-artery",
+  "nameFr": "Artère glutéale supérieure",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "inferior-gluteal-artery",
+  "nameFr": "Artère glutéale inférieure",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "umbilical-artery",
+  "nameFr": "Artère ombilicale",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "superior-vesical-arteries",
+  "nameFr": "Artères vésicales supérieures",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "inferior-vesical-artery",
+  "nameFr": "Artère vésicale inférieure",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "obturator-artery",
+  "nameFr": "Artère obturatrice",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "uterine-artery",
+  "nameFr": "Artère utérine",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "vaginal-artery",
+  "nameFr": "Artère vaginale",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "middle-rectal-artery",
+  "nameFr": "Artère rectale moyenne",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "internal-pudendal-artery",
+  "nameFr": "Artère pudendale interne",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "artery-ductus-deferens",
+  "nameFr": "Artère du conduit déférent",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "dorsal-artery-penis",
+  "nameFr": "Artère dorsale du pénis",
+  "domain": "vascular",
+  "system": "artery",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "inferior-vena-cava",
+  "nameFr": "Veine cave inférieure",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "hepatic-veins",
+  "nameFr": "Veines hépatiques",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "inferior-phrenic-vein",
+  "nameFr": "Veine phrénique inférieure",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "suprarenal-vein",
+  "nameFr": "Veine surrénale",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "renal-vein",
+  "nameFr": "Veine rénale",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "testicular-vein",
+  "nameFr": "Veine testiculaire",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "ovarian-vein",
+  "nameFr": "Veine ovarique",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "female",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "lumbar-veins",
+  "nameFr": "Veines lombaires",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "ascending-lumbar-vein",
+  "nameFr": "Veine lombaire ascendante",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "common-iliac-vein",
+  "nameFr": "Veine iliaque commune",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "external-iliac-vein",
+  "nameFr": "Veine iliaque externe",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "internal-iliac-vein",
+  "nameFr": "Veine iliaque interne",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "obturator-vein",
+  "nameFr": "Veine obturatrice",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "internal-pudendal-vein",
+  "nameFr": "Veine pudendale interne",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "vesical-venous-plexus",
+  "nameFr": "Plexus veineux vésical",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "dorsal-venous-complex",
+  "nameFr": "Complexe veineux dorsal (Santorini)",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "male",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "uterine-venous-plexus",
+  "nameFr": "Plexus veineux utérin",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "female",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "portal-vein",
+  "nameFr": "Veine porte hépatique",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "splenic-vein",
+  "nameFr": "Veine splénique",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "superior-mesenteric-vein",
+  "nameFr": "Veine mésentérique supérieure",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "inferior-mesenteric-vein",
+  "nameFr": "Veine mésentérique inférieure",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "superior-rectal-vein",
+  "nameFr": "Veine rectale supérieure",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "portocaval-anastomoses",
+  "nameFr": "Anastomoses porto-caves",
+  "domain": "vascular",
+  "system": "vein",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "cisterna-chyli",
+  "nameFr": "Citerne du chyle",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "lateral-aortic-nodes",
+  "nameFr": "Nœuds lymphatiques latéro-aortiques",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "preaortic-nodes",
+  "nameFr": "Nœuds lymphatiques pré-aortiques",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "retroaortic-nodes",
+  "nameFr": "Nœuds lymphatiques rétro-aortiques",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "interaortocaval-nodes",
+  "nameFr": "Nœuds lymphatiques inter-aortico-caves",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "paracaval-nodes",
+  "nameFr": "Nœuds lymphatiques caves latéraux",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "precaval-nodes",
+  "nameFr": "Nœuds lymphatiques pré-caves",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "retrocaval-nodes",
+  "nameFr": "Nœuds lymphatiques rétro-caves",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "coeliac-nodes",
+  "nameFr": "Nœuds lymphatiques cœliaques",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "superior-mesenteric-nodes",
+  "nameFr": "Nœuds lymphatiques mésentériques supérieurs",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "inferior-mesenteric-nodes",
+  "nameFr": "Nœuds lymphatiques mésentériques inférieurs",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "common-iliac-nodes",
+  "nameFr": "Nœuds lymphatiques iliaques communs",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "external-iliac-nodes",
+  "nameFr": "Nœuds lymphatiques iliaques externes",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "internal-iliac-nodes",
+  "nameFr": "Nœuds lymphatiques iliaques internes",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "obturator-nodes",
+  "nameFr": "Nœuds lymphatiques obturateurs",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "sacral-nodes",
+  "nameFr": "Nœuds lymphatiques sacraux",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "inguinal-nodes",
+  "nameFr": "Nœuds lymphatiques inguinaux",
+  "domain": "neuro",
+  "system": "lymphatic",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "subcostal-nerve",
+  "nameFr": "Nerf subcostal",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "iliohypogastric-nerve",
+  "nameFr": "Nerf ilio-hypogastrique",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "ilioinguinal-nerve",
+  "nameFr": "Nerf ilio-inguinal",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "genitofemoral-nerve",
+  "nameFr": "Nerf génito-fémoral",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "lateral-femoral-cutaneous-nerve",
+  "nameFr": "Nerf cutané latéral de la cuisse",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "femoral-nerve",
+  "nameFr": "Nerf fémoral",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "obturator-nerve",
+  "nameFr": "Nerf obturateur",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "lumbar-plexus",
+  "nameFr": "Plexus lombaire",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "lumbosacral-trunk",
+  "nameFr": "Tronc lombo-sacral",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "sacral-plexus",
+  "nameFr": "Plexus sacral",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "sciatic-nerve",
+  "nameFr": "Nerf sciatique",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "pudendal-nerve",
+  "nameFr": "Nerf pudendal",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "lumbar-sympathetic-trunk",
+  "nameFr": "Tronc sympathique lombaire",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "greater-splanchnic-nerve",
+  "nameFr": "Nerf grand splanchnique",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "coeliac-plexus",
+  "nameFr": "Plexus et ganglions cœliaques",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "renal-plexus",
+  "nameFr": "Plexus rénal",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "intermesenteric-plexus",
+  "nameFr": "Plexus intermésentérique",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "superior-hypogastric-plexus",
+  "nameFr": "Plexus hypogastrique supérieur",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "M"
+  ]
+ },
+ {
+  "id": "hypogastric-nerve",
+  "nameFr": "Nerf hypogastrique",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "inferior-hypogastric-plexus",
+  "nameFr": "Plexus hypogastrique inférieur",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "pelvic-splanchnic-nerves",
+  "nameFr": "Nerfs splanchniques pelviens",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "both",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "neurovascular-bundle-prostate",
+  "nameFr": "Bandelette neurovasculaire de la prostate",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ },
+ {
+  "id": "cavernous-nerves",
+  "nameFr": "Nerfs caverneux",
+  "domain": "neuro",
+  "system": "nerve",
+  "sex": "male",
+  "sides": [
+   "R",
+   "L"
+  ]
+ }
+]

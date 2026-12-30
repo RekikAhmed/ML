@@ -1,0 +1,190 @@
+{
+ "id": "round-ligament-uterus",
+ "ta2": 3835,
+ "synonyms": [
+  "ligament rond de l'utérus"
+ ],
+ "description": [
+  {
+   "text": "Cordon qui va de la corne utérine à la grande lèvre par le canal inguinal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "352",
+     "page": 381
+    },
+    {
+     "type": "atlas",
+     "plate": "353",
+     "page": 382
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterus",
+    "inguinal-canal",
+    "vulva"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Il s'attache à la corne de l'utérus, près de la trompe.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "353",
+     "page": 382
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterus",
+    "uterine-tube"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il passe dans la partie antérieure du ligament large, puis entre dans l'anneau inguinal profond.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "354",
+     "page": 383
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "broad-ligament",
+    "deep-inguinal-ring"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il finit dans la grande lèvre.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "352",
+     "page": 381
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "vulva"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Un rameau de l'artère utérine l'accompagne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "uterine-artery"
+   ]
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "broad-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "354",
+      "page": 383
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "uterus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "353",
+      "page": 382
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "352",
+   "page": 381
+  },
+  {
+   "plate": "353",
+   "page": 382
+  },
+  {
+   "plate": "354",
+   "page": 383
+  },
+  {
+   "plate": "384",
+   "page": 413
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Ligaments_Uterus_Ovaries/VH_F_left_round_ligament_of_uterus"
+    ],
+    "L": [
+     "VH_F_Ligaments_Uterus_Ovaries/VH_F_right_round_ligament_of_uterus"
+    ]
+   },
+   "note": "Noms HuBMAP inversés : l'objet « left » est à droite et l'objet « right » à gauche ; attribution selon les coordonnées."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": []
+}

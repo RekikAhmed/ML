@@ -1,0 +1,236 @@
+{
+ "id": "sciatic-nerve",
+ "ta2": 6569,
+ "synonyms": [
+  "Nerf ischiatique"
+ ],
+ "description": [
+  {
+   "text": "Volumineux nerf issu du plexus sacral, formé des contingents tibial et fibulaire commun.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    },
+    {
+     "type": "atlas",
+     "plate": "487",
+     "page": 522
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "obturator-internus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "491",
+      "page": 526
+     }
+    ],
+    "evidence": "image",
+    "note": "Tendon et muscles jumeaux."
+   }
+  ],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "piriformis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "491",
+      "page": 526
+     }
+    ],
+    "evidence": "image",
+    "note": "Au point de sortie du bassin."
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "pudendal-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "491",
+      "page": 526
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "hip-bone",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "491",
+      "page": 526
+     }
+    ],
+    "evidence": "image",
+    "note": "Tubérosité ischiatique."
+   }
+  ],
+  "lateral": []
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Sciatic nerve.r"
+    ],
+    "L": [
+     "Sciatic nerve.l"
+    ]
+   },
+   "note": "L'objet se prolonge dans la cuisse (z de 540 à 978 mm)."
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Largeur moyenne au bord inférieur du piriforme",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26856540",
+     "read": "abstract",
+     "doi": "10.1002/jor.23186"
+    }
+   ],
+   "value": 15.55,
+   "population": "méta-analyse"
+  }
+ ],
+ "origin": [
+  {
+   "text": "L4 à S3 : contingent tibial L4 à S3, contingent fibulaire L4 à S2.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    },
+    {
+     "type": "atlas",
+     "plate": "487",
+     "page": 522
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "sacral-plexus"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Quitte le bassin sous le piriforme, puis descend en arrière de l'obturateur interne et en dehors de la tubérosité ischiatique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "491",
+     "page": 526
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "piriformis",
+    "obturator-internus"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Nerfs tibial et fibulaire commun, dans la cuisse.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Sortie en un seul tronc sous le piriforme",
+   "frequency": "85,2 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26856540",
+     "read": "abstract",
+     "doi": "10.1002/jor.23186"
+    }
+   ],
+   "population": "7068 membres"
+  },
+  {
+   "name": "Fibulaire commun à travers le piriforme, tibial au-dessous",
+   "frequency": "9,8 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26856540",
+     "read": "abstract",
+     "doi": "10.1002/jor.23186"
+    }
+   ],
+   "population": "7068 membres"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Trajet non classique dans près de 15 % des cas : en tenir compte dans la chirurgie pelvienne et glutéale.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26856540",
+     "read": "abstract",
+     "doi": "10.1002/jor.23186"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "plates": [
+  {
+   "plate": "485",
+   "page": 520
+  },
+  {
+   "plate": "487",
+   "page": 522
+  },
+  {
+   "plate": "491",
+   "page": 526
+  }
+ ],
+ "notes": [
+  "Aucun maillage féminin disponible."
+ ]
+}

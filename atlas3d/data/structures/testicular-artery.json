@@ -1,0 +1,330 @@
+{
+ "id": "testicular-artery",
+ "ta2": 4288,
+ "synonyms": [
+  "Artère spermatique interne"
+ ],
+ "description": [
+  {
+   "text": "Artère longue et fine qui descend du rétropéritoine au testicule.",
+   "evidence": "image",
+   "targets": [
+    "testis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la face antérieure de l'aorte abdominale, sous les artères rénales.",
+   "evidence": "image",
+   "targets": [
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend sur le muscle grand psoas et croise l'uretère en avant.",
+   "evidence": "image",
+   "targets": [
+    "psoas-major",
+    "ureter"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    },
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    }
+   ]
+  },
+  {
+   "text": "L'artère droite croise la face antérieure de la veine cave inférieure.",
+   "side": "R",
+   "evidence": "image",
+   "targets": [
+    "inferior-vena-cava"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  },
+  {
+   "text": "Passe devant les vaisseaux iliaques externes, puis par l'anneau inguinal profond dans le cordon spermatique.",
+   "evidence": "image",
+   "targets": [
+    "external-iliac-artery",
+    "deep-inguinal-ring",
+    "spermatic-cord"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    },
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Atteint le testicule par le cordon spermatique.",
+   "evidence": "image",
+   "targets": [
+    "testis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "La ligature accidentelle de l'artère testiculaire est un risque de la cure de varicocèle classique ; sa préservation au microscope n'a donné aucune atrophie sur 640 procédures.",
+   "evidence": "text",
+   "targets": [
+    "testis"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "1433614",
+     "doi": "10.1016/s0022-5347(17)37035-0",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "ureter",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     },
+     {
+      "type": "atlas",
+      "plate": "381",
+      "page": 410
+     }
+    ]
+   },
+   {
+    "target": "psoas-major",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "257",
+      "page": 281
+     }
+    ]
+   },
+   {
+    "target": "inferior-vena-cava",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "258",
+      "page": 282
+     },
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   },
+   {
+    "target": "external-iliac-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "381",
+      "page": 410
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Artère gonadique unique née de l'aorte",
+   "frequency": "98,72 %",
+   "population": "méta-analyse, hommes et femmes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41111258",
+     "doi": "10.5115/acb.25.161",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Artère gonadique accessoire",
+   "frequency": "1,12 %",
+   "population": "méta-analyse, hommes et femmes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41111258",
+     "doi": "10.5115/acb.25.161",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Origine sur l'artère rénale",
+   "frequency": "5,52 %",
+   "population": "méta-analyse, hommes et femmes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41111258",
+     "doi": "10.5115/acb.25.161",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Trajet arqué autour des vaisseaux rénaux",
+   "frequency": "9,76 %",
+   "population": "méta-analyse, hommes et femmes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41111258",
+     "doi": "10.5115/acb.25.161",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right testicular artery"
+    ],
+    "L": [
+     "left testicular artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "249",
+   "page": 273
+  },
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "316",
+   "page": 341
+  },
+  {
+   "plate": "381",
+   "page": 410
+  }
+ ],
+ "notes": [
+  "PMID 41111258 : « origine aortique unique 98,72 % » et « origine rénale 5,52 % » sont des prévalences groupées séparément, leur somme dépasse 100 %."
+ ]
+}

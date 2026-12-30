@@ -1,0 +1,164 @@
+{
+ "id": "rectovesical-pouch",
+ "ta2": 3727,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Point bas du péritoine pelvien chez l'homme, entre vessie et rectum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "323",
+     "page": 348
+    },
+    {
+     "type": "atlas",
+     "plate": "346",
+     "page": 375
+    },
+    {
+     "type": "atlas",
+     "plate": "347",
+     "page": 376
+    }
+   ],
+   "targets": [
+    "urinary-bladder",
+    "rectum"
+   ],
+   "evidence": "label",
+   "sex": "male"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Marge anale – réflexion péritonéale antérieure",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15657658",
+     "doi": "10.1007/s10350-004-0740-7",
+     "read": "abstract"
+    }
+   ],
+   "value": 97,
+   "population": "50 patients opérés, États-Unis",
+   "sex": "male"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "urinary-bladder",
+    "sex": "male",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "rectum",
+    "sex": "male",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "seminal-vesicle",
+    "sex": "male",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ]
+   },
+   {
+    "target": "rectoprostatic-fascia",
+    "sex": "male",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "323",
+      "page": 348
+     },
+     {
+      "type": "atlas",
+      "plate": "346",
+      "page": 375
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "323",
+   "page": 348
+  },
+  {
+   "plate": "346",
+   "page": 375
+  },
+  {
+   "plate": "347",
+   "page": 376
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "Aucun maillage : espace virtuel, à définir par ses parois."
+ ]
+}

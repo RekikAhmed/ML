@@ -1,0 +1,1298 @@
+[
+{
+"id": 1071,
+"en": "Sacrum",
+"la": "Os sacrum",
+"fr": "Sacrum"
+},
+{
+"id": 1092,
+"en": "Coccyx",
+"la": "Os coccygis",
+"fr": "Coccyx"
+},
+{
+"id": 1307,
+"en": "Hip bone",
+"la": "Os coxae",
+"fr": "Os coxal"
+},
+{
+"id": 1850,
+"en": "Sacrotuberous ligament",
+"la": "Ligamentum sacrotuberale",
+"fr": "Ligament sacrotubéral"
+},
+{
+"id": 1852,
+"en": "Sacrospinous ligament",
+"la": "Ligamentum sacrospinale",
+"fr": "Ligament sacro-épineux"
+},
+{
+"id": 2231,
+"en": "Latissimus dorsi muscle",
+"la": "Musculus latissimus dorsi",
+"fr": "Muscle grand dorsal"
+},
+{
+"id": 2235,
+"en": "Serratus posterior inferior muscle",
+"la": "Musculus serratus posterior inferior",
+"fr": "Muscle dentelé postéro-inférieur"
+},
+{
+"id": 2242,
+"en": "Thoracolumbar fascia",
+"la": "Fascia thoracolumbalis",
+"fr": "Fascia thoracolombaire"
+},
+{
+"id": 2254,
+"en": "Erector spinae",
+"la": "Erector spinae",
+"fr": "Muscles érecteurs du rachis"
+},
+{
+"id": 2327,
+"en": "Diaphragm",
+"la": "Diaphragma",
+"fr": "Diaphragme"
+},
+{
+"id": 2357,
+"en": "Rectus abdominis muscle",
+"la": "Musculus rectus abdominis",
+"fr": "Muscle droit de l'abdomen"
+},
+{
+"id": 2359,
+"en": "Rectus sheath",
+"la": "Vagina musculi recti abdominis",
+"fr": "Gaine du muscle droit de l'abdomen"
+},
+{
+"id": 2362,
+"en": "Arcuate line of rectus sheath",
+"la": "Linea arcuata vaginae musculi recti",
+"fr": "Ligne arquée de la gaine du droit de l'abdomen"
+},
+{
+"id": 2363,
+"en": "Pyramidalis muscle",
+"la": "Musculus pyramidalis",
+"fr": "Muscle pyramidal de l'abdomen"
+},
+{
+"id": 2364,
+"en": "External abdominal oblique muscle",
+"la": "Musculus obliquus externus abdominis",
+"fr": "Muscle oblique externe de l'abdomen"
+},
+{
+"id": 2365,
+"en": "Inguinal ligament",
+"la": "Ligamentum inguinale",
+"fr": "Ligament inguinal"
+},
+{
+"id": 2369,
+"en": "Superficial inguinal ring",
+"la": "Anulus inguinalis superficialis",
+"fr": "Anneau inguinal superficiel"
+},
+{
+"id": 2373,
+"en": "Internal abdominal oblique muscle",
+"la": "Musculus obliquus internus abdominis",
+"fr": "Muscle oblique interne de l'abdomen"
+},
+{
+"id": 2375,
+"en": "Transversus abdominis muscle",
+"la": "Musculus transversus abdominis",
+"fr": "Muscle transverse de l'abdomen"
+},
+{
+"id": 2377,
+"en": "Linea alba",
+"la": "Linea alba",
+"fr": "Ligne blanche"
+},
+{
+"id": 2381,
+"en": "Inguinal canal",
+"la": "Canalis inguinalis",
+"fr": "Canal inguinal"
+},
+{
+"id": 2382,
+"en": "Quadratus lumborum muscle",
+"la": "Musculus quadratus lumborum",
+"fr": "Muscle carré des lombes"
+},
+{
+"id": 2389,
+"en": "Transversalis fascia",
+"la": "Fascia transversalis",
+"fr": "Fascia transversalis"
+},
+{
+"id": 2390,
+"en": "Deep inguinal ring",
+"la": "Anulus inguinalis profundus",
+"fr": "Anneau inguinal profond"
+},
+{
+"id": 2398,
+"en": "Perineal body",
+"la": "Corpus perineale",
+"fr": "Corps périnéal"
+},
+{
+"id": 2403,
+"en": "Levator ani",
+"la": "Musculus levator ani",
+"fr": "Muscle élévateur de l'anus"
+},
+{
+"id": 2412,
+"en": "Coccygeus muscle",
+"la": "Musculus coccygeus",
+"fr": "Muscle coccygien"
+},
+{
+"id": 2416,
+"en": "Superficial transverse perineal muscle",
+"la": "Musculus transversus superficialis perinei",
+"fr": "Muscle transverse superficiel du périnée"
+},
+{
+"id": 2417,
+"en": "Ischiocavernosus muscle",
+"la": "Musculus ischiocavernosus",
+"fr": "Muscle ischiocaverneux"
+},
+{
+"id": 2418,
+"en": "Bulbospongiosus muscle",
+"la": "Musculus bulbospongiosus",
+"fr": "Muscle bulbospongieux"
+},
+{
+"id": 2420,
+"en": "Deep transverse perineal muscle",
+"la": "Musculus transversus profundus perinei",
+"fr": "Muscle transverse profond du périnée"
+},
+{
+"id": 2426,
+"en": "External anal sphincter",
+"la": "Sphincter externus ani",
+"fr": "Sphincter anal externe"
+},
+{
+"id": 2439,
+"en": "Tendinous arch of pelvic fascia",
+"la": "Arcus tendineus fasciae pelvis",
+"fr": "Arcade tendineuse du fascia pelvien"
+},
+{
+"id": 2444,
+"en": "Perineal membrane",
+"la": "Membrana perinei",
+"fr": "Membrane périnéale"
+},
+{
+"id": 2594,
+"en": "Iliacus muscle",
+"la": "Musculus iliacus",
+"fr": "Muscle iliaque"
+},
+{
+"id": 2595,
+"en": "Psoas major",
+"la": "Psoas major",
+"fr": "Grand psoas"
+},
+{
+"id": 2604,
+"en": "Piriformis muscle",
+"la": "Musculus piriformis",
+"fr": "Muscle piriforme"
+},
+{
+"id": 2605,
+"en": "Obturator internus",
+"la": "Obturator internus",
+"fr": "Obturateur interne"
+},
+{
+"id": 2898,
+"en": "Abdominal part of oesophagus",
+"la": "Pars abdominalis oesophagi",
+"fr": "Partie abdominale de l'oespohage"
+},
+{
+"id": 2901,
+"en": "Stomach",
+"la": "Gaster",
+"fr": "Estomac"
+},
+{
+"id": 2944,
+"en": "Duodenum",
+"la": "Duodenum",
+"fr": "Duodénum"
+},
+{
+"id": 2958,
+"en": "Jejunum",
+"la": "Jejunum",
+"fr": "Jéjunum"
+},
+{
+"id": 2959,
+"en": "Ileum",
+"la": "Ileum",
+"fr": "Iléon"
+},
+{
+"id": 2970,
+"en": "Caecum",
+"la": "Caecum",
+"fr": "Caecum"
+},
+{
+"id": 2976,
+"en": "Vermiform appendix",
+"la": "Appendix vermiformis",
+"fr": "Appendice vermiforme"
+},
+{
+"id": 2982,
+"en": "Ascending colon",
+"la": "Colon ascendens",
+"fr": "Côlon ascendant"
+},
+{
+"id": 2984,
+"en": "Transverse colon",
+"la": "Colon transversum",
+"fr": "Côlon transverse"
+},
+{
+"id": 2986,
+"en": "Descending colon",
+"la": "Colon descendens",
+"fr": "Côlon descendant"
+},
+{
+"id": 2987,
+"en": "Sigmoid colon",
+"la": "Colon sigmoideum",
+"fr": "Côlon sigmoïde"
+},
+{
+"id": 2998,
+"en": "Rectum",
+"la": "Rectum",
+"fr": "Rectum"
+},
+{
+"id": 3009,
+"en": "Anal canal",
+"la": "Canalis analis",
+"fr": "Canal anal"
+},
+{
+"id": 3023,
+"en": "Liver",
+"la": "Hepar",
+"fr": "Foie"
+},
+{
+"id": 3081,
+"en": "Gallbladder",
+"la": "Vesica biliaris",
+"fr": "Vésicule biliaire"
+},
+{
+"id": 3092,
+"en": "Common hepatic duct",
+"la": "Ductus hepaticus communis",
+"fr": "Conduit hépatique commun"
+},
+{
+"id": 3101,
+"en": "Cystic duct",
+"la": "Ductus cysticus",
+"fr": "Conduit cystique"
+},
+{
+"id": 3103,
+"en": "Bile duct",
+"la": "Ductus biliaris",
+"fr": "Canal biliaire"
+},
+{
+"id": 3114,
+"en": "Pancreas",
+"la": "Pancreas",
+"fr": "Pancréas"
+},
+{
+"id": 3129,
+"en": "Pancreatic duct",
+"la": "Ductus pancreaticus",
+"fr": "Canal pancréatique"
+},
+{
+"id": 3358,
+"en": "Kidney",
+"la": "Ren",
+"fr": "Rein"
+},
+{
+"id": 3361,
+"en": "Hilum of kidney",
+"la": "Hilum renis",
+"fr": "Hile du rein"
+},
+{
+"id": 3384,
+"en": "Renal pelvis",
+"la": "Pelvis renalis",
+"fr": "Bassinet/ pelvis rénal"
+},
+{
+"id": 3385,
+"en": "Major calices",
+"la": "Calices renales majores",
+"fr": "Calices rénaux majeurs"
+},
+{
+"id": 3389,
+"en": "Minor calices",
+"la": "Calices renales minores",
+"fr": "Calices rénaux mineurs"
+},
+{
+"id": 3394,
+"en": "Ureter",
+"la": "Ureter",
+"fr": "Uretère"
+},
+{
+"id": 3401,
+"en": "Urinary bladder",
+"la": "Vesica urinaria",
+"fr": "Vessie urinaire"
+},
+{
+"id": 3421,
+"en": "Trigone of bladder",
+"la": "Trigonum vesicae",
+"fr": "Trigone vésical"
+},
+{
+"id": 3426,
+"en": "Female urethra",
+"la": "Urethra feminina",
+"fr": "Urètre féminin"
+},
+{
+"id": 3442,
+"en": "Male urethra",
+"la": "Urethra masculina",
+"fr": "Urètre masculin"
+},
+{
+"id": 3470,
+"en": "Ovary",
+"la": "Ovarium",
+"fr": "Ovaire"
+},
+{
+"id": 3486,
+"en": "Uterine tube",
+"la": "Tuba uterina",
+"fr": "Trompe utérine"
+},
+{
+"id": 3500,
+"en": "Uterus",
+"la": "Uterus",
+"fr": "Utérus"
+},
+{
+"id": 3508,
+"en": "Cervix of uterus",
+"la": "Cervix uteri",
+"fr": "Cervix de l'utérus"
+},
+{
+"id": 3523,
+"en": "Vagina",
+"la": "Vagina",
+"fr": "Vagin"
+},
+{
+"id": 3547,
+"en": "Vulva",
+"la": "Vulva",
+"fr": "Vulve"
+},
+{
+"id": 3565,
+"en": "Clitoris",
+"la": "Clitoris",
+"fr": "Clitoris"
+},
+{
+"id": 3576,
+"en": "Testis",
+"la": "Testis",
+"fr": "Testicule"
+},
+{
+"id": 3603,
+"en": "Epididymis",
+"la": "Epididymis",
+"fr": "Epididyme"
+},
+{
+"id": 3615,
+"en": "Spermatic cord",
+"la": "Funiculus spermaticus",
+"fr": "Cordon spermatique"
+},
+{
+"id": 3621,
+"en": "Ductus deferens",
+"la": "Ductus deferens",
+"fr": "Canal déférent"
+},
+{
+"id": 3631,
+"en": "Seminal gland",
+"la": "Glandula seminalis",
+"fr": "Glande séminale"
+},
+{
+"id": 3636,
+"en": "Ejaculatory duct",
+"la": "Ductus ejaculatorius",
+"fr": "Conduit éjaculateur"
+},
+{
+"id": 3637,
+"en": "Prostate",
+"la": "Prostata",
+"fr": "Prostate"
+},
+{
+"id": 3648,
+"en": "Transitional zone of prostate",
+"la": "Zona transitionalis prostatae",
+"fr": "Zone de transition de la prostate"
+},
+{
+"id": 3649,
+"en": "Peripheral zone of prostate",
+"la": "Zona peripherica prostatae",
+"fr": "Zone périphérique de la prostate"
+},
+{
+"id": 3668,
+"en": "Glans penis",
+"la": "Glans penis",
+"fr": "Gland du pénis"
+},
+{
+"id": 3678,
+"en": "Corpus cavernosum of penis",
+"la": "Corpus cavernosum penis",
+"fr": "Corps caverneux du pénis"
+},
+{
+"id": 3681,
+"en": "Corpus spongiosum of penis",
+"la": "Corpus spongiosum penis",
+"fr": "Corps spongieux du pénis"
+},
+{
+"id": 3703,
+"en": "Omental bursa",
+"la": "Bursa omentalis",
+"fr": "Bourse omentale"
+},
+{
+"id": 3718,
+"en": "Paracolic gutters",
+"la": "Recessus paracolici",
+"fr": "Sillons paracoliques"
+},
+{
+"id": 3721,
+"en": "Hepatorenal recess",
+"la": "Recessus hepatorenalis",
+"fr": "Récessus hépatorénal"
+},
+{
+"id": 3724,
+"en": "Vesico-uterine pouch",
+"la": "Excavatio vesicouterina",
+"fr": "Poche vésico-utérine"
+},
+{
+"id": 3726,
+"en": "Recto-uterine pouch",
+"la": "Excavatio rectouterina",
+"fr": "Cul-de-sac recto-utérin"
+},
+{
+"id": 3727,
+"en": "Recto-vesical pouch",
+"la": "Excavatio rectovesicalis",
+"fr": "Poche rectovésicale"
+},
+{
+"id": 3734,
+"en": "Parietal peritoneum",
+"la": "Peritoneum parietale",
+"fr": "Péritoine pariétal"
+},
+{
+"id": 3740,
+"en": "Mesentery",
+"la": "Mesenterium",
+"fr": "Mésentère"
+},
+{
+"id": 3745,
+"en": "Transverse mesocolon",
+"la": "Mesocolon transversum",
+"fr": "Mésocôlon transverse"
+},
+{
+"id": 3748,
+"en": "Sigmoid mesocolon",
+"la": "Mesocolon sigmoideum",
+"fr": "Mésocôlon sigmoïde"
+},
+{
+"id": 3750,
+"en": "Lesser omentum",
+"la": "Omentum minus",
+"fr": "Petit omentum"
+},
+{
+"id": 3757,
+"en": "Greater omentum",
+"la": "Omentum maius",
+"fr": "Grand omentum"
+},
+{
+"id": 3800,
+"en": "Broad ligament of uterus",
+"la": "Ligamentum latum uteri",
+"fr": "Ligament large de l'utérus"
+},
+{
+"id": 3805,
+"en": "Suspensory ligament of ovary",
+"la": "Ligamentum suspensorium ovarii",
+"fr": "Ligament suspenseur de l'ovaire"
+},
+{
+"id": 3814,
+"en": "Retroperitoneal space",
+"la": "Spatium retroperitoneale",
+"fr": "Espace rétropéritoine"
+},
+{
+"id": 3815,
+"en": "Pararenal fat body",
+"la": "Corpus adiposum pararenale",
+"fr": "Corps adipeux pararénal"
+},
+{
+"id": 3816,
+"en": "Perirenal fat capsule",
+"la": "Perirenalis crassus capsulae",
+"fr": "Capsule de graisse périrénale"
+},
+{
+"id": 3820,
+"en": "Anterior layer of renal fascia",
+"la": "Lamina anterior fasciae renalis",
+"fr": "Couche antérieure du fascia rénal"
+},
+{
+"id": 3821,
+"en": "Posterior layer of renal fascia",
+"la": "Lamina posterior fasciae renalis",
+"fr": "Couche postérieure du fascia rénal"
+},
+{
+"id": 3822,
+"en": "Retropubic space",
+"la": "Spatium retropubicum",
+"fr": "Espace rétropubien"
+},
+{
+"id": 3823,
+"en": "Retro-inguinal space",
+"la": "Spatium retroinguinale",
+"fr": "Espace rétro-inguinal"
+},
+{
+"id": 3831,
+"en": "Rectoprostatic fascia",
+"la": "Fascia rectoprostatica",
+"fr": "Fascia rectoprostatique"
+},
+{
+"id": 3832,
+"en": "Rectovaginal fascia",
+"la": "Fascia rectovaginalis",
+"fr": "Fascia rectovaginal"
+},
+{
+"id": 3834,
+"en": "Proper ovarian ligament",
+"la": "Ligamentum proprium ovarii",
+"fr": "Ligament ovarique propre"
+},
+{
+"id": 3835,
+"en": "Round ligament of uterus",
+"la": "Ligamentum teres uteri",
+"fr": "Ligament rond de l'utérus"
+},
+{
+"id": 3836,
+"en": "Parametrium",
+"la": "Parametrium",
+"fr": "Paramètre"
+},
+{
+"id": 3839,
+"en": "Cardinal ligament",
+"la": "Ligamentum cardinale",
+"fr": "Ligament cardinal"
+},
+{
+"id": 3840,
+"en": "Uterosacral ligament",
+"la": "Ligamentum uterosacrale",
+"fr": "Ligament utérosacral"
+},
+{
+"id": 3874,
+"en": "Suprarenal gland",
+"la": "Glandula suprarenalis",
+"fr": "Glande surrénale"
+},
+{
+"id": 4205,
+"en": "Abdominal aorta",
+"la": "Aorta abdominalis",
+"fr": "Aorte abdominale"
+},
+{
+"id": 4206,
+"en": "Inferior phrenic artery",
+"la": "Arteria phrenica inferior",
+"fr": "Artère phrénique inférieure"
+},
+{
+"id": 4207,
+"en": "Superior suprarenal arteries",
+"la": "Arteriae suprarénales superiores",
+"fr": "Artères surrénales supérieures"
+},
+{
+"id": 4208,
+"en": "Lumbar arteries",
+"la": "Arteriae lumbales",
+"fr": "Artères lombaires"
+},
+{
+"id": 4211,
+"en": "Coeliac trunk",
+"la": "Truncus coeiiacus",
+"fr": "Tronc coeliaque"
+},
+{
+"id": 4212,
+"en": "Left gastric artery",
+"la": "Arteria gastrica sinistra",
+"fr": "Artère gastrique gauche"
+},
+{
+"id": 4214,
+"en": "Common hepatic artery",
+"la": "Arteria hepatica communis",
+"fr": "Artère hépatique commune"
+},
+{
+"id": 4215,
+"en": "Gastroduodenal artery",
+"la": "Arteria gastroduodenalis",
+"fr": "Artère gastroduodénale"
+},
+{
+"id": 4227,
+"en": "Proper hepatic artery",
+"la": "Arteria hepatica propria",
+"fr": "Artère hépatique propre"
+},
+{
+"id": 4230,
+"en": "Cystic artery",
+"la": "Arteria cystica",
+"fr": "Artère cystique"
+},
+{
+"id": 4239,
+"en": "Splenic artery",
+"la": "Arteria splenica",
+"fr": "Artère splénique"
+},
+{
+"id": 4252,
+"en": "Superior mesenteric artery",
+"la": "Arteria mesenteries superior",
+"fr": "Artère mésentérique supérieure"
+},
+{
+"id": 4258,
+"en": "Ileocolic artery",
+"la": "Arteria ileocolica",
+"fr": "Artère iléocolique"
+},
+{
+"id": 4264,
+"en": "Right colic artery",
+"la": "Arteria colica dextra",
+"fr": "Artère colique droite"
+},
+{
+"id": 4265,
+"en": "Middle colic artery",
+"la": "Arteria colica media",
+"fr": "Artère colique moyenne"
+},
+{
+"id": 4268,
+"en": "Middle suprarenal artery",
+"la": "Arteria suprarenalis media",
+"fr": "Artère surrénale moyenne"
+},
+{
+"id": 4269,
+"en": "Renal artery",
+"la": "Arteria renalis",
+"fr": "Artère rénale"
+},
+{
+"id": 4271,
+"en": "Inferior suprarenal artery",
+"la": "Arteria suprarenalis inferior",
+"fr": "Artère surrénale inférieure"
+},
+{
+"id": 4272,
+"en": "Anterior branch of renal artery",
+"la": "Ramus anterior arteriae renalis",
+"fr": "Branche antérieure de l'artère rénale"
+},
+{
+"id": 4277,
+"en": "Posterior branch of renal artery",
+"la": "Ramus posterior arteriae renalis",
+"fr": "Branche postérieure de l'artère rénale"
+},
+{
+"id": 4285,
+"en": "Ovarian artery",
+"la": "Arteria ovarica",
+"fr": "Artère ovarique"
+},
+{
+"id": 4288,
+"en": "Testicular artery",
+"la": "Arteria testicularis",
+"fr": "Artère testiculaire"
+},
+{
+"id": 4291,
+"en": "Inferior mesenteric artery",
+"la": "Arteria mesenterica inferior",
+"fr": "Artère mésentérique inférieure"
+},
+{
+"id": 4292,
+"en": "Left colic artery",
+"la": "Arteria colica sinistra",
+"fr": "Artère colique gauche"
+},
+{
+"id": 4295,
+"en": "Sigmoid arteries",
+"la": "Arteriae sigmoideae",
+"fr": "Artères sigmoïdes"
+},
+{
+"id": 4296,
+"en": "Superior anorectal artery",
+"la": "Arteria anorectalis superior",
+"fr": "Artère anorectale supérieure"
+},
+{
+"id": 4298,
+"en": "Median sacral artery",
+"la": "Arteria sacralis mediana",
+"fr": "Artère sacrale médiane"
+},
+{
+"id": 4301,
+"en": "Common iliac artery",
+"la": "Arteria iliaca communis",
+"fr": "Artère iliaque commune"
+},
+{
+"id": 4302,
+"en": "Internal iliac artery",
+"la": "Arteria iliaca interna",
+"fr": "Artère iliaque interne"
+},
+{
+"id": 4304,
+"en": "Iliolumbar artery",
+"la": "Arteria iliolumbalis",
+"fr": "Artère iliolombaire"
+},
+{
+"id": 4308,
+"en": "Lateral sacral arteries",
+"la": "Arteriae sacrales latérales",
+"fr": "Artères sacrales latérales"
+},
+{
+"id": 4310,
+"en": "Superior gluteal artery",
+"la": "Arteria glutea superior",
+"fr": "Artère glutéale supérieure"
+},
+{
+"id": 4316,
+"en": "Umbilical artery",
+"la": "Arteria umbilicalis",
+"fr": "Artère ombilicale"
+},
+{
+"id": 4318,
+"en": "Artery of ductus deferens",
+"la": "Arteria ductus deferentis",
+"fr": "Artère du conduit déférent"
+},
+{
+"id": 4320,
+"en": "Superior vesical arteries",
+"la": "Arteriae vesicales superiores",
+"fr": "Artères vésicales supérieures"
+},
+{
+"id": 4323,
+"en": "Obturator artery",
+"la": "Arteria obturatoria",
+"fr": "Artère obturatrice"
+},
+{
+"id": 4328,
+"en": "Inferior vesical artery",
+"la": "Arteria vesicalis inferior",
+"fr": "Artère vésicale inférieure"
+},
+{
+"id": 4330,
+"en": "Uterine artery",
+"la": "Arteria uterina",
+"fr": "Artère utérine"
+},
+{
+"id": 4336,
+"en": "Vaginal artery",
+"la": "Arteria vaginalis",
+"fr": "Artère vaginale"
+},
+{
+"id": 4338,
+"en": "Middle anorectal artery",
+"la": "Arteria anorectalis media arteria rectalis media",
+"fr": "Artère anorectale moyenne"
+},
+{
+"id": 4341,
+"en": "Internal pudendal artery",
+"la": "Arteria pudendalis interna",
+"fr": "Artère pudendale interne"
+},
+{
+"id": 4354,
+"en": "Dorsal artery of penis",
+"la": "Arteria dorsalis penis",
+"fr": "Artère dorsale du pénis"
+},
+{
+"id": 4355,
+"en": "Inferior gluteal artery",
+"la": "Arteria glutea inferior",
+"fr": "Artère glutéale inférieure"
+},
+{
+"id": 4357,
+"en": "External iliac artery",
+"la": "Arteria iliaca externa",
+"fr": "Artère iliaque externe"
+},
+{
+"id": 4358,
+"en": "Inferior epigastric artery",
+"la": "Arteria epigastrica inferior",
+"fr": "Artère épigastrique inférieure"
+},
+{
+"id": 4364,
+"en": "Deep circumflex iliac artery",
+"la": "Arteria circumflexa iliaca profunda",
+"fr": "Artère circonflexe iliaque profonde"
+},
+{
+"id": 4991,
+"en": "Inferior vena cava",
+"la": "Vena cava inferior",
+"fr": "Veine cave inférieure"
+},
+{
+"id": 4992,
+"en": "Inferior phrenic veins",
+"la": "Venae phrenicae inferiores",
+"fr": "Veine phrénique inférieure"
+},
+{
+"id": 4993,
+"en": "Lumbar veins",
+"la": "Venae lumbales",
+"fr": "Veines lombaires"
+},
+{
+"id": 4994,
+"en": "Hepatic veins",
+"la": "Venae hepaticae",
+"fr": "Veines hépatiques"
+},
+{
+"id": 5021,
+"en": "Common iliac vein",
+"la": "Vena iliaca communis",
+"fr": "Veine iliaque commune"
+},
+{
+"id": 5024,
+"en": "Internal iliac vein",
+"la": "Vena iliaca interna",
+"fr": "Veine iliaque interne"
+},
+{
+"id": 5027,
+"en": "Obturator veins",
+"la": "Venae obturatoriae",
+"fr": "Veines obturatrices"
+},
+{
+"id": 5032,
+"en": "Internal pudendal vein",
+"la": "Vena pudendalis interna",
+"fr": "Veine pudendale interne"
+},
+{
+"id": 5039,
+"en": "Vesical venous plexus",
+"la": "Plexus venosus vesicalis",
+"fr": "Plexus veineux vésical"
+},
+{
+"id": 5047,
+"en": "Uterine venous plexus",
+"la": "Plexus venosus uterinus",
+"fr": "Plexus veineux utérin"
+},
+{
+"id": 5050,
+"en": "External iliac vein",
+"la": "Vena iliaca externa",
+"fr": "Veine iliaque externe"
+},
+{
+"id": 5092,
+"en": "Hepatic portal vein",
+"la": "Vena portae hepatis",
+"fr": "Veine porte du foie"
+},
+{
+"id": 5113,
+"en": "Superior mesenteric vein",
+"la": "Vena mesenterica superior",
+"fr": "Veine mésentérique supérieure"
+},
+{
+"id": 5123,
+"en": "Splenic vein",
+"la": "Vena splenica",
+"fr": "Veine splénique"
+},
+{
+"id": 5127,
+"en": "Inferior mesenteric vein",
+"la": "Vena mesenterica inferior",
+"fr": "Veine mésentérique inférieure"
+},
+{
+"id": 5130,
+"en": "Superior anorectal vein",
+"la": "Vena anorectalis superior",
+"fr": "Veine anorectale supérieure"
+},
+{
+"id": 5145,
+"en": "(Cisterna chyli)",
+"la": "(Cisterna chyli)",
+"fr": "(Citerne du chyle)"
+},
+{
+"id": 5159,
+"en": "Spleen",
+"la": "Lien",
+"fr": "Rate"
+},
+{
+"id": 5271,
+"en": "Lateral aortic nodes",
+"la": "Nodi aortici latérales",
+"fr": "Lymphonoeuds aortiques latéraux"
+},
+{
+"id": 5272,
+"en": "Pre-aortic nodes",
+"la": "Nodi preaortici",
+"fr": "Lymphonoeuds pré-aortiques"
+},
+{
+"id": 5273,
+"en": "Retro-aortic nodes",
+"la": "Nodi retroaortici",
+"fr": "Lymphonoeuds rétro-aortiques"
+},
+{
+"id": 5274,
+"en": "Intermediate lumbar nodes",
+"la": "Nodi lumbales intermedii",
+"fr": "Lymphonoeuds lombaux intermédiaires"
+},
+{
+"id": 5276,
+"en": "Lateral caval nodes",
+"la": "Nodi cavales latérales",
+"fr": "Lymphonoeuds caves latéraux"
+},
+{
+"id": 5277,
+"en": "Precaval nodes",
+"la": "Nodi precavales",
+"fr": "Lymphonoeuds précaves"
+},
+{
+"id": 5278,
+"en": "Retrocaval nodes",
+"la": "Nodi retrocavales",
+"fr": "Lymphonoeuds rétrocaves"
+},
+{
+"id": 5282,
+"en": "Coeliac nodes",
+"la": "Nodi coeliaci",
+"fr": "Lymphonoeuds coeliaques"
+},
+{
+"id": 5302,
+"en": "Superior mesenteric nodes",
+"la": "Nodi mesenterici superiores",
+"fr": "Lymphonoeuds mésentériques supérieurs"
+},
+{
+"id": 5312,
+"en": "Inferior mesenteric nodes",
+"la": "Nodi mesenterici inferiores",
+"fr": "Lymphonoeuds mésentériques inférieurs"
+},
+{
+"id": 5319,
+"en": "Common iliac nodes",
+"la": "Nodi iliaci communes",
+"fr": "Lymphonoeuds iliaques communs"
+},
+{
+"id": 5325,
+"en": "External iliac nodes",
+"la": "Nodi iliaci externi",
+"fr": "Lymphonoeuds iliaques externes"
+},
+{
+"id": 5333,
+"en": "Obturator nodes",
+"la": "Nodi obturatorii",
+"fr": "Lymphonoeuds obturateurs"
+},
+{
+"id": 5334,
+"en": "Internal iliac nodes",
+"la": "Nodi iliaci interni",
+"fr": "Lymphonoeuds iliaques internes"
+},
+{
+"id": 5348,
+"en": "Inguinal nodes",
+"la": "Nodi inguinales",
+"fr": "Lymphonoeuds inguinaux"
+},
+{
+"id": 6485,
+"en": "Subcostal nerve",
+"la": "Nervus subcostalis",
+"fr": "Nerf subcostal"
+},
+{
+"id": 6496,
+"en": "Iliohypogastric nerve",
+"la": "Nervus iliohypogastricus",
+"fr": "Nerf iliohypogastrique"
+},
+{
+"id": 6499,
+"en": "Ilio-inguinal nerve",
+"la": "Nervus ilioinguinalis",
+"fr": "Nerf ilio-inguinal"
+},
+{
+"id": 6504,
+"en": "Lumbosacral trunk",
+"la": "Truncus lumbosacralis",
+"fr": "Tronc lombosacral"
+},
+{
+"id": 6517,
+"en": "Lumbar plexus",
+"la": "Plexus lumbalis",
+"fr": "Plexus lombal"
+},
+{
+"id": 6521,
+"en": "Lateral femoral cutaneous nerve",
+"la": "Nervus cutaneus lateralis femoris",
+"fr": "Nerf cutané fémoral latéral"
+},
+{
+"id": 6522,
+"en": "Femoral nerve",
+"la": "Nervus femoralis",
+"fr": "Nerf fémoral"
+},
+{
+"id": 6529,
+"en": "Genitofemoral nerve",
+"la": "Nervus genitofemoralis",
+"fr": "Nerf génitofémoral"
+},
+{
+"id": 6532,
+"en": "Obturator nerve",
+"la": "Nervus obturatorius",
+"fr": "Nerf obturateur"
+},
+{
+"id": 6539,
+"en": "Sacral plexus",
+"la": "Plexus sacralis",
+"fr": "Plexus sacral"
+},
+{
+"id": 6554,
+"en": "Pudendal nerve",
+"la": "Nervus pudendalis",
+"fr": "Nerf pudendal"
+},
+{
+"id": 6569,
+"en": "Sciatic nerve",
+"la": "Nervus ischiadicus",
+"fr": "Nerf sciatique"
+},
+{
+"id": 6631,
+"en": "Greater thoracic splanchnic nerve",
+"la": "Nervus splanchnicus thoracicus major",
+"fr": "Grand nerf splanchnique thoracique"
+},
+{
+"id": 6685,
+"en": "Pelvic splanchnic nerves",
+"la": "Nervi splanchnici pelvici",
+"fr": "Nerfs splanchniques pelviens"
+},
+{
+"id": 6696,
+"en": "Coeliac plexus",
+"la": "Plexus coeliacus",
+"fr": "Plexus cœliaque"
+},
+{
+"id": 6702,
+"en": "Renal plexus",
+"la": "Plexus renalis",
+"fr": "Plexus rénal"
+},
+{
+"id": 6708,
+"en": "Intermesenteric plexus",
+"la": "Plexus intermesentericus",
+"fr": "Plexus intermésentérique"
+},
+{
+"id": 6711,
+"en": "Superior hypogastric plexus",
+"la": "Plexus hypogastricus superior",
+"fr": "Plexus hypogastrique supérieur"
+},
+{
+"id": 6714,
+"en": "Hypogastric nerve",
+"la": "Nervus hypogastricus",
+"fr": "Nerf hypogastrique"
+},
+{
+"id": 6715,
+"en": "Inferior hypogastric plexus",
+"la": "Plexus hypogastricus inferior",
+"fr": "Plexus hypogastrique inférieur"
+},
+{
+"id": 6725,
+"en": "Cavernous nerves of penis",
+"la": "Nervi cavernosi penis",
+"fr": "Nerfs caverneux du pénis"
+}
+]

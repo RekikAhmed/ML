@@ -1,0 +1,155 @@
+{
+ "id": "internal-iliac-vein",
+ "ta2": 5024,
+ "synonyms": [
+  "Veine hypogastrique"
+ ],
+ "description": [
+  {
+   "text": "Tronc veineux des viscères pelviens, de la région glutéale et du périnée.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Réunit les veines glutéales, obturatrice, pudendale interne, vésicales et rectale moyenne.",
+   "evidence": "image",
+   "targets": [
+    "obturator-vein",
+    "internal-pudendal-vein",
+    "vesical-venous-plexus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  },
+  {
+   "text": "Chez la femme, reçoit aussi les veines utérines et vaginales.",
+   "sex": "female",
+   "evidence": "image",
+   "targets": [
+    "uterine-venous-plexus"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Rejoint la veine iliaque externe pour former la veine iliaque commune.",
+   "evidence": "image",
+   "targets": [
+    "common-iliac-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right internal iliac vein"
+    ],
+    "L": [
+     "left internal iliac vein"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Blood_Vasculature/VH_F_internal_iliac_vein_R"
+    ],
+    "L": [
+     "VH_F_Blood_Vasculature/VH_F_internal_iliac_vein_L"
+    ]
+   },
+   "note": "Segment court (z 55 à 100 mm)."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "path",
+  "relations",
+  "surgicalRisks",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "379",
+   "page": 408
+  }
+ ]
+}

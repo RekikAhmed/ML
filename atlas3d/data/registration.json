@@ -1,0 +1,103 @@
+{
+ "zanatomy": {
+  "target": "bp3d",
+  "method": "similitude, plus proches points sur le squelette",
+  "scale": 0.9618266909258434,
+  "rotation": [
+   [
+    0.9999953683328482,
+    0.0013832384314060163,
+    -0.002711081757095915
+   ],
+   [
+    -0.0015244045400960836,
+    0.9986050455753867,
+    -0.05277915442841012
+   ],
+   [
+    0.0026342937668207295,
+    0.05278304275827319,
+    0.998602528984144
+   ]
+  ],
+  "translation": [
+   2.265458086452526,
+   -39.5674293498337,
+   -17.0412812438351
+  ],
+  "rotationDegrees": 3.031,
+  "errorsMm": {
+   "right hip bone": {
+    "use": "calcul",
+    "median": 4.57,
+    "p95": 11.78
+   },
+   "left hip bone": {
+    "use": "calcul",
+    "median": 4.62,
+    "p95": 12.21
+   },
+   "first lumbar vertebra": {
+    "use": "calcul",
+    "median": 1.88,
+    "p95": 3.5
+   },
+   "third lumbar vertebra": {
+    "use": "calcul",
+    "median": 1.88,
+    "p95": 3.42
+   },
+   "fifth lumbar vertebra": {
+    "use": "calcul",
+    "median": 2.08,
+    "p95": 3.49
+   },
+   "twelfth thoracic vertebra": {
+    "use": "calcul",
+    "median": 2.17,
+    "p95": 4.24
+   },
+   "right kidney": {
+    "use": "contrôle",
+    "median": 5.22,
+    "p95": 13.35
+   },
+   "left kidney": {
+    "use": "contrôle",
+    "median": 5.06,
+    "p95": 13.49
+   },
+   "abdominal aorta": {
+    "use": "contrôle",
+    "median": 3.95,
+    "p95": 21.63
+   },
+   "right ureter": {
+    "use": "contrôle",
+    "median": 10.16,
+    "p95": 33.49
+   },
+   "left ureter": {
+    "use": "contrôle",
+    "median": 10.94,
+    "p95": 36.99
+   },
+   "urinary bladder": {
+    "use": "contrôle",
+    "median": 7.74,
+    "p95": 16.73
+   },
+   "prostate": {
+    "use": "contrôle",
+    "median": 8.86,
+    "p95": 17.03
+   },
+   "liver": {
+    "use": "contrôle",
+    "median": 4.71,
+    "p95": 28.75
+   }
+  },
+  "conclusion": "Recalage global insuffisant : les organes de Z-Anatomy ont été déplacés les uns par rapport aux autres. Aucun rapport n'est mesuré entre deux sources. Recalage local, structure par structure, à faire et à mesurer aux étapes 2 à 4."
+ }
+}

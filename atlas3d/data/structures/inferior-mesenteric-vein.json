@@ -1,0 +1,212 @@
+{
+ "id": "inferior-mesenteric-vein",
+ "ta2": 5127,
+ "synonyms": [
+  "VMI"
+ ],
+ "description": [
+  {
+   "text": "Veine du côlon gauche, du sigmoïde et du haut rectum.",
+   "evidence": "image",
+   "targets": [
+    "descending-colon",
+    "sigmoid-colon"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    },
+    {
+     "type": "atlas",
+     "plate": "292",
+     "page": 316
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Prolonge la veine rectale supérieure et reçoit les veines sigmoïdiennes et colique gauche.",
+   "evidence": "image",
+   "targets": [
+    "superior-rectal-vein",
+    "sigmoid-colon",
+    "descending-colon"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Monte à gauche de l'artère mésentérique inférieure.",
+   "evidence": "image",
+   "targets": [
+    "inferior-mesenteric-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "292",
+     "page": 316
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Rejoint la veine splénique derrière le pancréas dans l'atlas.",
+   "evidence": "image",
+   "targets": [
+    "splenic-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    },
+    {
+     "type": "atlas",
+     "plate": "292",
+     "page": 316
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "inferior-mesenteric-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "292",
+      "page": 316
+     }
+    ]
+   }
+  ],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Fin dans la veine splénique",
+   "frequency": "47,5 %",
+   "population": "200 sujets de 1 à 20 ans",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42513557",
+     "doi": "10.3390/jcm15145643",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Fin dans la veine mésentérique supérieure",
+   "frequency": "29,5 %",
+   "population": "200 sujets de 1 à 20 ans",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42513557",
+     "doi": "10.3390/jcm15145643",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Fin au confluent splénomésentérique",
+   "frequency": "23,0 %",
+   "population": "200 sujets de 1 à 20 ans",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "42513557",
+     "doi": "10.3390/jcm15145643",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "inferior mesenteric vein"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Blood_Vasculature/VH_F_inferior_mesenteric_vein"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "289",
+   "page": 313
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "292",
+   "page": 316
+  },
+  {
+   "plate": "379",
+   "page": 408
+  }
+ ],
+ "notes": [
+  "Terminaison dans la veine splénique dans l'atlas, mais 47,5 % seulement des cas dans PMID 42513557."
+ ]
+}

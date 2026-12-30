@@ -1,0 +1,138 @@
+{
+ "id": "artery-ductus-deferens",
+ "ta2": 4318,
+ "synonyms": [
+  "Artère déférentielle"
+ ],
+ "description": [
+  {
+   "text": "Petite artère satellite du conduit déférent.",
+   "evidence": "image",
+   "targets": [
+    "ductus-deferens"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    },
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît avec l'artère vésicale inférieure selon l'atlas.",
+   "evidence": "label",
+   "targets": [
+    "inferior-vesical-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Suit le conduit déférent jusque dans le cordon spermatique.",
+   "evidence": "image",
+   "targets": [
+    "ductus-deferens",
+    "spermatic-cord"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se distribue au conduit déférent.",
+   "evidence": "image",
+   "targets": [
+    "ductus-deferens"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "249",
+     "page": 273
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "relations",
+  "surgicalRisks",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "249",
+   "page": 273
+  },
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "383",
+   "page": 412
+  }
+ ],
+ "notes": [
+  "Le rang exact d'origine varie selon les sources ; seule la disposition de l'atlas est notée.",
+  "Aucun maillage masculin exploitable dans bp3d ni zanatomy."
+ ]
+}

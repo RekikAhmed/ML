@@ -1,0 +1,115 @@
+{
+ "id": "prostate-central-zone",
+ "ta2": null,
+ "synonyms": [
+  "zone centrale"
+ ],
+ "description": [
+  {
+   "text": "Elle représente environ 25 % de la prostate glandulaire ; ses conduits naissent près des orifices des conduits éjaculateurs, les suivent vers le haut et se ramifient près de la base.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7279811",
+     "doi": "10.1002/pros.2990020105",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "ejaculatory-duct",
+    "prostate"
+   ]
+  },
+  {
+   "text": "Son bord latéral se fond dans la zone périphérique.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "7279811",
+     "doi": "10.1002/pros.2990020105",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "prostate-peripheral-zone"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "prostate-anterior-stroma",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "7279811",
+      "doi": "10.1002/pros.2990020105",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "prostate-peripheral-zone",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "7279811",
+      "doi": "10.1002/pros.2990020105",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ]
+ },
+ "plates": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "hubmap_m",
+   "objects": {
+    "M": [
+     "VH_M_Prostate/VH_M_central_zone_of_prostate_L",
+     "VH_M_Prostate/VH_M_central_zone_of_prostate_R"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "dimensions"
+ ],
+ "notes": [
+  "L'atlas ne montre pas cette zone ; TA2 n'a pas d'entrée exacte."
+ ]
+}

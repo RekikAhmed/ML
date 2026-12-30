@@ -1,0 +1,356 @@
+{
+ "id": "common-bile-duct",
+ "ta2": 3103,
+ "synonyms": [
+  "Canal cholédoque",
+  "Conduit biliaire commun"
+ ],
+ "description": [
+  {
+   "text": "Conduit formé par la réunion des conduits hépatique commun et cystique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    }
+   ],
+   "targets": [
+    "common-hepatic-duct",
+    "cystic-duct"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Diamètre le plus large, échographie",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "6403584",
+     "doi": "10.1002/jcu.1870110106",
+     "read": "abstract"
+    }
+   ],
+   "value": 2.8,
+   "sd": 1.2,
+   "population": "830 donneurs de sang"
+  },
+  {
+   "label": "Diamètre moyen, échographie",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "14510259",
+     "doi": "10.7863/jum.2003.22.9.879",
+     "read": "abstract"
+    }
+   ],
+   "value": 3.66,
+   "sd": 1.15,
+   "population": "251 adultes de 20 à 94 ans, Israël"
+  },
+  {
+   "label": "Diamètre, 95e percentile avant 65 ans, cholangio-IRM",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36828626",
+     "doi": "10.1136/gutjnl-2021-326106",
+     "read": "abstract"
+    }
+   ],
+   "value": 8,
+   "population": "938 sujets sains, Poméranie"
+  },
+  {
+   "label": "Diamètre, 95e percentile dès 65 ans, cholangio-IRM",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "36828626",
+     "doi": "10.1136/gutjnl-2021-326106",
+     "read": "abstract"
+    }
+   ],
+   "value": 11,
+   "population": "938 sujets sains, Poméranie"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15695944",
+     "read": "abstract"
+    }
+   ],
+   "value": 76.7,
+   "sd": 5.8,
+   "population": "Cadavres, Bangladesh"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "duodenum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "280",
+      "page": 304
+     }
+    ],
+    "note": "partie supérieure"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "portal-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "280",
+      "page": 304
+     }
+    ],
+    "note": "dans le ligament hépato-duodénal"
+   },
+   {
+    "target": "inferior-vena-cava",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "286",
+      "page": 310
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "proper-hepatic-artery",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "265",
+      "page": 289
+     },
+     {
+      "type": "atlas",
+      "plate": "278",
+      "page": 302
+     },
+     {
+      "type": "atlas",
+      "plate": "280",
+      "page": 304
+     }
+    ]
+   },
+   {
+    "target": "portal-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "294",
+      "page": 318
+     }
+    ],
+    "note": "le conduit est à droite de la veine"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "duodenum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "280",
+      "page": 304
+     }
+    ],
+    "note": "partie descendante"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "text": "Réunion des conduits cystique et hépatique commun.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend dans le ligament hépato-duodénal, passe derrière la partie supérieure du duodénum, puis sur ou dans la face postérieure de la tête du pancréas.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    },
+    {
+     "type": "atlas",
+     "plate": "286",
+     "page": 310
+    }
+   ],
+   "targets": [
+    "lesser-omentum",
+    "duodenum",
+    "pancreas"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Rejoint le conduit pancréatique dans l'ampoule hépato-pancréatique et s'ouvre à la papille duodénale majeure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "280",
+     "page": 304
+    }
+   ],
+   "targets": [
+    "pancreatic-duct",
+    "duodenum"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Nœuds hépatiques, le long du conduit, puis nœuds cœliaques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "294",
+     "page": 318
+    }
+   ],
+   "targets": [
+    "coeliac-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus hépatique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "306",
+     "page": 331
+    }
+   ],
+   "targets": [
+    "coeliac-plexus"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sphincter long",
+   "frequency": "3 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "18592141",
+     "doi": "10.1007/s11547-008-0298-x",
+     "read": "abstract"
+    }
+   ],
+   "population": "350 patients, cholangio-IRM"
+  }
+ ],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "265",
+   "page": 289
+  },
+  {
+   "plate": "278",
+   "page": 302
+  },
+  {
+   "plate": "280",
+   "page": 304
+  },
+  {
+   "plate": "286",
+   "page": 310
+  },
+  {
+   "plate": "294",
+   "page": 318
+  },
+  {
+   "plate": "306",
+   "page": 331
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "common hepatic duct"
+    ]
+   },
+   "note": "Même maillage FJ3079 que le conduit hépatique commun : prendre la partie située sous l'abouchement du cystique (z 1079 à 1091)."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Biliary_Tree/VH_F_common_bile_duct"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "L'atlas emploie deux noms pour ce conduit : « cholédoque » (planches 280, 281, 286) et « conduit biliaire commun » (265, 266, 270, 277, 278).",
+  "Limite supérieure du diamètre discordante : aucun conduit de plus de 7 mm chez 830 donneurs de sang (échographie, 1983) ; 95e percentile à 8 puis 11 mm en cholangio-IRM. Non tranché."
+ ]
+}

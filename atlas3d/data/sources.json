@@ -1,0 +1,97 @@
+[
+ {
+  "id": "bp3d",
+  "name": "BodyParts3D 4.0",
+  "role": "base masculine",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+  "files": {
+   "partof_BP3D_4.0_obj_99.zip": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+   "isa_BP3D_4.0_obj_99.zip": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793"
+  },
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licenceRead": "2026-12-29",
+  "attribution": "BodyParts3D, © The Database Center for Life Science, CC BY 4.0",
+  "origin": "IRM à 2 mm d'un volontaire masculin, complétée par des illustrateurs",
+  "maxConfidence": "B",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "18835852",
+    "doi": "10.1093/nar/gkn613",
+    "read": "fulltext"
+   }
+  ],
+  "notes": [
+   "Les 1 258 fichiers communs aux deux archives ont une géométrie strictement identique (contrôle du 2026-12-30) ; seul l'en-tête diffère."
+  ]
+ },
+ {
+  "id": "zanatomy",
+  "name": "Z-Anatomy",
+  "role": "complément masculin",
+  "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+  "commit": "eac6a02a",
+  "files": {
+   "Z-Anatomy.zip": "e029688545627bd0214b269e1063143abb580aad72b2c2445d6d8a9a0d9da736"
+  },
+  "licence": "CC BY-SA 4.0 avant 2027, CC BY-NC-SA 4.0 à partir de 2027",
+  "licenceUrl": "https://docs.google.com/document/d/1peWW_7IiVgTTAwcI_auv38YSJ6qGWRuTMxzzhkRpXIk/edit",
+  "licenceRead": "2026-12-29",
+  "attribution": "Z-Anatomy, dérivé de BodyParts3D © The Database Center for Life Science",
+  "origin": "dérivé de BodyParts3D, complété à la main par ses auteurs",
+  "maxConfidence": "B",
+  "refs": [],
+  "notes": [
+   "Deux textes de licence différents : le document en ligne (ci-dessus) et le texte embarqué dans Startup.blend, qui indique CC BY-SA 2.1 Japon pour la part issue de BodyParts3D.",
+   "Le modèle de rein cité par le document en ligne est CC BY-NC 4.0 : ne pas utiliser les reins de Z-Anatomy.",
+   "La table TA2.csv de ce dépôt fournit les identifiants et noms latins."
+  ]
+ },
+ {
+  "id": "hubmap_f",
+  "name": "HuBMAP CCF 3D Reference Object Library, femme, v1.2",
+  "role": "base féminine",
+  "url": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library",
+  "commit": "f1a3a63f",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/blob/main/LICENSE",
+  "licenceRead": "2026-12-29",
+  "attribution": "HuBMAP CCF 3D Reference Object Library, CC BY 4.0",
+  "origin": "Visible Human Female, objets remodelés",
+  "maxConfidence": "B",
+  "refs": [],
+  "notes": []
+ },
+ {
+  "id": "hubmap_m",
+  "name": "HuBMAP CCF 3D Reference Object Library, homme, v1.2",
+  "role": "pièces isolées (zones de la prostate, calices)",
+  "url": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library",
+  "commit": "f1a3a63f",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://github.com/hubmapconsortium/ccf-3d-reference-object-library/blob/main/LICENSE",
+  "licenceRead": "2026-12-29",
+  "attribution": "HuBMAP CCF 3D Reference Object Library, CC BY 4.0",
+  "origin": "Visible Human Male, objets remodelés",
+  "maxConfidence": "B",
+  "refs": [],
+  "notes": [
+   "Noms des artères rénales droite et gauche probablement échangés : ces objets sont interdits d'usage.",
+   "Recalage sur BodyParts3D à faire et à mesurer en mm (étapes 2 et 3)."
+  ]
+ },
+ {
+  "id": "ta2",
+  "name": "Table TA2.csv du dépôt Z-Anatomy (Terminologia Anatomica, 2e édition)",
+  "role": "identifiants et noms latins ; seules les lignes utilisées sont conservées dans data/ta2.json",
+  "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+  "licence": "celle de Z-Anatomy",
+  "licenceUrl": "voir zanatomy",
+  "licenceRead": "2026-12-29",
+  "attribution": "Z-Anatomy",
+  "notes": [
+   "Ajouter un terme : reprendre la ligne dans TA2.csv."
+  ]
+ }
+]

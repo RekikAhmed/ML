@@ -1,0 +1,416 @@
+{
+ "id": "appendix",
+ "ta2": 2976,
+ "synonyms": [
+  "Appendice vermiculaire"
+ ],
+ "description": [
+  {
+   "text": "Diverticule du caecum, porté par un méso-appendice qui contient ses vaisseaux et nerfs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "273",
+     "page": 297
+    },
+    {
+     "type": "atlas",
+     "plate": "275",
+     "page": 299
+    },
+    {
+     "type": "atlas",
+     "plate": "301",
+     "page": 325
+    }
+   ],
+   "targets": [
+    "caecum"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Point de McBurney : repère situé sur la ligne spino-ombilicale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "275",
+     "page": 299
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25938112",
+     "doi": "10.1155/2014/871048",
+     "read": "abstract"
+    }
+   ],
+   "value": 76.5,
+   "sd": 23.6,
+   "population": "48 cadavres, Kenya"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37691509",
+     "doi": "10.5603/fm.96443",
+     "read": "abstract"
+    }
+   ],
+   "value": 73.7,
+   "sd": 16.7,
+   "population": "47 cadavres, Inde du Nord"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "6881534",
+     "read": "abstract"
+    }
+   ],
+   "value": 95,
+   "population": "100 cadavres, Uttar Pradesh",
+   "sex": "male"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "6881534",
+     "read": "abstract"
+    }
+   ],
+   "value": 87,
+   "population": "100 cadavres, Uttar Pradesh",
+   "sex": "female"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "263369",
+     "read": "abstract"
+    }
+   ],
+   "value": 120,
+   "population": "103 cadavres, Zambie",
+   "sex": "male"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "263369",
+     "read": "abstract"
+    }
+   ],
+   "value": 114,
+   "population": "103 cadavres, Zambie",
+   "sex": "female"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Face médiale du caecum, sous l'orifice iléal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "274",
+     "page": 298
+    }
+   ],
+   "targets": [
+    "caecum",
+    "ileum"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Très variable : positions sous-hépatique à pelvienne représentées.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "275",
+     "page": 299
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Extrémité libre.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "275",
+     "page": 299
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artère appendiculaire, issue de l'iléo-colique, dans le méso-appendice.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "273",
+     "page": 297
+    }
+   ],
+   "targets": [
+    "ileocolic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veine appendiculaire, vers l'iléo-colique puis la mésentérique supérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds appendiculaires, puis iléo-coliques et mésentériques supérieurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "296",
+     "page": 320
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-nodes"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Nerfs appendiculaires dans le méso-appendice, venus du plexus mésentérique supérieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "301",
+     "page": 325
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Position rétrocaecale",
+   "frequency": "48,9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37691509",
+     "doi": "10.5603/fm.96443",
+     "read": "abstract"
+    }
+   ],
+   "population": "47 cadavres, Inde du Nord"
+  },
+  {
+   "name": "Position pelvienne",
+   "frequency": "27,7 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37691509",
+     "doi": "10.5603/fm.96443",
+     "read": "abstract"
+    }
+   ],
+   "population": "47 cadavres, Inde du Nord"
+  },
+  {
+   "name": "Position rétrocaecale ou rétrocolique",
+   "frequency": "58 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "6881534",
+     "read": "abstract"
+    }
+   ],
+   "population": "100 cadavres, Uttar Pradesh"
+  },
+  {
+   "name": "Position pelvienne",
+   "frequency": "43,6 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "263369",
+     "read": "abstract"
+    }
+   ],
+   "population": "103 cadavres, Zambie"
+  },
+  {
+   "name": "Position rétrocaecale",
+   "frequency": "20,3 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "263369",
+     "read": "abstract"
+    }
+   ],
+   "population": "103 cadavres, Zambie"
+  },
+  {
+   "name": "Position rétrocaecale chez l'homme",
+   "frequency": "27 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25938112",
+     "doi": "10.1155/2014/871048",
+     "read": "abstract"
+    }
+   ],
+   "population": "Kenya"
+  },
+  {
+   "name": "Position sous-iléale chez la femme",
+   "frequency": "36,4 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25938112",
+     "doi": "10.1155/2014/871048",
+     "read": "abstract"
+    }
+   ],
+   "population": "Kenya"
+  },
+  {
+   "name": "Artère appendiculaire accessoire",
+   "frequency": "29,8 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37691509",
+     "doi": "10.5603/fm.96443",
+     "read": "abstract"
+    }
+   ],
+   "population": "47 cadavres, Inde du Nord"
+  },
+  {
+   "name": "Plus d'une artère appendiculaire",
+   "frequency": "39 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "6881534",
+     "read": "abstract"
+    }
+   ],
+   "population": "100 cadavres, Uttar Pradesh"
+  }
+ ],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "273",
+   "page": 297
+  },
+  {
+   "plate": "274",
+   "page": 298
+  },
+  {
+   "plate": "275",
+   "page": 299
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "296",
+   "page": 320
+  },
+  {
+   "plate": "301",
+   "page": 325
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "appendix"
+    ]
+   },
+   "note": "Une seule position représentée ; elle varie beaucoup."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "SBU_F_Intestine_Large/VH_F_vermiform_appendix"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "relations",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Séries discordantes : la position dominante est rétrocaecale en Inde et pelvienne en Zambie. Non tranché.",
+  "Rapports non renseignés : ils dépendent de la position."
+ ]
+}

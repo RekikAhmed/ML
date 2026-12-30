@@ -1,0 +1,449 @@
+{
+ "id": "uterus",
+ "ta2": 3500,
+ "synonyms": [
+  "matrice"
+ ],
+ "description": [
+  {
+   "text": "Organe musculaire impair entre la vessie et le rectum ; il comprend un fond, un corps, un isthme et un col.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    },
+    {
+     "type": "atlas",
+     "plate": "355",
+     "page": 384
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder",
+    "rectum",
+    "uterine-cervix"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "longueur (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16212222",
+     "read": "abstract"
+    }
+   ],
+   "value": 86.6,
+   "sex": "female",
+   "population": "231 femmes de 15 à 45 ans, Iran"
+  },
+  {
+   "label": "largeur (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16212222",
+     "read": "abstract"
+    }
+   ],
+   "value": 49.6,
+   "sex": "female",
+   "population": "231 femmes de 15 à 45 ans, Iran"
+  },
+  {
+   "label": "diamètre antéro-postérieur (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16212222",
+     "read": "abstract"
+    }
+   ],
+   "value": 40.6,
+   "sex": "female",
+   "population": "231 femmes de 15 à 45 ans, Iran"
+  },
+  {
+   "label": "longueur, nullipares (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16212222",
+     "read": "abstract"
+    }
+   ],
+   "value": 72.8,
+   "sex": "female",
+   "population": "nullipares, même série"
+  },
+  {
+   "label": "largeur, nullipares (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16212222",
+     "read": "abstract"
+    }
+   ],
+   "value": 42.8,
+   "sex": "female",
+   "population": "nullipares, même série"
+  },
+  {
+   "label": "diamètre antéro-postérieur, nullipares (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16212222",
+     "read": "abstract"
+    }
+   ],
+   "value": 32.4,
+   "sex": "female",
+   "population": "nullipares, même série"
+  },
+  {
+   "label": "longueur moyenne à 40 ans (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23754297",
+     "doi": "10.1002/uog.12538",
+     "read": "abstract"
+    }
+   ],
+   "value": 72.0,
+   "sex": "female",
+   "population": "base de 5466 utérus hors grossesse"
+  },
+  {
+   "label": "longueur moyenne à 80 ans (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23754297",
+     "doi": "10.1002/uog.12538",
+     "read": "abstract"
+    }
+   ],
+   "value": 42.0,
+   "sex": "female",
+   "population": "base de 5466 utérus hors grossesse"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Artère utérine, anastomosée avec l'artère ovarique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterine-artery",
+    "ovarian-artery"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "Plexus veineux utérin, à la base du ligament large.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "354",
+     "page": 383
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "uterine-venous-plexus"
+   ]
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Plexus utérovaginal ; les fibres sensitives du corps et du fond suivent le sympathique vers T11 et T12 (L1).",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "392",
+     "page": 421
+    },
+    {
+     "type": "atlas",
+     "plate": "394",
+     "page": 423
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "inferior-hypogastric-plexus",
+    "hypogastric-nerve"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "name": "Malformation congénitale de l'utérus",
+   "frequency": "5,5 % (intervalle 3,5 à 8,5 %)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21705770",
+     "doi": "10.1093/humupd/dmr028",
+     "read": "abstract"
+    }
+   ],
+   "population": "femmes non sélectionnées, revue systématique"
+  },
+  {
+   "name": "Utérus arqué",
+   "frequency": "3,9 % (intervalle 2,1 à 7,1 %)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21705770",
+     "doi": "10.1093/humupd/dmr028",
+     "read": "abstract"
+    }
+   ],
+   "population": "femmes non sélectionnées, revue systématique"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Plaie urinaire dans 0,73 % des hystérectomies laparoscopiques.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24462595",
+     "doi": "10.1016/j.jmig.2014.01.006",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "urinary-bladder",
+    "ureter"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "vesicouterine-pouch",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     },
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "urinary-bladder",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     },
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "rectouterine-pouch",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     },
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "rectum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "344",
+      "page": 373
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "uterine-cervix",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "355",
+      "page": 384
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "vagina",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "broad-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "354",
+      "page": 383
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "uterine-tube",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "355",
+      "page": 384
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "ovarian-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "355",
+      "page": 384
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "round-ligament-uterus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "353",
+      "page": 382
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "348",
+   "page": 377
+  },
+  {
+   "plate": "353",
+   "page": 382
+  },
+  {
+   "plate": "354",
+   "page": 383
+  },
+  {
+   "plate": "355",
+   "page": 384
+  },
+  {
+   "plate": "384",
+   "page": 413
+  },
+  {
+   "plate": "392",
+   "page": 421
+  },
+  {
+   "plate": "394",
+   "page": 423
+  }
+ ],
+ "meshes": [
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Uterus/VH_F_fundus_of_uterus",
+     "VH_F_Uterus/VH_F_body_of_uterus",
+     "VH_F_Uterus/VH_F_lower_uterine_segment",
+     "VH_F_Uterus/VH_F_cornua"
+    ]
+   },
+   "note": "Col exclu : il a sa propre fiche."
+  }
+ ],
+ "undocumented": [
+  "lymphatic"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "La longueur varie selon l'âge et la parité ; les deux séries diffèrent (87 mm contre 72 mm à 40 ans).",
+  "Nœuds lymphatiques : la planche 386 les nomme sans préciser le territoire utérin."
+ ]
+}

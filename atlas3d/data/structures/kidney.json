@@ -1,0 +1,903 @@
+{
+ "id": "kidney",
+ "ta2": 3358,
+ "synonyms": [
+  "ren"
+ ],
+ "description": [
+  {
+   "text": "Organe pair rétropéritonéal ; ses bords latéral et médial et ses deux pôles sont nommés, le hile s'ouvre sur le bord médial.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "renal-hilum"
+   ]
+  },
+  {
+   "text": "À la coupe : capsule fibreuse, cortex, pyramides de la médulla séparées par des colonnes, papilles coiffées par les calices mineurs.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "minor-calyces"
+   ]
+  },
+  {
+   "text": "Le rein gauche est plus haut que le droit.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "309",
+     "page": 334
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "longueur (médiane, échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8416654",
+     "doi": "10.2214/ajr.160.1.8416654",
+     "read": "abstract"
+    }
+   ],
+   "value": 109.0,
+   "side": "R",
+   "population": "665 adultes volontaires danois"
+  },
+  {
+   "label": "longueur (médiane, échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8416654",
+     "doi": "10.2214/ajr.160.1.8416654",
+     "read": "abstract"
+    }
+   ],
+   "value": 112.0,
+   "side": "L",
+   "population": "665 adultes volontaires danois"
+  },
+  {
+   "label": "volume (médiane, échographie)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8416654",
+     "doi": "10.2214/ajr.160.1.8416654",
+     "read": "abstract"
+    }
+   ],
+   "value": 134.0,
+   "side": "R",
+   "population": "665 adultes volontaires danois"
+  },
+  {
+   "label": "volume (médiane, échographie)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8416654",
+     "doi": "10.2214/ajr.160.1.8416654",
+     "read": "abstract"
+    }
+   ],
+   "value": 146.0,
+   "side": "L",
+   "population": "665 adultes volontaires danois"
+  },
+  {
+   "label": "longueur (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23272438",
+     "read": "abstract"
+    }
+   ],
+   "value": 101.6,
+   "sd": 8.9,
+   "side": "R",
+   "population": "4035 adultes pakistanais"
+  },
+  {
+   "label": "longueur (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23272438",
+     "read": "abstract"
+    }
+   ],
+   "value": 102.7,
+   "sd": 9.2,
+   "side": "L",
+   "population": "4035 adultes pakistanais"
+  },
+  {
+   "label": "largeur (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23272438",
+     "read": "abstract"
+    }
+   ],
+   "value": 42.7,
+   "sd": 7.1,
+   "side": "R",
+   "population": "4035 adultes pakistanais"
+  },
+  {
+   "label": "largeur (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23272438",
+     "read": "abstract"
+    }
+   ],
+   "value": 47.6,
+   "sd": 7.0,
+   "side": "L",
+   "population": "4035 adultes pakistanais"
+  },
+  {
+   "label": "épaisseur du parenchyme (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23272438",
+     "read": "abstract"
+    }
+   ],
+   "value": 14.4,
+   "sd": 2.9,
+   "side": "R",
+   "population": "4035 adultes pakistanais"
+  },
+  {
+   "label": "épaisseur du parenchyme (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23272438",
+     "read": "abstract"
+    }
+   ],
+   "value": 15.1,
+   "sd": 3.1,
+   "side": "L",
+   "population": "4035 adultes pakistanais"
+  },
+  {
+   "label": "épaisseur du rein (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38875368",
+     "doi": "10.1097/MD.0000000000038607",
+     "read": "abstract"
+    }
+   ],
+   "value": 41.0,
+   "side": "R",
+   "population": "95 adultes, Jazan, Arabie saoudite"
+  },
+  {
+   "label": "épaisseur du rein (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38875368",
+     "doi": "10.1097/MD.0000000000038607",
+     "read": "abstract"
+    }
+   ],
+   "value": 41.0,
+   "side": "L",
+   "population": "95 adultes, Jazan, Arabie saoudite"
+  },
+  {
+   "label": "largeur (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38875368",
+     "doi": "10.1097/MD.0000000000038607",
+     "read": "abstract"
+    }
+   ],
+   "value": 50.9,
+   "side": "R",
+   "population": "95 adultes, Jazan, Arabie saoudite"
+  },
+  {
+   "label": "largeur (échographie)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38875368",
+     "doi": "10.1097/MD.0000000000038607",
+     "read": "abstract"
+    }
+   ],
+   "value": 50.9,
+   "side": "L",
+   "population": "95 adultes, Jazan, Arabie saoudite"
+  },
+  {
+   "label": "volume (scanner)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33510517",
+     "doi": "10.33314/jnhrc.v18i4.3024",
+     "read": "abstract"
+    }
+   ],
+   "value": 120.52,
+   "sd": 26.84,
+   "side": "R",
+   "sex": "male",
+   "population": "adultes, scanner, Népal (261 sujets des deux sexes)"
+  },
+  {
+   "label": "volume (scanner)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33510517",
+     "doi": "10.33314/jnhrc.v18i4.3024",
+     "read": "abstract"
+    }
+   ],
+   "value": 121.0,
+   "sd": 27.23,
+   "side": "L",
+   "sex": "male",
+   "population": "adultes, scanner, Népal (261 sujets des deux sexes)"
+  },
+  {
+   "label": "volume (scanner)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33510517",
+     "doi": "10.33314/jnhrc.v18i4.3024",
+     "read": "abstract"
+    }
+   ],
+   "value": 110.11,
+   "sd": 21.79,
+   "side": "R",
+   "sex": "female",
+   "population": "adultes, scanner, Népal (261 sujets des deux sexes)"
+  },
+  {
+   "label": "volume (scanner)",
+   "unit": "cm3",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33510517",
+     "doi": "10.33314/jnhrc.v18i4.3024",
+     "read": "abstract"
+    }
+   ],
+   "value": 111.15,
+   "sd": 22.34,
+   "side": "L",
+   "sex": "female",
+   "population": "adultes, scanner, Népal (261 sujets des deux sexes)"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Artère rénale, divisée en branches antérieures et postérieure qui donnent les artères segmentaires.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "renal-artery",
+    "renal-artery-anterior-division",
+    "renal-artery-posterior-division",
+    "renal-segmental-arteries"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veine rénale, qui rejoint la veine cave inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "renal-vein",
+    "inferior-vena-cava"
+   ]
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Vers les nœuds latéraux aortiques, avant et après la veine cave et sur le côté de l'aorte, puis les troncs lombaux et la citerne du chyle.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "lateral-aortic-nodes",
+    "cisterna-chyli"
+   ]
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus rénal, qui suit l'artère rénale ; le schéma d'innervation montre les niveaux T10 à L1.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    },
+    {
+     "type": "atlas",
+     "plate": "320",
+     "page": 345
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "renal-plexus",
+    "renal-artery"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "name": "Lobulation fœtale visible à la surface chez l'enfant",
+   "frequency": null,
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    }
+   ]
+  },
+  {
+   "name": "Rein en fer à cheval",
+   "frequency": "1 pour 400 à 600",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33885034",
+     "doi": "10.1097/MPH.0000000000002165",
+     "read": "abstract"
+    }
+   ],
+   "population": "chiffre cité en introduction d'un cas clinique"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Une plèvre est ouverte dans 24,9 % des abords lombaires ; la résection d'une côte augmente ce risque.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8583591",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "rib-11",
+    "rib-12"
+   ]
+  },
+  {
+   "text": "Le côlon passe derrière le rein chez 1,9 % des patients sur le dos et 10,0 % sur le ventre : risque de plaie colique lors d'une ponction percutanée.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "3797658",
+     "doi": "10.1148/radiology.162.2.3797658",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "ascending-colon",
+    "descending-colon"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "renal-fascia-anterior",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "perirenal-fat",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "liver",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "evidence": "label",
+    "side": "R"
+   },
+   {
+    "target": "duodenum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "evidence": "label",
+    "side": "R"
+   },
+   {
+    "target": "ascending-colon",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "329",
+      "page": 354
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "stomach",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "evidence": "label",
+    "side": "L"
+   },
+   {
+    "target": "spleen",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "evidence": "label",
+    "side": "L"
+   },
+   {
+    "target": "pancreas",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "evidence": "label",
+    "side": "L"
+   },
+   {
+    "target": "transverse-mesocolon",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "evidence": "label",
+    "side": "L"
+   },
+   {
+    "target": "descending-colon",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "evidence": "label",
+    "side": "L"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "perirenal-fat",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "renal-fascia-posterior",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "pararenal-fat",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "diaphragm",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "309",
+      "page": 334
+     }
+    ],
+    "evidence": "label"
+   },
+   {
+    "target": "quadratus-lumborum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "309",
+      "page": 334
+     }
+    ],
+    "evidence": "label"
+   },
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "309",
+      "page": 334
+     }
+    ],
+    "evidence": "label"
+   },
+   {
+    "target": "transversus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "309",
+      "page": 334
+     }
+    ],
+    "evidence": "label"
+   },
+   {
+    "target": "rib-12",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "309",
+      "page": 334
+     }
+    ],
+    "evidence": "label"
+   },
+   {
+    "target": "rib-11",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "309",
+      "page": 334
+     }
+    ],
+    "evidence": "label",
+    "side": "L"
+   },
+   {
+    "target": "subcostal-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "309",
+      "page": 334
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "iliohypogastric-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "309",
+      "page": 334
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "ilioinguinal-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "309",
+      "page": 334
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "adrenal-gland",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "renal-pelvis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "ureter",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "inferior-vena-cava",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "liver",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "328",
+      "page": 353
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "spleen",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "328",
+      "page": 353
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "308",
+   "page": 333
+  },
+  {
+   "plate": "309",
+   "page": 334
+  },
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "311",
+   "page": 336
+  },
+  {
+   "plate": "312",
+   "page": 337
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "318",
+   "page": 343
+  },
+  {
+   "plate": "319",
+   "page": 344
+  },
+  {
+   "plate": "320",
+   "page": 345
+  },
+  {
+   "plate": "328",
+   "page": 353
+  },
+  {
+   "plate": "329",
+   "page": 354
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right kidney"
+    ],
+    "L": [
+     "left kidney"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Kidney_R/VH_F_kidney_capsule_R"
+    ],
+    "L": [
+     "VH_F_Kidney_L/VH_F_kidney_capsule_L"
+    ]
+   },
+   "note": "Capsule creuse, ouverte au hile : le volume se mesure sur l'organe rempli."
+  }
+ ],
+ "undocumented": [],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Les longueurs varient selon les populations (du Danemark au Pakistan) : ne pas les moyenner.",
+  "L'épaisseur antéro-postérieure ne vient que d'une petite série (95 sujets), sans écart-type dans le résumé."
+ ]
+}

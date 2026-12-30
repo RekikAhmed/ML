@@ -1,0 +1,770 @@
+{
+ "id": "ureter",
+ "ta2": 3394,
+ "synonyms": [
+  "conduit urétéral"
+ ],
+ "description": [
+  {
+   "text": "Conduit rétropéritonéal qui mène l'urine du pelvis rénal à la vessie.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "308",
+     "page": 333
+    },
+    {
+     "type": "atlas",
+     "plate": "315",
+     "page": 340
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "renal-pelvis",
+    "urinary-bladder"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "longueur (scanner)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32377605",
+     "doi": "10.4111/icu.2020.61.3.291",
+     "read": "abstract"
+    }
+   ],
+   "value": 250.0,
+   "sd": 22.0,
+   "side": "R",
+   "population": "254 patients, Corée"
+  },
+  {
+   "label": "longueur (scanner)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32377605",
+     "doi": "10.4111/icu.2020.61.3.291",
+     "read": "abstract"
+    }
+   ],
+   "value": 252.0,
+   "sd": 22.0,
+   "side": "L",
+   "population": "254 patients, Corée"
+  },
+  {
+   "label": "longueur (mesure endoscopique)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30709777",
+     "doi": "10.1016/j.purol.2018.12.004",
+     "read": "abstract"
+    }
+   ],
+   "value": 238.0,
+   "sd": 21.8,
+   "sex": "male",
+   "population": "87 patients des deux sexes, France"
+  },
+  {
+   "label": "longueur (mesure endoscopique)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30709777",
+     "doi": "10.1016/j.purol.2018.12.004",
+     "read": "abstract"
+    }
+   ],
+   "value": 232.0,
+   "sd": 24.4,
+   "sex": "female",
+   "population": "87 patients des deux sexes, France"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Il fait suite au pelvis rénal, en dedans du pôle inférieur du rein.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "311",
+     "page": 336
+    },
+    {
+     "type": "atlas",
+     "plate": "329",
+     "page": 354
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "renal-pelvis",
+    "kidney"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il descend sur le muscle psoas, derrière le péritoine et les vaisseaux gonadiques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "308",
+     "page": 333
+    },
+    {
+     "type": "atlas",
+     "plate": "315",
+     "page": 340
+    },
+    {
+     "type": "atlas",
+     "plate": "330",
+     "page": 355
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "psoas-major",
+    "parietal-peritoneum"
+   ]
+  },
+  {
+   "text": "Il croise les vaisseaux iliaques en passant devant eux, puis entre dans le pelvis.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "308",
+     "page": 333
+    },
+    {
+     "type": "atlas",
+     "plate": "315",
+     "page": 340
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "common-iliac-artery",
+    "external-iliac-artery"
+   ]
+  },
+  {
+   "text": "Chez l'homme, le conduit déférent le croise par-dessus près de la vessie.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "315",
+     "page": 340
+    }
+   ],
+   "evidence": "image",
+   "sex": "male",
+   "targets": [
+    "ductus-deferens"
+   ]
+  },
+  {
+   "text": "Chez la femme, il passe sous l'artère utérine, à côté du col et du haut vagin, à la base du ligament large.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "315",
+     "page": 340
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    },
+    {
+     "type": "atlas",
+     "plate": "352",
+     "page": 381
+    }
+   ],
+   "evidence": "image",
+   "sex": "female",
+   "targets": [
+    "uterine-artery",
+    "uterine-cervix",
+    "broad-ligament"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il traverse obliquement la paroi vésicale et s'ouvre à un angle du trigone.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "315",
+     "page": 340
+    },
+    {
+     "type": "atlas",
+     "plate": "350",
+     "page": 379
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "urinary-bladder",
+    "bladder-trigone"
+   ]
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Des branches urétériques viennent des artères rénale, gonadique, iliaque commune et vésicales, et de l'aorte.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "renal-artery",
+    "ovarian-artery",
+    "abdominal-aorta",
+    "common-iliac-artery",
+    "inferior-vesical-artery",
+    "superior-vesical-arteries"
+   ]
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Partie haute : plexus rénal et plexus intermésentérique ; partie basse : plexus hypogastrique inférieur, avec des boucles autour de l'uretère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "renal-plexus",
+    "intermesenteric-plexus",
+    "inferior-hypogastric-plexus"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "name": "Duplicité urétérale",
+   "frequency": "0,7 à 1 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30979464",
+     "doi": "10.1016/j.transproceed.2018.10.030",
+     "read": "abstract"
+    }
+   ],
+   "population": "population générale, chiffre cité ; 1,4 % des 1965 reins greffés de la série"
+  },
+  {
+   "name": "Duplicité urétérale",
+   "frequency": "0,6 à 0,7 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29598155",
+     "doi": "10.1089/end.2018.0041",
+     "read": "abstract"
+    }
+   ],
+   "population": "population générale, chiffre cité"
+  },
+  {
+   "name": "Duplicité urétérale",
+   "frequency": "2 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20070320",
+     "doi": "10.1111/j.1399-0012.2009.01193.x",
+     "read": "abstract"
+    }
+   ],
+   "population": "102 donneurs vivants de rein, scanner"
+  },
+  {
+   "name": "Duplicité urétérale à la dissection",
+   "frequency": "2 sur 50 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "21656475",
+     "read": "abstract"
+    }
+   ],
+   "population": "Inde ; 1 sur 50 en urographie"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Les lésions iatrogènes siègent dans le tiers inférieur (91 %), le tiers moyen (7 %) et le tiers supérieur (2 %) ; causes urologiques 42 %, gynécologiques 34 %, générales 24 %.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8583597",
+     "doi": "10.1016/s0022-5347(01)66332-8",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "L'hystérectomie laparoscopique blesse l'uretère dans 0,02 à 0,4 % des cas selon le geste.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24462595",
+     "doi": "10.1016/j.jmig.2014.01.006",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female",
+   "targets": [
+    "uterus"
+   ]
+  },
+  {
+   "text": "Au croisement de l'artère utérine, il passe en moyenne à 28 mm du col ; 10 mm au minimum sur un bassin.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35460879",
+     "doi": "10.1016/j.jmig.2022.04.007",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female",
+   "targets": [
+    "uterine-artery",
+    "uterine-cervix"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "testicular-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     },
+     {
+      "type": "atlas",
+      "plate": "381",
+      "page": 410
+     }
+    ],
+    "evidence": "image",
+    "sex": "male"
+   },
+   {
+    "target": "testicular-vein",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "381",
+      "page": 410
+     }
+    ],
+    "evidence": "image",
+    "sex": "male"
+   },
+   {
+    "target": "ovarian-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     },
+     {
+      "type": "atlas",
+      "plate": "380",
+      "page": 409
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   },
+   {
+    "target": "ovarian-vein",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "380",
+      "page": 409
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   },
+   {
+    "target": "uterine-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   },
+   {
+    "target": "parietal-peritoneum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "duodenum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "right-colic-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "ileocolic-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "mesentery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "left-colic-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   },
+   {
+    "target": "sigmoid-arteries",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   },
+   {
+    "target": "sigmoid-mesocolon",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "psoas-major",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "genitofemoral-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "common-iliac-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "external-iliac-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "common-iliac-vein",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "renal-pelvis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "311",
+      "page": 336
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "uterine-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     },
+     {
+      "type": "atlas",
+      "plate": "352",
+      "page": 381
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   },
+   {
+    "target": "ductus-deferens",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image",
+    "sex": "male"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "urinary-bladder",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [
+   {
+    "target": "uterine-cervix",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     },
+     {
+      "type": "atlas",
+      "plate": "352",
+      "page": 381
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "descending-colon",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "308",
+   "page": 333
+  },
+  {
+   "plate": "311",
+   "page": 336
+  },
+  {
+   "plate": "315",
+   "page": 340
+  },
+  {
+   "plate": "316",
+   "page": 341
+  },
+  {
+   "plate": "319",
+   "page": 344
+  },
+  {
+   "plate": "329",
+   "page": 354
+  },
+  {
+   "plate": "330",
+   "page": 355
+  },
+  {
+   "plate": "350",
+   "page": 379
+  },
+  {
+   "plate": "352",
+   "page": 381
+  },
+  {
+   "plate": "380",
+   "page": 409
+  },
+  {
+   "plate": "381",
+   "page": 410
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right ureter"
+    ],
+    "L": [
+     "left ureter"
+    ]
+   },
+   "note": "L'uretère bp3d monte dans la boîte du rein : il inclut probablement le pelvis rénal."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Ureter_R/VH_F_right_ureter"
+    ],
+    "L": [
+     "VH_F_Ureter_L/VH_F_left_ureter"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "venous",
+  "lymphatic"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Le chiffre de 0,6 à 1 % pour la duplicité est cité par les articles, non mesuré par eux ; les petites séries donnent 2 à 4 %.",
+  "La planche 316 montre l'uretère féminin ; la branche gonadique y est ovarique."
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "parametrium",
+ "ta2": 3836,
+ "synonyms": [
+  "paramètre"
+ ],
+ "description": [
+  {
+   "text": "Tissu conjonctif situé sur le côté du col, traversé par les vaisseaux utérins et l'uretère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "352",
+     "page": 381
+    },
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterine-cervix",
+    "uterine-artery",
+    "ureter"
+   ]
+  },
+  {
+   "text": "L'atlas l'assimile au ligament cardinal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "344",
+     "page": 373
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "cardinal-ligament"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Artère utérine.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    },
+    {
+     "type": "atlas",
+     "plate": "352",
+     "page": 381
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterine-artery"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines utérines, à côté de l'artère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "352",
+     "page": 381
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "uterine-venous-plexus"
+   ]
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "L'uretère y passe en moyenne à 33 mm du col, sous les vaisseaux utérins.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35460879",
+     "doi": "10.1016/j.jmig.2022.04.007",
+     "read": "abstract"
+    },
+    {
+     "type": "atlas",
+     "plate": "352",
+     "page": 381
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ureter",
+    "uterine-artery"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "uterine-cervix",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "352",
+      "page": 381
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "344",
+   "page": 373
+  },
+  {
+   "plate": "345",
+   "page": 374
+  },
+  {
+   "plate": "352",
+   "page": 381
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "lymphatic",
+  "nerve",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "dimensions"
+ ],
+ "notes": [
+  "L'atlas confond paramètre et ligament cardinal (planche 344) ; TA2 les sépare (3836 et 3839).",
+  "Aucun maillage retenu pour le modèle féminin."
+ ]
+}

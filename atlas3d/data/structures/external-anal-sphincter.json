@@ -1,0 +1,306 @@
+{
+ "id": "external-anal-sphincter",
+ "ta2": 2426,
+ "synonyms": [
+  "Sphincter strié de l'anus"
+ ],
+ "description": [
+  {
+   "text": "Trois parties, profonde, superficielle et sous-cutanée, souvent peu distinctes.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    }
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Il entoure le sphincter interne et se continue en haut avec le pubo-rectal.",
+   "targets": [
+    "anal-canal",
+    "levator-ani"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "373",
+     "page": 402
+    },
+    {
+     "type": "atlas",
+     "plate": "375",
+     "page": 404
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Une reconstruction 3D ne retient que la partie sous-cutanée et le pubo-rectal.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "31639237",
+     "read": "abstract",
+     "doi": "10.1002/ca.23508"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Artère rectale inférieure, branche de la pudendale interne.",
+   "targets": [
+    "internal-pudendal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "384",
+     "page": 413
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerfs anaux inférieurs, branches du nerf pudendal.",
+   "targets": [
+    "pudendal-nerve"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "391",
+     "page": 420
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Déchirure obstétricale : elle est plus fréquente si le corps périnéal mesure moins de 3 cm (40,0 % contre 11,1 %).",
+   "sex": "female",
+   "targets": [
+    "perineal-body"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24337585",
+     "read": "abstract",
+     "doi": "10.1007/s00192-013-2273-x"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur latérale en IRM endo-anale",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11058634",
+     "read": "abstract",
+     "doi": "10.1148/radiology.217.2.r00nv13395"
+    }
+   ],
+   "value": 28.6,
+   "sd": 4.3,
+   "sex": "male",
+   "population": "50 volontaires"
+  },
+  {
+   "label": "Longueur latérale en IRM endo-anale",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11058634",
+     "read": "abstract",
+     "doi": "10.1148/radiology.217.2.r00nv13395"
+    }
+   ],
+   "value": 27.1,
+   "sd": 5.4,
+   "sex": "female",
+   "population": "50 volontaires"
+  },
+  {
+   "label": "Longueur antérieure en IRM endo-anale",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11058634",
+     "read": "abstract",
+     "doi": "10.1148/radiology.217.2.r00nv13395"
+    }
+   ],
+   "value": 27.0,
+   "sex": "male",
+   "population": "50 volontaires"
+  },
+  {
+   "label": "Longueur antérieure en IRM endo-anale",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "11058634",
+     "read": "abstract",
+     "doi": "10.1148/radiology.217.2.r00nv13395"
+    }
+   ],
+   "value": 14.0,
+   "sd": 3.0,
+   "sex": "female",
+   "population": "50 volontaires"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Plexus nerveux dans la fosse ischio-anale, réunissant rameaux rectaux et périnéaux",
+   "frequency": "5 cadavres sur 28",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "14725700",
+     "read": "abstract",
+     "doi": "10.1046/j.1445-1433.2003.02885.x"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "perineal-body",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     },
+     {
+      "type": "atlas",
+      "plate": "375",
+      "page": 404
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "coccyx",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "373",
+      "page": 402
+     }
+    ],
+    "evidence": "label",
+    "note": "par le ligament ano-coccygien"
+   }
+  ],
+  "superior": [
+   {
+    "target": "levator-ani",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "373",
+      "page": 402
+     }
+    ],
+    "evidence": "label"
+   }
+  ],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "anal-canal",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "373",
+      "page": 402
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "361",
+   "page": 390
+  },
+  {
+   "plate": "373",
+   "page": 402
+  },
+  {
+   "plate": "375",
+   "page": 404
+  },
+  {
+   "plate": "384",
+   "page": 413
+  },
+  {
+   "plate": "385",
+   "page": 414
+  },
+  {
+   "plate": "391",
+   "page": 420
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "FJ2543",
+     "FJ2548"
+    ]
+   },
+   "note": "Moitiés gauche et droite ; doublons FJ1450 et FJ1450M écartés."
+  }
+ ],
+ "undocumented": [
+  "venous",
+  "lymphatic"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "Contradiction interne de l'atlas : la planche 362 nomme « sphincter externe de l'urètre » le muscle situé derrière le corps périnéal, nommé « sphincter externe de l'anus » sur le même dessin planche 363 (erreur de légende probable).",
+  "L'écart-type de la longueur antérieure masculine est imprimé 53,0 mm dans le résumé (PMID 11058634), valeur invraisemblable : omis."
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "id": "left-colic-artery",
+ "ta2": 4292,
+ "synonyms": [
+  "Artère colique gauche"
+ ],
+ "description": [
+  {
+   "text": "Artère du côlon descendant et de l'angle gauche.",
+   "evidence": "image",
+   "targets": [
+    "descending-colon"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de l'artère mésentérique inférieure.",
+   "evidence": "image",
+   "targets": [
+    "inferior-mesenteric-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    },
+    {
+     "type": "atlas",
+     "plate": "378",
+     "page": 407
+    }
+   ]
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Se divise en branches ascendante et descendante vers l'arcade marginale.",
+   "evidence": "label",
+   "targets": [
+    "descending-colon"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "288",
+     "page": 312
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "left colic artery"
+    ]
+   },
+   "note": "Segment court, x 13 à 32 mm : tronc proximal seulement."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Blood_Vasculature/VH_F_left_colic_artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "path",
+  "relations",
+  "surgicalRisks",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "378",
+   "page": 407
+  }
+ ]
+}

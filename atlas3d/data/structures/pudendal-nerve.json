@@ -1,0 +1,361 @@
+{
+ "id": "pudendal-nerve",
+ "ta2": 6554,
+ "synonyms": [
+  "Nerf honteux",
+  "Nerf honteux interne"
+ ],
+ "description": [
+  {
+   "text": "Nerf principal du périnée : sphincters, peau et organes érectiles.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    },
+    {
+     "type": "atlas",
+     "plate": "391",
+     "page": 420
+    },
+    {
+     "type": "atlas",
+     "plate": "393",
+     "page": 422
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "sacrospinous-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "390",
+      "page": 419
+     },
+     {
+      "type": "atlas",
+      "plate": "491",
+      "page": 526
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "sacrotuberous-ligament",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "491",
+      "page": 526
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "piriformis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "491",
+      "page": 526
+     }
+    ],
+    "evidence": "image",
+    "note": "Au point de sortie du bassin."
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "obturator-internus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "391",
+      "page": 420
+     },
+     {
+      "type": "atlas",
+      "plate": "398",
+      "page": 427
+     }
+    ],
+    "evidence": "image",
+    "note": "Canal pudendal, dans son fascia."
+   },
+   {
+    "target": "sciatic-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "491",
+      "page": 526
+     }
+    ],
+    "evidence": "image"
+   }
+  ]
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Pudendal nerve.r"
+    ],
+    "L": [
+     "Pudendal nerve.l"
+    ]
+   }
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "S2, S3 et S4.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "485",
+     "page": 520
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "sacral-plexus"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Sort du bassin sous le piriforme, contourne l'épine ischiatique derrière le ligament sacro-épineux et devant le sacrotubéral.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    },
+    {
+     "type": "atlas",
+     "plate": "491",
+     "page": 526
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "piriformis",
+    "sacrospinous-ligament",
+    "sacrotuberous-ligament"
+   ]
+  },
+  {
+   "text": "Revient vers le périnée dans le canal pudendal, avec les vaisseaux pudendaux internes, contre l'obturateur interne.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "391",
+     "page": 420
+    },
+    {
+     "type": "atlas",
+     "plate": "398",
+     "page": 427
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "obturator-internus",
+    "internal-pudendal-artery"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Nerfs anaux inférieurs, nerf périnéal et nerf dorsal du pénis.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "390",
+     "page": 419
+    },
+    {
+     "type": "atlas",
+     "plate": "391",
+     "page": 420
+    }
+   ],
+   "evidence": "label",
+   "sex": "male",
+   "targets": [
+    "external-anal-sphincter"
+   ]
+  },
+  {
+   "text": "Nerfs anaux inférieurs, nerf périnéal et nerf dorsal du clitoris.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "393",
+     "page": 422
+    }
+   ],
+   "evidence": "label",
+   "sex": "female",
+   "targets": [
+    "external-anal-sphincter",
+    "clitoris"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Nerf supplémentaire issu du bord médial, vers le périnée et l'élévateur de l'anus",
+   "frequency": "11 sur 28",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "14725700",
+     "read": "abstract",
+     "doi": "10.1046/j.1445-1433.2003.02885.x"
+    }
+   ],
+   "population": "28 cadavres"
+  },
+  {
+   "name": "Plexus nerveux dans la fosse ischio-anale",
+   "frequency": "5 sur 28",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "14725700",
+     "read": "abstract",
+     "doi": "10.1046/j.1445-1433.2003.02885.x"
+    }
+   ],
+   "population": "28 cadavres"
+  },
+  {
+   "name": "Rameau rectal inférieur entrant séparément dans la région glutéale",
+   "frequency": "5 sur 13 femmes d'ascendance africaine",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26063160",
+     "read": "abstract",
+     "doi": "10.1038/ijir.2015.10"
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Peut être blessé pendant une colpopexie au ligament sacro-épineux.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "14725700",
+     "read": "abstract",
+     "doi": "10.1046/j.1445-1433.2003.02885.x"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female",
+   "targets": [
+    "sacrospinous-ligament"
+   ]
+  },
+  {
+   "text": "Une bandelette transobturatrice de dehors en dedans peut menacer le nerf dorsal du clitoris chez les personnes obèses.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26063160",
+     "read": "abstract",
+     "doi": "10.1038/ijir.2015.10"
+    }
+   ],
+   "evidence": "text",
+   "sex": "female"
+  },
+  {
+   "text": "Compression possible dans le canal ostéofibreux situé entre le canal pudendal et le dos du pénis.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "16286101",
+     "read": "abstract",
+     "doi": "10.1016/j.urology.2005.05.032"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male"
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "plates": [
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "390",
+   "page": 419
+  },
+  {
+   "plate": "391",
+   "page": 420
+  },
+  {
+   "plate": "393",
+   "page": 422
+  },
+  {
+   "plate": "398",
+   "page": 427
+  },
+  {
+   "plate": "485",
+   "page": 520
+  },
+  {
+   "plate": "487",
+   "page": 522
+  },
+  {
+   "plate": "491",
+   "page": 526
+  }
+ ],
+ "notes": [
+  "Aucun maillage féminin disponible."
+ ]
+}

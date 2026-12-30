@@ -1,0 +1,133 @@
+{
+ "id": "renal-artery-anterior-division",
+ "ta2": 4272,
+ "synonyms": [
+  "Branche antérieure de l'artère rénale",
+  "Branche prépyélique"
+ ],
+ "description": [
+  {
+   "text": "Branche de division de l'artère rénale destinée aux segments autres que le postérieur.",
+   "evidence": "image",
+   "targets": [
+    "renal-segments"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la division de l'artère rénale.",
+   "evidence": "label",
+   "targets": [
+    "renal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Passe en avant du bassinet.",
+   "evidence": "image",
+   "targets": [
+    "renal-pelvis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Donne les artères des segments supérieur, antérosupérieur, antéro-inférieur et inférieur.",
+   "evidence": "label",
+   "targets": [
+    "renal-segmental-arteries"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "renal-pelvis",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "312",
+      "page": 337
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "anterior division of right renal artery"
+    ],
+    "L": [
+     "anterior division of left renal artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "surgicalRisks",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "312",
+   "page": 337
+  }
+ ],
+ "notes": [
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

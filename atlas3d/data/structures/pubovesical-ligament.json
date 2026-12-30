@@ -1,0 +1,224 @@
+{
+ "id": "pubovesical-ligament",
+ "ta2": null,
+ "synonyms": [
+  "ligament puboprostatique (homme)",
+  "ligament pubovésical (femme)"
+ ],
+ "description": [
+  {
+   "text": "Bandes fibreuses médiale et latérale entre le pubis et le col vésical ; chez l'homme, elles portent le nom de ligaments puboprostatiques.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    },
+    {
+     "type": "atlas",
+     "plate": "348",
+     "page": 377
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "urinary-bladder",
+    "hip-bone",
+    "prostate"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Il part de la face postérieure du pubis.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    }
+   ],
+   "evidence": "image",
+   "sex": "female",
+   "targets": [
+    "hip-bone"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il va d'avant en arrière, sous l'espace rétropubien.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    },
+    {
+     "type": "atlas",
+     "plate": "348",
+     "page": 377
+    }
+   ],
+   "evidence": "image",
+   "sex": "female",
+   "targets": [
+    "retropubic-space"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il se fixe au col de la vessie chez la femme.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "345",
+     "page": 374
+    }
+   ],
+   "evidence": "image",
+   "sex": "female",
+   "targets": [
+    "urinary-bladder"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Ligaments puboprostatiques en V inversé",
+   "frequency": "29,97 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25553158",
+     "doi": "10.5489/cuaj.1797",
+     "read": "abstract"
+    }
+   ],
+   "population": "plus de 300 prostatectomies robotisées"
+  },
+  {
+   "name": "Ligaments puboprostatiques parallèles",
+   "frequency": "19,19 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25553158",
+     "doi": "10.5489/cuaj.1797",
+     "read": "abstract"
+    }
+   ],
+   "population": "plus de 300 prostatectomies robotisées"
+  },
+  {
+   "name": "Ligaments puboprostatiques en V",
+   "frequency": "11,11 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25553158",
+     "doi": "10.5489/cuaj.1797",
+     "read": "abstract"
+    }
+   ],
+   "population": "plus de 300 prostatectomies robotisées"
+  },
+  {
+   "name": "Ligaments puboprostatiques fusionnés",
+   "frequency": "6,06 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25553158",
+     "doi": "10.5489/cuaj.1797",
+     "read": "abstract"
+    }
+   ],
+   "population": "plus de 300 prostatectomies robotisées"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Les conserver pendant la prostatectomie accélère le retour de la continence (89,2 % contre 51,4 % à 2 mois) ; la différence disparaît à 3 mois.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33241757",
+     "doi": "10.1080/21681805.2020.1849389",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male",
+   "targets": [
+    "prostate"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "urinary-bladder",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "345",
+      "page": 374
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   }
+  ],
+  "superior": [
+   {
+    "target": "retropubic-space",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "348",
+      "page": 377
+     }
+    ],
+    "evidence": "image",
+    "sex": "female"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "345",
+   "page": 374
+  },
+  {
+   "plate": "348",
+   "page": 377
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "ta2",
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "La fiche réunit quatre entrées TA2 (3826 à 3829) : médial et latéral, homme et femme. D'où ta2 nul.",
+  "Les fréquences du résumé cité ne totalisent pas 100 % (types non attribués).",
+  "Aucun maillage retenu pour le modèle masculin ni pour le modèle féminin."
+ ]
+}

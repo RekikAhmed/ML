@@ -1,0 +1,325 @@
+{
+ "id": "suprarenal-vein",
+ "ta2": null,
+ "synonyms": [
+  "Veine surrénalienne",
+  "Veine capsulaire moyenne"
+ ],
+ "description": [
+  {
+   "text": "Veine principale de la glande surrénale.",
+   "evidence": "image",
+   "targets": [
+    "adrenal-gland"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "322",
+     "page": 347
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Sort de la face antérieure de la glande surrénale.",
+   "evidence": "image",
+   "targets": [
+    "adrenal-gland"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ]
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "À droite, trajet court vers la veine cave inférieure.",
+   "side": "R",
+   "evidence": "image",
+   "targets": [
+    "inferior-vena-cava"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "322",
+     "page": 347
+    },
+    {
+     "type": "article",
+     "pmid": "38429406",
+     "doi": "10.1007/s00276-024-03331-y",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "text": "À gauche, descend dans le bord supérieur de la veine rénale gauche.",
+   "side": "L",
+   "evidence": "image",
+   "targets": [
+    "renal-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "322",
+     "page": 347
+    },
+    {
+     "type": "article",
+     "pmid": "38429406",
+     "doi": "10.1007/s00276-024-03331-y",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Surrénalectomie laparoscopique : une anatomie veineuse variante augmente la perte sanguine estimée (134 contre 67 mL), sans différence de transfusion.",
+   "evidence": "text",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23715888",
+     "doi": "10.1001/jamasurg.2013.610",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "text": "Le cathétérisme sélectif paraît plus difficile à droite, où la veine est plus courte.",
+   "side": "R",
+   "evidence": "text",
+   "targets": [
+    "inferior-vena-cava"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38429406",
+     "doi": "10.1007/s00276-024-03331-y",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur",
+   "value": 9,
+   "unit": "mm",
+   "side": "R",
+   "population": "80 glandes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38429406",
+     "doi": "10.1007/s00276-024-03331-y",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "label": "Longueur",
+   "value": 21,
+   "unit": "mm",
+   "side": "L",
+   "population": "80 glandes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38429406",
+     "doi": "10.1007/s00276-024-03331-y",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "renal-vein",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "258",
+      "page": 282
+     },
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ],
+  "medial": [
+   {
+    "target": "inferior-vena-cava",
+    "side": "R",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ]
+   }
+  ],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Abouchement droit à la face postérieure de la veine cave",
+   "frequency": "53 %",
+   "population": "80 glandes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38429406",
+     "doi": "10.1007/s00276-024-03331-y",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Abouchement droit à la face latérale droite",
+   "frequency": "45 %",
+   "population": "80 glandes",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38429406",
+     "doi": "10.1007/s00276-024-03331-y",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Veine surrénale gauche double",
+   "frequency": "16 %",
+   "population": "38 cadavres",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32089372",
+     "doi": "10.1016/j.surge.2020.01.001",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Anatomie veineuse variante, côté droit",
+   "frequency": "17 %",
+   "population": "250 surrénalectomies",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23715888",
+     "doi": "10.1001/jamasurg.2013.610",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Anatomie veineuse variante, côté gauche",
+   "frequency": "9 %",
+   "population": "296 surrénalectomies",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23715888",
+     "doi": "10.1001/jamasurg.2013.610",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right suprarenal vein"
+    ],
+    "L": [
+     "left suprarenal vein"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "ta2",
+  "path"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "322",
+   "page": 347
+  }
+ ],
+ "notes": [
+  "TA2 a un identifiant par côté (4998 droite, 5012 gauche), pas d'identifiant commun.",
+  "La planche 258 dessine plusieurs veines surrénales gauches et une veine surrénale inférieure droite près de la veine rénale droite.",
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

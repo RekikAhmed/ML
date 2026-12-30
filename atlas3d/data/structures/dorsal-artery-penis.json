@@ -1,0 +1,198 @@
+{
+ "id": "dorsal-artery-penis",
+ "ta2": 4354,
+ "synonyms": [
+  "Artère dorsale de la verge"
+ ],
+ "description": [
+  {
+   "text": "Artère paire de la face dorsale du pénis.",
+   "evidence": "image",
+   "targets": [
+    "corpus-cavernosum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de l'artère pudendale interne.",
+   "evidence": "image",
+   "targets": [
+    "internal-pudendal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Chemine sous le fascia de Buck, entre la veine dorsale profonde médiane et le nerf dorsal.",
+   "evidence": "image",
+   "targets": [
+    "dorsal-venous-complex"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    },
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se dirige vers le gland, sur le dos des corps caverneux.",
+   "evidence": "image",
+   "targets": [
+    "glans-penis",
+    "corpus-cavernosum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "361",
+     "page": 390
+    },
+    {
+     "type": "atlas",
+     "plate": "381",
+     "page": 410
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "La préservation des artères pudendales accessoires en prostatectomie donne des résultats fonctionnels discordants.",
+   "evidence": "text",
+   "targets": [
+    "internal-pudendal-artery"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15245954",
+     "doi": "10.1016/j.urology.2004.02.035",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "28859491",
+     "doi": "10.1089/end.2017.0542",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "dorsal-venous-complex",
+    "evidence": "image",
+    "note": "veine dorsale profonde",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "361",
+      "page": 390
+     },
+     {
+      "type": "atlas",
+      "plate": "385",
+      "page": 414
+     }
+    ]
+   }
+  ],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Artère pudendale accessoire participant à la vascularisation du pénis",
+   "frequency": "28,5 % des patients",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28202357",
+     "doi": "10.1016/j.juro.2017.01.080",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right dorsal artery of penis"
+    ],
+    "L": [
+     "left dorsal artery of penis"
+    ]
+   },
+   "note": "L'objet part de la région ischiatique (y -66) : il inclut sans doute la fin de l'artère pudendale interne."
+  }
+ ],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "361",
+   "page": 390
+  },
+  {
+   "plate": "381",
+   "page": 410
+  },
+  {
+   "plate": "385",
+   "page": 414
+  }
+ ]
+}

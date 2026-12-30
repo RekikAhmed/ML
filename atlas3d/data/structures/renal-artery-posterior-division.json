@@ -1,0 +1,133 @@
+{
+ "id": "renal-artery-posterior-division",
+ "ta2": 4277,
+ "synonyms": [
+  "Branche postérieure de l'artère rénale",
+  "Branche rétropyélique"
+ ],
+ "description": [
+  {
+   "text": "Branche de division de l'artère rénale destinée au segment postérieur.",
+   "evidence": "image",
+   "targets": [
+    "renal-segments"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la division de l'artère rénale.",
+   "evidence": "label",
+   "targets": [
+    "renal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Passe en arrière du bassinet.",
+   "evidence": "image",
+   "targets": [
+    "renal-pelvis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se continue par l'artère du segment postérieur.",
+   "evidence": "label",
+   "targets": [
+    "renal-segmental-arteries"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "renal-pelvis",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "312",
+      "page": 337
+     }
+    ]
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "posterior division of right renal artery"
+    ],
+    "L": [
+     "posterior division of left renal artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "surgicalRisks",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "312",
+   "page": 337
+  }
+ ],
+ "notes": [
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

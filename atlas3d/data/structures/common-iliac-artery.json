@@ -1,0 +1,216 @@
+{
+ "id": "common-iliac-artery",
+ "ta2": 4301,
+ "synonyms": [
+  "Artère iliaque primitive"
+ ],
+ "description": [
+  {
+   "text": "Branche de division de l'aorte, entre la bifurcation aortique et l'origine des artères iliaques interne et externe.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la bifurcation de l'aorte abdominale.",
+   "evidence": "image",
+   "targets": [
+    "abdominal-aorta"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend en bas et en dehors ; l'uretère croise son extrémité distale par l'avant et en reçoit un rameau.",
+   "evidence": "image",
+   "targets": [
+    "ureter"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "315",
+     "page": 340
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se divise en artères iliaques interne et externe.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-artery",
+    "external-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Un anévrisme iliaque peut comprimer l'uretère : un cas publié d'obstruction de l'uretère droit avec hydronéphrose.",
+   "evidence": "text",
+   "targets": [
+    "ureter"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "34101568",
+     "doi": "10.24875/RMIMSS.M20000021",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "ureter",
+    "evidence": "image",
+    "note": "à hauteur de la division",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "315",
+      "page": 340
+     },
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     }
+    ]
+   },
+   {
+    "target": "superior-rectal-artery",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "288",
+      "page": 312
+     }
+    ]
+   }
+  ],
+  "posterior": [
+   {
+    "target": "common-iliac-vein",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right common iliac artery [isa]"
+    ],
+    "L": [
+     "left common iliac artery [isa]"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "288",
+   "page": 312
+  },
+  {
+   "plate": "315",
+   "page": 340
+  },
+  {
+   "plate": "316",
+   "page": 341
+  },
+  {
+   "plate": "382",
+   "page": 411
+  }
+ ],
+ "notes": [
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

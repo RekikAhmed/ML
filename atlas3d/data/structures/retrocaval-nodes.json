@@ -1,0 +1,130 @@
+{
+ "id": "retrocaval-nodes",
+ "ta2": 5278,
+ "synonyms": [
+  "Nœuds rétrocaves",
+  "Nœuds postcaves"
+ ],
+ "description": [
+  {
+   "text": "Nœuds situés en arrière de la veine cave inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "inferior-vena-cava",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "318",
+      "page": 343
+     }
+    ],
+    "evidence": "label"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Retrocaval nodes"
+    ]
+   },
+   "note": "Boîte vérifiée : en arrière de la veine cave."
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Reçoivent des lymphatiques du rein.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "kidney"
+   ]
+  },
+  {
+   "text": "Site métastatique initial des tumeurs du pyélon droit et des deux tiers supérieurs de l'uretère droit.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "17320661",
+     "read": "abstract",
+     "doi": "10.1016/j.urology.2006.10.014"
+    }
+   ],
+   "evidence": "text",
+   "side": "R",
+   "targets": [
+    "renal-pelvis",
+    "ureter"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Peu souvent inclus dans les curages du cancer du rein droit, alors que le drainage peut les atteindre.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30619877",
+     "read": "abstract",
+     "doi": "10.3389/fsurg.2018.00076"
+    }
+   ],
+   "evidence": "text",
+   "side": "R"
+  }
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "nerve",
+  "variants"
+ ],
+ "plates": [
+  {
+   "plate": "318",
+   "page": 343
+  }
+ ],
+ "notes": [
+  "Aucun maillage féminin disponible."
+ ]
+}

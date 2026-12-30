@@ -1,0 +1,172 @@
+{
+ "id": "internal-pudendal-vein",
+ "ta2": 5032,
+ "synonyms": [
+  "Veine honteuse interne"
+ ],
+ "description": [
+  {
+   "text": "Veine satellite de l'artère pudendale interne.",
+   "evidence": "image",
+   "targets": [
+    "internal-pudendal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Se forme dans le périnée et reçoit la veine rectale inférieure.",
+   "evidence": "image",
+   "targets": [
+    "anal-canal",
+    "perineal-membrane"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Traverse le canal pudendal avec l'artère et le nerf.",
+   "evidence": "label",
+   "targets": [
+    "pudendal-nerve",
+    "internal-pudendal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    },
+    {
+     "type": "atlas",
+     "plate": "385",
+     "page": 414
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Se jette dans la veine iliaque interne.",
+   "evidence": "image",
+   "targets": [
+    "internal-iliac-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "258",
+     "page": 282
+    },
+    {
+     "type": "atlas",
+     "plate": "379",
+     "page": 408
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "obturator-internus",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "379",
+      "page": 408
+     }
+    ]
+   }
+  ]
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right internal pudendal vein"
+    ],
+    "L": [
+     "left internal pudendal vein"
+    ]
+   },
+   "note": "Les objets dépassent un peu la ligne médiane (droite jusqu'à x -3, gauche jusqu'à x -7)."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "R": [
+     "VH_F_Blood_Vasculature/VH_F_internal_pudendal_vein_R"
+    ],
+    "L": [
+     "VH_F_Blood_Vasculature/VH_F_internal_pudendal_vein_L"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "surgicalRisks",
+  "variants"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "258",
+   "page": 282
+  },
+  {
+   "plate": "379",
+   "page": 408
+  },
+  {
+   "plate": "385",
+   "page": 414
+  }
+ ]
+}

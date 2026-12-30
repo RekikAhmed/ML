@@ -1,0 +1,351 @@
+{
+ "id": "pyramidalis",
+ "ta2": 2363,
+ "synonyms": [],
+ "description": [
+  {
+   "text": "Petit muscle triangulaire paramédian, au-dessus du pubis, devant le bas du droit.",
+   "targets": [
+    "rectus-abdominis"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "244",
+     "page": 268
+    }
+   ],
+   "evidence": "image"
+  },
+  {
+   "text": "Il se termine le plus souvent dans le 2e quart de la distance symphyse–ombilic.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33743034",
+     "read": "abstract",
+     "doi": "10.1007/s00276-021-02733-6"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Crête pubienne et ligament pubien antérieur.",
+   "sex": "male",
+   "targets": [
+    "hip-bone"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28866812",
+     "read": "abstract",
+     "doi": "10.1007/s00167-017-4688-2"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "path": [
+  {
+   "text": "Il monte en se rétrécissant vers la ligne médiane.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "244",
+     "page": 268
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Ligne blanche.",
+   "targets": [
+    "linea-alba"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28866812",
+     "read": "abstract",
+     "doi": "10.1007/s00167-017-4688-2"
+    },
+    {
+     "type": "atlas",
+     "plate": "244",
+     "page": 268
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Rameau musculaire propre de l'artère épigastrique inférieure dans 68 % des cas.",
+   "sex": "female",
+   "targets": [
+    "inferior-epigastric-artery"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39251450",
+     "read": "abstract",
+     "doi": "10.1007/s00276-024-03471-1"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "surgicalRisks": [],
+ "dimensions": [
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38182780",
+     "read": "abstract",
+     "doi": "10.1007/s00276-023-03278-6"
+    }
+   ],
+   "value": 45.1,
+   "sd": 1.4,
+   "sex": "male",
+   "side": "R",
+   "population": "36 hommes"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38182780",
+     "read": "abstract",
+     "doi": "10.1007/s00276-023-03278-6"
+    }
+   ],
+   "value": 45.1,
+   "sd": 1.1,
+   "sex": "male",
+   "side": "L",
+   "population": "36 hommes"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38182780",
+     "read": "abstract",
+     "doi": "10.1007/s00276-023-03278-6"
+    }
+   ],
+   "value": 33.3,
+   "sd": 1.2,
+   "sex": "female",
+   "side": "R",
+   "population": "15 femmes"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38182780",
+     "read": "abstract",
+     "doi": "10.1007/s00276-023-03278-6"
+    }
+   ],
+   "value": 32.6,
+   "sd": 1.6,
+   "sex": "female",
+   "side": "L",
+   "population": "15 femmes"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33743034",
+     "read": "abstract",
+     "doi": "10.1007/s00276-021-02733-6"
+    }
+   ],
+   "value": 71.8,
+   "sd": 35,
+   "sex": "male",
+   "population": "Kenya"
+  },
+  {
+   "label": "Longueur",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33743034",
+     "read": "abstract",
+     "doi": "10.1007/s00276-021-02733-6"
+    }
+   ],
+   "value": 63.5,
+   "sd": 37.5,
+   "sex": "female",
+   "population": "Kenya"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Absent des deux côtés",
+   "frequency": "11,3 % (IC 95 % 7,2–16,2)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33236206",
+     "read": "abstract",
+     "doi": "10.1007/s00276-020-02622-4"
+    }
+   ],
+   "population": "Méta-analyse, 787 sujets"
+  },
+  {
+   "name": "Présent d'un seul côté",
+   "frequency": "6,3 % (IC 95 % 3,3–10,2)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33236206",
+     "read": "abstract",
+     "doi": "10.1007/s00276-020-02622-4"
+    }
+   ],
+   "population": "Méta-analyse, 787 sujets"
+  },
+  {
+   "name": "Présent des deux côtés",
+   "frequency": "82,3 % (IC 95 % 76,2–87,6)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33236206",
+     "read": "abstract",
+     "doi": "10.1007/s00276-020-02622-4"
+    }
+   ],
+   "population": "Méta-analyse, 787 sujets"
+  },
+  {
+   "name": "Absent chez la femme",
+   "frequency": "18,8 % (6 sur 32)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "39251450",
+     "read": "abstract",
+     "doi": "10.1007/s00276-024-03471-1"
+    }
+   ],
+   "population": "Australie, angio-TDM"
+  },
+  {
+   "name": "Présent des deux côtés",
+   "frequency": "39,21 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "38182780",
+     "read": "abstract",
+     "doi": "10.1007/s00276-023-03278-6"
+    }
+   ],
+   "population": "51 cadavres"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "rectus-abdominis",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "244",
+      "page": 268
+     },
+     {
+      "type": "atlas",
+      "plate": "254",
+      "page": 278
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "linea-alba",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "244",
+      "page": 268
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "244",
+   "page": 268
+  },
+  {
+   "plate": "254",
+   "page": 278
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Pyramidalis muscle.r"
+    ],
+    "L": [
+     "Pyramidalis muscle.l"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à BodyParts3D : recalage nécessaire avant affichage."
+  }
+ ],
+ "undocumented": [
+  "venous",
+  "lymphatic",
+  "nerve",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage.",
+  "Contradiction : une série de 51 cadavres (PMID 38182780) ne trouve le muscle bilatéral que dans 39 % des cas, contre 82 % en méta-analyse.",
+  "Longueur moyenne très hétérogène selon les séries (3,12 à 12,50 cm, PMID 33236206)."
+ ]
+}

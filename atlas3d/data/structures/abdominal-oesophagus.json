@@ -1,0 +1,202 @@
+{
+ "id": "abdominal-oesophagus",
+ "ta2": 2898,
+ "synonyms": [
+  "Partie abdominale de l'œsophage"
+ ],
+ "description": [
+  {
+   "text": "Court segment situé sous le diaphragme, qui s'ouvre dans l'estomac au cardia.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    }
+   ],
+   "targets": [
+    "stomach",
+    "diaphragm"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "liver",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     },
+     {
+      "type": "atlas",
+      "plate": "277",
+      "page": 301
+     }
+    ],
+    "note": "lobe gauche ; la face viscérale porte une empreinte œsophagienne"
+   }
+  ],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "diaphragm",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     }
+    ]
+   }
+  ],
+  "inferior": [
+   {
+    "target": "stomach",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "267",
+      "page": 291
+     }
+    ]
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [
+  {
+   "text": "Fait suite à l'œsophage thoracique à la traversée du diaphragme.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    }
+   ],
+   "targets": [
+    "diaphragm"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [],
+ "termination": [
+  {
+   "text": "Cardia.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "267",
+     "page": 291
+    }
+   ],
+   "targets": [
+    "stomach"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Branche œsophagienne de l'artère gastrique gauche.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    }
+   ],
+   "targets": [
+    "left-gastric-artery"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Branche récurrente œsophagienne de l'artère phrénique inférieure gauche.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "283",
+     "page": 307
+    }
+   ],
+   "targets": [
+    "inferior-phrenic-artery"
+   ],
+   "evidence": "label",
+   "side": "L"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines œsophagiennes reliées à la veine gastrique gauche, tributaire de la veine porte.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    }
+   ],
+   "targets": [
+    "portal-vein",
+    "portocaval-anastomoses"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "plates": [
+  {
+   "plate": "267",
+   "page": 291
+  },
+  {
+   "plate": "277",
+   "page": 301
+  },
+  {
+   "plate": "283",
+   "page": 307
+  },
+  {
+   "plate": "289",
+   "page": 313
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "esophagus"
+    ]
+   },
+   "note": "Œsophage entier (z 1116 à 1390) : la partie abdominale n'est pas isolée. À couper au diaphragme."
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "path",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Pas de maillage féminin dans HuBMAP."
+ ]
+}

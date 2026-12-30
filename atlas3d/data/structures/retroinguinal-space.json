@@ -1,0 +1,186 @@
+{
+ "id": "retroinguinal-space",
+ "ta2": 3823,
+ "synonyms": [
+  "Espace de Bogros"
+ ],
+ "description": [
+  {
+   "text": "Espace de la région iliaque, triangulaire, entre fascia iliaque, fascia transversalis et péritoine pariétal.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "15655212",
+     "doi": "10.1001/archsurg.140.1.90",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "transversalis-fascia",
+    "parietal-peritoneum"
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Il se poursuit en dedans par l'espace de Retzius.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20976610",
+     "doi": "10.1007/s10029-010-0739-z",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "retropubic-space"
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Il communique avec les gouttières paracoliques, le fascia de Toldt et la graisse pararénale (30 cadavres).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "35426573",
+     "doi": "10.1007/s10029-022-02602-0",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "paracolic-gutter",
+    "toldt-fascia",
+    "pararenal-fat"
+   ],
+   "evidence": "text"
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "transversalis-fascia",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "255",
+      "page": 279
+     },
+     {
+      "type": "article",
+      "pmid": "15655212",
+      "doi": "10.1001/archsurg.140.1.90",
+      "read": "abstract"
+     }
+    ],
+    "note": "région visible sur la planche, sans légende de l'espace"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "parietal-peritoneum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "255",
+      "page": 279
+     },
+     {
+      "type": "article",
+      "pmid": "15655212",
+      "doi": "10.1001/archsurg.140.1.90",
+      "read": "abstract"
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Artère obturatrice aberrante 22 %, veine 27 %, corona mortis 40 % de 141 hémi-bassins : exposées pendant la dissection.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "12802654",
+     "doi": "10.1007/s00464-003-8800-y",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "obturator-artery",
+    "obturator-vein"
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Artère obturatrice née de l'iliaque externe : 19 % de 98 hémi-bassins.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "19759884",
+     "doi": "10.1590/S1807-59322009000900011",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "obturator-artery",
+    "external-iliac-artery"
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Un cercle veineux, avec l'épigastrique inférieure et des veines rétropubiennes, peut saigner.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "1570610",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "255",
+   "page": 279
+  },
+  {
+   "plate": "345",
+   "page": 374
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions",
+  "variants"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "L'atlas ne nomme pas l'espace de Bogros ; seules ses parois sont visibles (planches 255 et 345).",
+  "Limite antérieure discutée : fascia transversalis unique, ou sa seule lame postérieure (PMID 15655212, 15185130). Non tranché.",
+  "Vascularisation discutée : plan dit avasculaire (PMID 15185130) mais cercle veineux décrit (PMID 1570610). Non tranché.",
+  "Aucun maillage : espace virtuel, à définir par ses parois."
+ ]
+}

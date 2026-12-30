@@ -1,0 +1,245 @@
+{
+ "id": "piriformis",
+ "ta2": 2604,
+ "synonyms": [
+  "Piriforme"
+ ],
+ "description": [
+  {
+   "text": "Muscle qui divise le grand foramen sciatique ; repère des vaisseaux et nerfs glutéaux.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    },
+    {
+     "type": "atlas",
+     "plate": "483",
+     "page": 518
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Face pelvienne du sacrum.",
+   "targets": [
+    "sacrum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "path": [
+  {
+   "text": "Il sort du bassin par le grand foramen sciatique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "337",
+     "page": 366
+    }
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Grand trochanter.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "478",
+     "page": 513
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Nerf du piriforme (S1, S2).",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "486",
+     "page": 521
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "surgicalRisks": [],
+ "dimensions": [],
+ "variants": [
+  {
+   "name": "Nerf sciatique indivis passant sous le muscle",
+   "frequency": "85,2 % (IC 95 % 78,4–87,0)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26856540",
+     "read": "abstract",
+     "doi": "10.1002/jor.23186"
+    }
+   ],
+   "population": "Méta-analyse, 7068 membres"
+  },
+  {
+   "name": "Nerf sciatique indivis passant sous le muscle",
+   "frequency": "90 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "33354475",
+     "read": "abstract",
+     "doi": "10.7759/cureus.11531"
+    }
+   ],
+   "population": "Méta-analyse, 44 articles"
+  },
+  {
+   "name": "Nerf fibulaire commun traversant le muscle, nerf tibial dessous",
+   "frequency": "9,8 % (IC 95 % 6,5–13,2)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26856540",
+     "read": "abstract",
+     "doi": "10.1002/jor.23186"
+    }
+   ],
+   "population": "Méta-analyse, 7068 membres"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "sacral-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "487",
+      "page": 522
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "coccygeus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "sciatic-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "483",
+      "page": 518
+     }
+    ],
+    "evidence": "image",
+    "note": "sort sous le muscle"
+   },
+   {
+    "target": "pudendal-nerve",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "391",
+      "page": 420
+     }
+    ],
+    "evidence": "label",
+    "note": "entre piriforme et coccygien"
+   }
+  ],
+  "medial": [
+   {
+    "target": "sacrum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "337",
+      "page": 366
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "337",
+   "page": 366
+  },
+  {
+   "plate": "391",
+   "page": 420
+  },
+  {
+   "plate": "478",
+   "page": 513
+  },
+  {
+   "plate": "483",
+   "page": 518
+  },
+  {
+   "plate": "486",
+   "page": 521
+  },
+  {
+   "plate": "487",
+   "page": 522
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right piriformis"
+    ],
+    "L": [
+     "left piriformis"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "Modèle féminin HuBMAP : structure absente, aucun maillage."
+ ]
+}

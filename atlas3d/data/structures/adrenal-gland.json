@@ -1,0 +1,490 @@
+{
+ "id": "adrenal-gland",
+ "ta2": 3874,
+ "synonyms": [
+  "glande surrénale",
+  "capsule surrénale"
+ ],
+ "description": [
+  {
+   "text": "Glande paire posée au-dessus et en dedans du pôle supérieur du rein, dans la graisse périrénale et le fascia rénal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "308",
+     "page": 333
+    },
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "kidney",
+    "perirenal-fat",
+    "renal-fascia-anterior"
+   ]
+  },
+  {
+   "text": "À la coupe : une capsule, un cortex et une médulla.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "322",
+     "page": 347
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "largeur maximale du corps (scanner)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8088036",
+     "doi": "10.1016/s0009-9260(05)81739-8",
+     "read": "abstract"
+    }
+   ],
+   "value": 6.1,
+   "sd": 2.0,
+   "side": "R",
+   "population": "55 patients"
+  },
+  {
+   "label": "épaisseur du bras médial (scanner)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8088036",
+     "doi": "10.1016/s0009-9260(05)81739-8",
+     "read": "abstract"
+    }
+   ],
+   "value": 2.8,
+   "sd": 0.8,
+   "side": "R",
+   "population": "55 patients"
+  },
+  {
+   "label": "épaisseur du bras latéral (scanner)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8088036",
+     "doi": "10.1016/s0009-9260(05)81739-8",
+     "read": "abstract"
+    }
+   ],
+   "value": 2.8,
+   "sd": 0.6,
+   "side": "R",
+   "population": "55 patients"
+  },
+  {
+   "label": "largeur maximale du corps (scanner)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8088036",
+     "doi": "10.1016/s0009-9260(05)81739-8",
+     "read": "abstract"
+    }
+   ],
+   "value": 7.9,
+   "sd": 2.1,
+   "side": "L",
+   "population": "55 patients"
+  },
+  {
+   "label": "épaisseur du bras médial (scanner)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8088036",
+     "doi": "10.1016/s0009-9260(05)81739-8",
+     "read": "abstract"
+    }
+   ],
+   "value": 3.3,
+   "sd": 0.9,
+   "side": "L",
+   "population": "55 patients"
+  },
+  {
+   "label": "épaisseur du bras latéral (scanner)",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8088036",
+     "doi": "10.1016/s0009-9260(05)81739-8",
+     "read": "abstract"
+    }
+   ],
+   "value": 3.0,
+   "sd": 1.0,
+   "side": "L",
+   "population": "55 patients"
+  }
+ ],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Trois sources : artères supérieures nées de la phrénique inférieure, artère moyenne née de l'aorte, artère inférieure née de la rénale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "superior-suprarenal-arteries",
+    "middle-suprarenal-artery",
+    "inferior-suprarenal-artery",
+    "inferior-phrenic-artery",
+    "abdominal-aorta",
+    "renal-artery"
+   ]
+  }
+ ],
+ "venous": [
+  {
+   "text": "À droite, une veine surrénale courte rejoint directement la veine cave inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    },
+    {
+     "type": "atlas",
+     "plate": "322",
+     "page": 347
+    }
+   ],
+   "evidence": "image",
+   "side": "R",
+   "targets": [
+    "suprarenal-vein",
+    "inferior-vena-cava"
+   ]
+  },
+  {
+   "text": "À gauche, la veine surrénale reçoit la veine phrénique inférieure et rejoint la veine rénale gauche.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "310",
+     "page": 335
+    }
+   ],
+   "evidence": "image",
+   "side": "L",
+   "targets": [
+    "suprarenal-vein",
+    "inferior-phrenic-vein",
+    "renal-vein"
+   ]
+  }
+ ],
+ "lymphatic": [],
+ "nerve": [
+  {
+   "text": "Des fibres préganglionnaires (T5 à T8) du nerf grand splanchnique gagnent la médulla.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "321",
+     "page": 346
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "greater-splanchnic-nerve",
+    "coeliac-plexus"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "name": "Drainage veineux atypique",
+   "frequency": "13 % (17 % à droite, 9 % à gauche)",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23715888",
+     "doi": "10.1001/jamasurg.2013.610",
+     "read": "abstract"
+    }
+   ],
+   "population": "546 surrénalectomies laparoscopiques"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Une anatomie veineuse atypique s'associe à un saignement plus important pendant la surrénalectomie (134 contre 67 mL).",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23715888",
+     "doi": "10.1001/jamasurg.2013.610",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "suprarenal-vein"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "inferior-vena-cava",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "326",
+      "page": 351
+     },
+     {
+      "type": "atlas",
+      "plate": "328",
+      "page": 353
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "liver",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "pancreas",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "326",
+      "page": 351
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   },
+   {
+    "target": "splenic-vein",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "326",
+      "page": 351
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "diaphragm",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "310",
+      "page": 335
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "kidney",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "308",
+      "page": 333
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "renal-vein",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "322",
+      "page": 347
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   }
+  ],
+  "medial": [
+   {
+    "target": "diaphragm",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "326",
+      "page": 351
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "322",
+      "page": 347
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   }
+  ],
+  "lateral": [
+   {
+    "target": "liver",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "326",
+      "page": 351
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "kidney",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "322",
+      "page": 347
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   },
+   {
+    "target": "spleen",
+    "side": "L",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "326",
+      "page": 351
+     },
+     {
+      "type": "atlas",
+      "plate": "327",
+      "page": 352
+     },
+     {
+      "type": "atlas",
+      "plate": "328",
+      "page": 353
+     }
+    ]
+   }
+  ]
+ },
+ "plates": [
+  {
+   "plate": "308",
+   "page": 333
+  },
+  {
+   "plate": "310",
+   "page": 335
+  },
+  {
+   "plate": "317",
+   "page": 342
+  },
+  {
+   "plate": "321",
+   "page": 346
+  },
+  {
+   "plate": "322",
+   "page": 347
+  },
+  {
+   "plate": "326",
+   "page": 351
+  },
+  {
+   "plate": "328",
+   "page": 353
+  },
+  {
+   "plate": "327",
+   "page": 352
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right adrenal gland"
+    ],
+    "L": [
+     "left adrenal gland"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "lymphatic"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "notes": [
+  "Aucune longueur ni hauteur de la glande trouvée ; seules des épaisseurs au scanner.",
+  "Planche 310 : la légende de la veine phrénique inférieure « droite » pointe un vaisseau du côté gauche (étiquette probablement fautive).",
+  "Aucun maillage retenu pour le modèle féminin.",
+  "Planche 322 : pancréas, rate, foie et duodénum y sont déplacés pour la dissection ; elle ne sert pas aux rapports avec ces organes."
+ ]
+}

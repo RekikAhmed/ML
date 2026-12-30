@@ -1,0 +1,250 @@
+{
+ "id": "superior-mesenteric-vein",
+ "ta2": 5113,
+ "synonyms": [
+  "VMS"
+ ],
+ "description": [
+  {
+   "text": "Veine de l'intestin grêle et du côlon droit.",
+   "evidence": "image",
+   "targets": [
+    "jejunum",
+    "ileum",
+    "ascending-colon"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "290",
+     "page": 314
+    },
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    },
+    {
+     "type": "atlas",
+     "plate": "292",
+     "page": 316
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Réunit les veines jéjunales, iléales, iléocolique et coliques.",
+   "evidence": "image",
+   "targets": [
+    "jejunum",
+    "ileum",
+    "caecum",
+    "ascending-colon"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "290",
+     "page": 314
+    },
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Monte à droite de l'artère mésentérique supérieure, devant le duodénum.",
+   "evidence": "image",
+   "targets": [
+    "superior-mesenteric-artery",
+    "duodenum"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "287",
+     "page": 311
+    },
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    },
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "S'unit à la veine splénique pour former la veine porte.",
+   "evidence": "image",
+   "targets": [
+    "portal-vein",
+    "splenic-vein"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "289",
+     "page": 313
+    },
+    {
+     "type": "atlas",
+     "plate": "292",
+     "page": 316
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Le tronc gastrocolique, d'environ 4,2 mm de diamètre, expose à un saignement lors de la chirurgie colique droite et pancréatique.",
+   "evidence": "text",
+   "targets": [
+    "pancreas",
+    "transverse-colon"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30133829",
+     "doi": "10.1002/ca.23228",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "duodenum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "287",
+      "page": 311
+     }
+    ]
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [
+   {
+    "target": "superior-mesenteric-artery",
+    "evidence": "image",
+    "note": "artère à gauche de la veine",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "287",
+      "page": 311
+     },
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ]
+   }
+  ],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Tronc gastrocolique (de Henle)",
+   "frequency": "89,7 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29520096",
+     "doi": "10.1038/s41598-018-22641-x",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Tronc gastrocolique (de Henle)",
+   "frequency": "86,9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30133829",
+     "doi": "10.1002/ca.23228",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "superior mesenteric vein"
+    ]
+   }
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Blood_Vasculature/VH_F_superior_mesenteric_vein"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "287",
+   "page": 311
+  },
+  {
+   "plate": "289",
+   "page": 313
+  },
+  {
+   "plate": "290",
+   "page": 314
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "292",
+   "page": 316
+  },
+  {
+   "plate": "317",
+   "page": 342
+  }
+ ]
+}

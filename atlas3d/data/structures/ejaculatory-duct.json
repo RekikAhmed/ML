@@ -1,0 +1,168 @@
+{
+ "id": "ejaculatory-duct",
+ "ta2": 3636,
+ "synonyms": [
+  "canal éjaculateur"
+ ],
+ "description": [
+  {
+   "text": "Conduit pair, suite de la vésicule séminale ; sa paroi est surtout collagène, sans le muscle épais de la vésicule.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8627842",
+     "doi": "10.1016/s0022-5347(01)66150-0",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "seminal-vesicle"
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "diamètre de la lumière, seuil de dilatation",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "8627842",
+     "doi": "10.1016/s0022-5347(01)66150-0",
+     "read": "abstract"
+    }
+   ],
+   "value": 2.3,
+   "sex": "male",
+   "population": "pièces de cadavres et de prostatectomie"
+  }
+ ],
+ "origin": [
+  {
+   "text": "Il naît à la base de la prostate, de la réunion du déférent et du conduit de la vésicule séminale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "ductus-deferens",
+    "seminal-vesicle",
+    "prostate"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il traverse la prostate, dont la zone centrale suit son trajet.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    },
+    {
+     "type": "article",
+     "pmid": "7279811",
+     "doi": "10.1002/pros.2990020105",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "prostate",
+    "prostate-central-zone"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Il s'ouvre dans l'urètre prostatique, sur le colliculus séminal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "364",
+     "page": 393
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "urethra-male"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [
+   {
+    "target": "seminal-vesicle",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "364",
+      "page": 393
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "ductus-deferens",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "364",
+      "page": 393
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "364",
+   "page": 393
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "R": [
+     "Ejaculatory duct.r"
+    ],
+    "L": [
+     "Ejaculatory duct.l"
+    ]
+   },
+   "note": "Repère Z-Anatomy décalé par rapport à bp3d : recaler avant usage."
+  }
+ ],
+ "undocumented": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks"
+ ],
+ "notApplicable": [],
+ "notes": [
+  "2,3 mm est un seuil statistique de dilatation, pas une valeur moyenne."
+ ]
+}

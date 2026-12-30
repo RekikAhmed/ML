@@ -1,0 +1,522 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Fiche de structure",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "ta2",
+  "synonyms",
+  "description",
+  "dimensions",
+  "relations",
+  "origin",
+  "path",
+  "termination",
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve",
+  "variants",
+  "surgicalRisks",
+  "plates",
+  "meshes",
+  "undocumented",
+  "notApplicable"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9-]+$"
+  },
+  "ta2": {
+   "type": [
+    "integer",
+    "null"
+   ]
+  },
+  "synonyms": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "description": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/fact"
+   }
+  },
+  "dimensions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "label": {
+      "type": "string"
+     },
+     "value": {
+      "type": "number"
+     },
+     "min": {
+      "type": "number"
+     },
+     "max": {
+      "type": "number"
+     },
+     "sd": {
+      "type": "number"
+     },
+     "unit": {
+      "enum": [
+       "mm",
+       "cm3"
+      ]
+     },
+     "sex": {
+      "enum": [
+       "male",
+       "female"
+      ]
+     },
+     "side": {
+      "enum": [
+       "R",
+       "L"
+      ]
+     },
+     "population": {
+      "type": "string"
+     },
+     "refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "$ref": "#/$defs/ref"
+      }
+     }
+    },
+    "required": [
+     "label",
+     "unit",
+     "refs"
+    ],
+    "anyOf": [
+     {
+      "required": [
+       "value"
+      ]
+     },
+     {
+      "required": [
+       "min",
+       "max"
+      ]
+     }
+    ],
+    "additionalProperties": false
+   }
+  },
+  "relations": {
+   "type": "object",
+   "properties": {
+    "anterior": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/relation"
+     }
+    },
+    "posterior": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/relation"
+     }
+    },
+    "superior": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/relation"
+     }
+    },
+    "inferior": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/relation"
+     }
+    },
+    "medial": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/relation"
+     }
+    },
+    "lateral": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/relation"
+     }
+    }
+   },
+   "required": [
+    "anterior",
+    "posterior",
+    "superior",
+    "inferior",
+    "medial",
+    "lateral"
+   ],
+   "additionalProperties": false
+  },
+  "origin": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/fact"
+   }
+  },
+  "path": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/fact"
+   }
+  },
+  "termination": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/fact"
+   }
+  },
+  "arterial": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/fact"
+   }
+  },
+  "venous": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/fact"
+   }
+  },
+  "lymphatic": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/fact"
+   }
+  },
+  "nerve": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/fact"
+   }
+  },
+  "surgicalRisks": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/fact"
+   }
+  },
+  "variants": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "frequency": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "population": {
+      "type": "string"
+     },
+     "refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "$ref": "#/$defs/ref"
+      }
+     }
+    },
+    "required": [
+     "name",
+     "frequency",
+     "refs"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "plates": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "plate": {
+      "type": "string"
+     },
+     "page": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "plate",
+     "page"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "meshes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "model": {
+      "enum": [
+       "male",
+       "female"
+      ]
+     },
+     "source": {
+      "enum": [
+       "bp3d",
+       "zanatomy",
+       "hubmap_f",
+       "hubmap_m"
+      ]
+     },
+     "objects": {
+      "type": "object",
+      "patternProperties": {
+       "^[RLM]$": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+         "type": "string"
+        }
+       }
+      },
+      "additionalProperties": false
+     },
+     "note": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "model",
+     "source",
+     "objects"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "undocumented": {
+   "type": "array",
+   "uniqueItems": true,
+   "items": {
+    "enum": [
+     "ta2",
+     "description",
+     "dimensions",
+     "relations",
+     "origin",
+     "path",
+     "termination",
+     "arterial",
+     "venous",
+     "lymphatic",
+     "nerve",
+     "variants",
+     "surgicalRisks"
+    ]
+   }
+  },
+  "notApplicable": {
+   "type": "array",
+   "uniqueItems": true,
+   "items": {
+    "enum": [
+     "dimensions",
+     "relations",
+     "origin",
+     "path",
+     "termination",
+     "arterial",
+     "venous",
+     "lymphatic",
+     "nerve",
+     "variants",
+     "surgicalRisks"
+    ]
+   }
+  },
+  "notes": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "$defs": {
+  "ref": {
+   "oneOf": [
+    {
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "atlas"
+      },
+      "plate": {
+       "type": "string"
+      },
+      "page": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 605
+      }
+     },
+     "required": [
+      "type",
+      "plate",
+      "page"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "article"
+      },
+      "pmid": {
+       "type": "string",
+       "pattern": "^[0-9]{1,8}$"
+      },
+      "doi": {
+       "type": "string",
+       "pattern": "^10\\."
+      },
+      "read": {
+       "enum": [
+        "abstract",
+        "fulltext"
+       ]
+      }
+     },
+     "required": [
+      "type",
+      "pmid",
+      "read"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "terminology"
+      },
+      "ta2": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "type",
+      "ta2"
+     ],
+     "additionalProperties": false
+    }
+   ]
+  },
+  "fact": {
+   "type": "object",
+   "properties": {
+    "text": {
+     "type": "string",
+     "minLength": 3
+    },
+    "sex": {
+     "enum": [
+      "male",
+      "female"
+     ]
+    },
+    "side": {
+     "enum": [
+      "R",
+      "L"
+     ]
+    },
+    "targets": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "refs": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "evidence": {
+     "enum": [
+      "label",
+      "image",
+      "text"
+     ]
+    }
+   },
+   "required": [
+    "text",
+    "refs"
+   ],
+   "additionalProperties": false
+  },
+  "relation": {
+   "type": "object",
+   "properties": {
+    "target": {
+     "type": "string"
+    },
+    "sex": {
+     "enum": [
+      "male",
+      "female"
+     ]
+    },
+    "side": {
+     "enum": [
+      "R",
+      "L"
+     ]
+    },
+    "note": {
+     "type": "string"
+    },
+    "refs": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "evidence": {
+     "enum": [
+      "label",
+      "image",
+      "text"
+     ]
+    }
+   },
+   "required": [
+    "target",
+    "refs",
+    "evidence"
+   ],
+   "additionalProperties": false
+  }
+ }
+}

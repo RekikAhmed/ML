@@ -1,0 +1,274 @@
+{
+ "id": "internal-iliac-artery",
+ "ta2": 4302,
+ "synonyms": [
+  "Artère hypogastrique"
+ ],
+ "description": [
+  {
+   "text": "Artère des viscères pelviens, de la région glutéale et du périnée.",
+   "evidence": "image",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "origin": [
+  {
+   "text": "Naît de la division de l'artère iliaque commune.",
+   "evidence": "image",
+   "targets": [
+    "common-iliac-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "257",
+     "page": 281
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    },
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Descend dans le pelvis en arrière de l'uretère.",
+   "evidence": "image",
+   "targets": [
+    "ureter"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "315",
+     "page": 340
+    },
+    {
+     "type": "atlas",
+     "plate": "316",
+     "page": 341
+    }
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Division postérieure : artères iliolombaire, sacrales latérales et glutéale supérieure.",
+   "evidence": "image",
+   "targets": [
+    "iliolumbar-artery",
+    "lateral-sacral-arteries",
+    "superior-gluteal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    }
+   ]
+  },
+  {
+   "text": "Division antérieure : artères ombilicale, obturatrice, viscérales, pudendale interne et glutéale inférieure.",
+   "evidence": "image",
+   "targets": [
+    "umbilical-artery",
+    "obturator-artery",
+    "middle-rectal-artery",
+    "internal-pudendal-artery",
+    "inferior-gluteal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    },
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  },
+  {
+   "text": "Chez la femme, elle donne aussi les artères utérine et vaginale.",
+   "sex": "female",
+   "evidence": "image",
+   "targets": [
+    "uterine-artery",
+    "vaginal-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "382",
+     "page": 411
+    },
+    {
+     "type": "atlas",
+     "plate": "380",
+     "page": 409
+    }
+   ]
+  },
+  {
+   "text": "Chez l'homme, elle donne aussi l'artère vésicale inférieure.",
+   "sex": "male",
+   "evidence": "image",
+   "targets": [
+    "inferior-vesical-artery"
+   ],
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "383",
+     "page": 412
+    }
+   ]
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Une ligature non sélective des branches peut dévasculariser la vessie.",
+   "evidence": "text",
+   "targets": [
+    "urinary-bladder"
+   ],
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "28229186",
+     "doi": "10.1007/s00276-017-1828-9",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "dimensions": [],
+ "relations": {
+  "anterior": [
+   {
+    "target": "ureter",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "316",
+      "page": 341
+     }
+    ]
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Artère utérine comme première branche antérieure",
+   "frequency": "80,9 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "32294549",
+     "doi": "10.1016/j.jmig.2019.07.031",
+     "read": "abstract"
+    }
+   ]
+  },
+  {
+   "name": "Artère obturatrice née de l'axe iliaque interne",
+   "frequency": "77,7 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37568334",
+     "doi": "10.3390/jcm12154932",
+     "read": "abstract"
+    }
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "R": [
+     "right internal iliac artery"
+    ],
+    "L": [
+     "left internal iliac artery"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "lymphatic",
+  "nerve",
+  "venous"
+ ],
+ "plates": [
+  {
+   "plate": "257",
+   "page": 281
+  },
+  {
+   "plate": "315",
+   "page": 340
+  },
+  {
+   "plate": "316",
+   "page": 341
+  },
+  {
+   "plate": "380",
+   "page": 409
+  },
+  {
+   "plate": "382",
+   "page": 411
+  },
+  {
+   "plate": "383",
+   "page": 412
+  }
+ ],
+ "notes": [
+  "hubmap_f : pas de maillage féminin pour cette structure."
+ ]
+}

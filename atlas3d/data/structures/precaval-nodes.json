@@ -1,0 +1,112 @@
+{
+ "id": "precaval-nodes",
+ "ta2": 5277,
+ "synonyms": [
+  "Nœuds précaves"
+ ],
+ "description": [
+  {
+   "text": "Nœuds situés à la face antérieure de la veine cave inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "inferior-vena-cava",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "318",
+      "page": 343
+     }
+    ],
+    "evidence": "label"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "meshes": [
+  {
+   "model": "male",
+   "source": "zanatomy",
+   "objects": {
+    "M": [
+     "Precaval nodes"
+    ]
+   },
+   "note": "Boîte vérifiée : au contact de la face antérieure de la veine cave."
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [
+  {
+   "text": "Reçoivent des lymphatiques du rein.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "318",
+     "page": 343
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "kidney"
+   ]
+  }
+ ],
+ "nerve": [],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Compris dans le curage le plus souvent réalisé pour un cancer du rein droit.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "30619877",
+     "read": "abstract",
+     "doi": "10.3389/fsurg.2018.00076"
+    }
+   ],
+   "evidence": "text",
+   "side": "R"
+  }
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "nerve",
+  "variants"
+ ],
+ "plates": [
+  {
+   "plate": "318",
+   "page": 343
+  }
+ ],
+ "notes": [
+  "Aucun maillage féminin disponible."
+ ]
+}

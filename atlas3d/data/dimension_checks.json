@@ -1,0 +1,330 @@
+[
+ {
+  "id": "kidney",
+  "measure": "length",
+  "label": "longueur (moyenne ± 2 écarts-types)",
+  "min": 83.8,
+  "max": 119.4,
+  "unit": "mm",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "23272438",
+    "read": "abstract"
+   }
+  ],
+  "side": "R"
+ },
+ {
+  "id": "kidney",
+  "measure": "length",
+  "label": "longueur (moyenne ± 2 écarts-types)",
+  "min": 84.3,
+  "max": 121.1,
+  "unit": "mm",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "23272438",
+    "read": "abstract"
+   }
+  ],
+  "side": "L"
+ },
+ {
+  "id": "kidney",
+  "measure": "volume",
+  "label": "volume (moyenne ± 2 écarts-types)",
+  "min": 66.8,
+  "max": 174.2,
+  "unit": "cm3",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "33510517",
+    "doi": "10.33314/jnhrc.v18i4.3024",
+    "read": "abstract"
+   }
+  ],
+  "side": "R",
+  "sex": "male"
+ },
+ {
+  "id": "kidney",
+  "measure": "volume",
+  "label": "volume (moyenne ± 2 écarts-types)",
+  "min": 66.5,
+  "max": 175.5,
+  "unit": "cm3",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "33510517",
+    "doi": "10.33314/jnhrc.v18i4.3024",
+    "read": "abstract"
+   }
+  ],
+  "side": "L",
+  "sex": "male"
+ },
+ {
+  "id": "kidney",
+  "measure": "volume",
+  "label": "volume (moyenne ± 2 écarts-types)",
+  "min": 66.5,
+  "max": 153.7,
+  "unit": "cm3",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "33510517",
+    "doi": "10.33314/jnhrc.v18i4.3024",
+    "read": "abstract"
+   }
+  ],
+  "side": "R",
+  "sex": "female"
+ },
+ {
+  "id": "kidney",
+  "measure": "volume",
+  "label": "volume (moyenne ± 2 écarts-types)",
+  "min": 66.5,
+  "max": 155.8,
+  "unit": "cm3",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "33510517",
+    "doi": "10.33314/jnhrc.v18i4.3024",
+    "read": "abstract"
+   }
+  ],
+  "side": "L",
+  "sex": "female"
+ },
+ {
+  "id": "spleen",
+  "measure": "length",
+  "label": "longueur (moyenne ± 2 écarts-types)",
+  "min": 81.2,
+  "max": 132.4,
+  "unit": "mm",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "36742195",
+    "doi": "10.3892/mi.2023.67",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "id": "spleen",
+  "measure": "volume",
+  "label": "volume (moyenne ± 2 écarts-types)",
+  "min": 69.6,
+  "max": 279.2,
+  "unit": "cm3",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "36742195",
+    "doi": "10.3892/mi.2023.67",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "id": "pancreas",
+  "measure": "volume",
+  "label": "volume (moyenne ± 2 écarts-types)",
+  "min": 31.0,
+  "max": 127.4,
+  "unit": "cm3",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "22434256",
+    "doi": "10.1007/s00276-012-0962-7",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "id": "appendix",
+  "measure": "length",
+  "label": "longueur (moyenne ± 2 écarts-types)",
+  "min": 29.3,
+  "max": 123.7,
+  "unit": "mm",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "25938112",
+    "doi": "10.1155/2014/871048",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "id": "ureter",
+  "measure": "length",
+  "label": "longueur (moyenne ± 2 écarts-types)",
+  "min": 206,
+  "max": 294,
+  "unit": "mm",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "32377605",
+    "doi": "10.4111/icu.2020.61.3.291",
+    "read": "abstract"
+   }
+  ],
+  "side": "R",
+  "note": "Longueur mesurée en ligne droite sur le maillage : sous-estime un trajet courbe."
+ },
+ {
+  "id": "ureter",
+  "measure": "length",
+  "label": "longueur (moyenne ± 2 écarts-types)",
+  "min": 208,
+  "max": 296,
+  "unit": "mm",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "32377605",
+    "doi": "10.4111/icu.2020.61.3.291",
+    "read": "abstract"
+   }
+  ],
+  "side": "L",
+  "note": "Longueur mesurée en ligne droite sur le maillage : sous-estime un trajet courbe."
+ },
+ {
+  "id": "liver",
+  "measure": "volume",
+  "label": "volume (moyenne ± 2 écarts-types)",
+  "min": 684.4,
+  "max": 1671.6,
+  "unit": "cm3",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "27316699",
+    "doi": "10.1007/s12664-016-0662-z",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "id": "rib-12",
+  "measure": "length",
+  "label": "longueur (étendue observée)",
+  "min": 30,
+  "max": 182,
+  "unit": "mm",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "8091946",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "id": "testis",
+  "measure": "volume",
+  "label": "volume (limite inférieure publiée)",
+  "side": "R",
+  "min": 12,
+  "max": null,
+  "unit": "cm3",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "33244893",
+    "doi": "10.1111/andr.12951",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "id": "testis",
+  "measure": "volume",
+  "label": "volume (limite inférieure publiée)",
+  "side": "L",
+  "min": 11,
+  "max": null,
+  "unit": "cm3",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "33244893",
+    "doi": "10.1111/andr.12951",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "id": "prostate",
+  "measure": "volume",
+  "label": "volume (entre valeurs centrales publiées)",
+  "min": 27,
+  "max": 42,
+  "unit": "cm3",
+  "soft": true,
+  "note": "Seules des moyennes ou médianes sont publiées dans les résumés lus : hors plage = non concluant, pas échec.",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "40256658",
+    "doi": "10.1016/j.euros.2025.03.014",
+    "read": "abstract"
+   },
+   {
+    "type": "article",
+    "pmid": "23409401",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "id": "ovary",
+  "measure": "volume",
+  "label": "volume (entre moyennes par âge)",
+  "min": 1.8,
+  "max": 6.6,
+  "unit": "cm3",
+  "soft": true,
+  "note": "Seules des moyennes ou médianes sont publiées dans les résumés lus : hors plage = non concluant, pas échec.",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "10831351",
+    "doi": "10.1006/gyno.2000.5783",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "id": "uterus",
+  "measure": "length",
+  "label": "longueur (entre moyennes à 80 et 40 ans)",
+  "min": 42,
+  "max": 72,
+  "unit": "mm",
+  "soft": true,
+  "note": "Seules des moyennes ou médianes sont publiées dans les résumés lus : hors plage = non concluant, pas échec.",
+  "refs": [
+   {
+    "type": "article",
+    "pmid": "23754297",
+    "doi": "10.1002/uog.12538",
+    "read": "abstract"
+   }
+  ]
+ }
+]

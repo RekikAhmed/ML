@@ -1,0 +1,284 @@
+{
+ "id": "intermesenteric-plexus",
+ "ta2": 6708,
+ "synonyms": [
+  "Plexus aortique abdominal",
+  "Plexus para-aortique"
+ ],
+ "description": [
+  {
+   "text": "Réseau sympathique étalé devant l'aorte, entre les artères mésentériques supérieure et inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "260",
+     "page": 284
+    },
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    },
+    {
+     "type": "atlas",
+     "plate": "330",
+     "page": 355
+    }
+   ],
+   "evidence": "label"
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [
+   {
+    "target": "abdominal-aorta",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "260",
+      "page": 284
+     },
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     },
+     {
+      "type": "atlas",
+      "plate": "330",
+      "page": 355
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [
+   {
+    "target": "superior-mesenteric-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "coeliac-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "inferior": [
+   {
+    "target": "inferior-mesenteric-artery",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "superior-hypogastric-plexus",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "297",
+      "page": 321
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "medial": [],
+  "lateral": []
+ },
+ "meshes": [],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "Continue les plexus cœliaque et mésentérique supérieur ; reçoit des nerfs splanchniques lombaires.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "coeliac-plexus",
+    "lumbar-sympathetic-trunk"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Deux cordons épais, droit et gauche, réunis par un fin plexus préaortique.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41083886",
+     "read": "abstract",
+     "doi": "10.1007/s00276-025-03748-z"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "abdominal-aorta"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "Plexus hypogastrique supérieur, sous la bifurcation aortique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "297",
+     "page": 321
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "superior-hypogastric-plexus"
+   ]
+  },
+  {
+   "text": "Rameaux pour les reins et le haut des uretères.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "319",
+     "page": 344
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "kidney",
+    "ureter"
+   ]
+  },
+  {
+   "text": "Rameaux pour les gonades, le long des artères gonadiques.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41083886",
+     "read": "abstract",
+     "doi": "10.1007/s00276-025-03748-z"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "testicular-artery",
+    "ovarian-artery"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Ganglion préhypogastrique sur le cordon droit",
+   "frequency": "25 sur 28",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "26750570",
+     "read": "abstract",
+     "doi": "10.1111/joa.12436"
+    }
+   ],
+   "population": "femmes"
+  },
+  {
+   "name": "Pas de ganglion dense à l'origine d'une artère gonadique typique",
+   "frequency": "30,3 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "41083886",
+     "read": "abstract",
+     "doi": "10.1007/s00276-025-03748-z"
+    }
+   ],
+   "population": "33 artères"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "La préservation des fibres postganglionnaires a conservé l'éjaculation chez 75 patients sur 75 après curage pour cancer du testicule.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "2165181",
+     "read": "abstract",
+     "doi": "10.1016/s0022-5347(17)39434-x"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male"
+  },
+  {
+   "text": "Une lésion provoque une éjaculation rétrograde ou une absence d'émission.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "29159805",
+     "read": "abstract",
+     "doi": "10.1111/joa.12721"
+    }
+   ],
+   "evidence": "text",
+   "sex": "male"
+  }
+ ],
+ "notApplicable": [
+  "nerve"
+ ],
+ "undocumented": [
+  "dimensions",
+  "arterial",
+  "venous",
+  "lymphatic"
+ ],
+ "plates": [
+  {
+   "plate": "260",
+   "page": 284
+  },
+  {
+   "plate": "297",
+   "page": 321
+  },
+  {
+   "plate": "302",
+   "page": 326
+  },
+  {
+   "plate": "319",
+   "page": 344
+  },
+  {
+   "plate": "330",
+   "page": 355
+  }
+ ],
+ "notes": [
+  "Aucun maillage utilisable (ni masculin, ni féminin) : structure à représenter de façon schématique, à partir de l'origine, du trajet et de la terminaison décrits."
+ ]
+}

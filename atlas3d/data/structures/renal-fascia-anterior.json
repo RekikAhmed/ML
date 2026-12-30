@@ -1,0 +1,290 @@
+{
+ "id": "renal-fascia-anterior",
+ "ta2": 3820,
+ "synonyms": [
+  "fascia de Gerota",
+  "feuillet prérénal"
+ ],
+ "description": [
+  {
+   "text": "Feuillet conjonctif placé devant la graisse périrénale, entre elle et le péritoine pariétal postérieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "perirenal-fat",
+    "parietal-peritoneum"
+   ]
+  },
+  {
+   "text": "Avec le feuillet postérieur, il enferme le rein, la surrénale et la graisse périrénale.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    },
+    {
+     "type": "article",
+     "pmid": "42462154",
+     "doi": "10.1590/S1677-5538.IBJU.2026.9913",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "kidney",
+    "adrenal-gland",
+    "perirenal-fat"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [
+  {
+   "text": "En dehors, au niveau du hile et du pôle inférieur, l'attache latérale suit trois types selon le scanner ; le feuillet fusionne avec le feuillet postérieur, ce qui donne le fascia latéroconal.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "23016411",
+     "read": "abstract"
+    },
+    {
+     "type": "article",
+     "pmid": "42462154",
+     "doi": "10.1590/S1677-5538.IBJU.2026.9913",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "renal-fascia-posterior"
+   ]
+  }
+ ],
+ "path": [
+  {
+   "text": "Il passe en avant du rein, puis devant les gros vaisseaux ; il recouvre la veine cave inférieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "317",
+     "page": 342
+    },
+    {
+     "type": "article",
+     "pmid": "24752361",
+     "doi": "10.1007/s00268-014-2572-5",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "kidney",
+    "inferior-vena-cava"
+   ]
+  },
+  {
+   "text": "Sous l'origine de l'artère mésentérique inférieure, les feuillets descendent vers le pelvis en une gaine qui porte uretères, vaisseaux génitaux et nerfs hypogastriques.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25060217",
+     "doi": "10.1007/s00384-014-1973-0",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "ureter",
+    "hypogastric-nerve"
+   ]
+  }
+ ],
+ "termination": [
+  {
+   "text": "En haut à gauche, il fusionne avec le péritoine, celui de la rate et le fascia sous-diaphragmatique, à une hauteur variable.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "22650030",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "side": "L",
+   "targets": [
+    "parietal-peritoneum",
+    "spleen",
+    "diaphragm"
+   ]
+  },
+  {
+   "text": "En bas, il rejoint le feuillet postérieur près de la fosse iliaque dans 72 % des cas à gauche et 76 % à droite ; sinon l'espace périrénal reste ouvert vers le pelvis.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25039137",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "renal-fascia-posterior"
+   ]
+  }
+ ],
+ "arterial": [],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Absence de fusion inférieure avec le feuillet postérieur",
+   "frequency": "28 % à gauche, 24 % à droite",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "25039137",
+     "read": "abstract"
+    }
+   ],
+   "population": "82 patients avec pancréatite aiguë, scanner"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Dans la spléno-pancréatectomie radicale, ce feuillet sert de plan postérieur de résection ; son repérage est difficile.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24752361",
+     "doi": "10.1007/s00268-014-2572-5",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text",
+   "side": "L",
+   "targets": [
+    "pancreas"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "parietal-peritoneum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "descending-colon",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image",
+    "side": "L"
+   },
+   {
+    "target": "duodenum",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "liver",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image",
+    "side": "R"
+   },
+   {
+    "target": "toldt-fascia",
+    "refs": [
+     {
+      "type": "article",
+      "pmid": "30522847",
+      "doi": "10.1016/j.asjsur.2018.11.006",
+      "read": "abstract"
+     }
+    ],
+    "evidence": "text"
+   }
+  ],
+  "posterior": [
+   {
+    "target": "perirenal-fat",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   },
+   {
+    "target": "kidney",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "317",
+      "page": 342
+     }
+    ],
+    "evidence": "image"
+   }
+  ],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "317",
+   "page": 342
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "dimensions"
+ ],
+ "notApplicable": [
+  "arterial",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "Nom : l'atlas emploie « Gérota » pour les deux feuillets. La relecture des textes d'origine (PMID 2682777) réserve Gerota au feuillet antérieur et Zuckerkandl au postérieur.",
+  "Pôle supérieur : une revue (PMID 42462154) décrit une fusion des deux feuillets en haut ; une étude au scanner de 121 adultes (PMID 22650030) ne la retrouve pas. Non tranché.",
+  "Aucun maillage retenu pour le modèle masculin ni pour le modèle féminin."
+ ]
+}

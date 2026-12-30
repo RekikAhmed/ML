@@ -1,0 +1,348 @@
+{
+ "id": "ileum",
+ "ta2": 2959,
+ "synonyms": [
+  "Iléon"
+ ],
+ "description": [
+  {
+   "text": "Dernière partie de l'intestin grêle, suspendue au mésentère.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "273",
+     "page": 297
+    }
+   ],
+   "targets": [
+    "mesentery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "dimensions": [
+  {
+   "label": "Longueur jéjunum + iléum",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24861190",
+     "doi": "10.1111/den.12309",
+     "read": "abstract"
+    }
+   ],
+   "value": 9985.2,
+   "population": "91 opérés par laparotomie, États-Unis"
+  },
+  {
+   "label": "Longueur jéjunum + iléum, extrêmes",
+   "unit": "mm",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "24861190",
+     "doi": "10.1111/den.12309",
+     "read": "abstract"
+    }
+   ],
+   "min": 6300,
+   "max": 15100,
+   "population": "91 opérés par laparotomie, États-Unis"
+  }
+ ],
+ "relations": {
+  "anterior": [
+   {
+    "target": "greater-omentum",
+    "evidence": "label",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     }
+    ]
+   }
+  ],
+  "posterior": [],
+  "superior": [],
+  "inferior": [
+   {
+    "target": "urinary-bladder",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "261",
+      "page": 285
+     }
+    ],
+    "note": "anses grêles au-dessus de la vessie"
+   }
+  ],
+  "medial": [],
+  "lateral": [
+   {
+    "target": "caecum",
+    "evidence": "image",
+    "refs": [
+     {
+      "type": "atlas",
+      "plate": "273",
+      "page": 297
+     }
+    ],
+    "note": "l'iléum terminal aborde le caecum par son côté médial"
+   }
+  ]
+ },
+ "origin": [
+  {
+   "text": "Fait suite au jéjunum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "287",
+     "page": 311
+    }
+   ],
+   "targets": [
+    "jejunum"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "path": [
+  {
+   "text": "La racine du mésentère se termine en bas à droite, au niveau de l'iléum terminal.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "263",
+     "page": 287
+    },
+    {
+     "type": "atlas",
+     "plate": "266",
+     "page": 290
+    }
+   ],
+   "targets": [
+    "mesentery"
+   ],
+   "evidence": "image"
+  }
+ ],
+ "termination": [
+  {
+   "text": "Orifice iléal, sur la face médiale du caecum.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "273",
+     "page": 297
+    },
+    {
+     "type": "atlas",
+     "plate": "274",
+     "page": 298
+    }
+   ],
+   "targets": [
+    "caecum"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "arterial": [
+  {
+   "text": "Artères iléales, branches de la mésentérique supérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "287",
+     "page": 311
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-artery"
+   ],
+   "evidence": "label"
+  },
+  {
+   "text": "Iléum terminal : branche iléale de l'artère iléo-colique.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "273",
+     "page": 297
+    }
+   ],
+   "targets": [
+    "ileocolic-artery"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "venous": [
+  {
+   "text": "Veines iléales vers la veine mésentérique supérieure.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "291",
+     "page": 315
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-vein"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "lymphatic": [
+  {
+   "text": "Nœuds juxta-intestinaux, puis mésentériques supérieurs, tronc intestinal et citerne du chyle.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "295",
+     "page": 319
+    }
+   ],
+   "targets": [
+    "superior-mesenteric-nodes",
+    "cisterna-chyli"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "nerve": [
+  {
+   "text": "Plexus cœliaque et mésentérique supérieur, avec des fibres vagales.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "301",
+     "page": 325
+    }
+   ],
+   "targets": [
+    "coeliac-plexus"
+   ],
+   "evidence": "label"
+  }
+ ],
+ "variants": [],
+ "surgicalRisks": [
+  {
+   "text": "Séries urologiques laparoscopiques : plaie digestive dans 0,65 % de 14 447 procédures ; 46,7 % méconnues pendant l'opération.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "20639022",
+     "doi": "10.1016/j.juro.2010.03.133",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Revue des plaies digestives laparoscopiques : 58 % touchent l'intestin grêle ; 50 % sont dues à l'électrocoagulation.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "10022706",
+     "doi": "10.1016/s0022-5347(01)61797-x",
+     "read": "abstract"
+    }
+   ],
+   "evidence": "text"
+  },
+  {
+   "text": "Cathéter sus-pubien : plaie digestive 11 cas sur 1 490 (0,7 %) en méta-analyse ; les auteurs proposent d'annoncer moins de 0,25 % chez le patient à faible risque. Le segment digestif n'est pas précisé.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "31532853",
+     "doi": "10.1002/nau.24114",
+     "read": "abstract"
+    }
+   ],
+   "targets": [
+    "urinary-bladder"
+   ],
+   "evidence": "text"
+  }
+ ],
+ "plates": [
+  {
+   "plate": "261",
+   "page": 285
+  },
+  {
+   "plate": "263",
+   "page": 287
+  },
+  {
+   "plate": "266",
+   "page": 290
+  },
+  {
+   "plate": "273",
+   "page": 297
+  },
+  {
+   "plate": "274",
+   "page": 298
+  },
+  {
+   "plate": "287",
+   "page": 311
+  },
+  {
+   "plate": "291",
+   "page": 315
+  },
+  {
+   "plate": "295",
+   "page": 319
+  },
+  {
+   "plate": "301",
+   "page": 325
+  }
+ ],
+ "meshes": [
+  {
+   "model": "male",
+   "source": "bp3d",
+   "objects": {
+    "M": [
+     "ileum"
+    ]
+   },
+   "note": "Contient FJ2599, que la source nomme aussi « cecum » ; sa position et sa forme sont celles d'une anse iléale terminale."
+  },
+  {
+   "model": "female",
+   "source": "hubmap_f",
+   "objects": {
+    "M": [
+     "VH_F_Small_Intestine/VH_F_ileum",
+     "VH_F_Small_Intestine/VH_F_ileum_terminal"
+    ]
+   }
+  }
+ ],
+ "undocumented": [
+  "variants"
+ ],
+ "notApplicable": []
+}

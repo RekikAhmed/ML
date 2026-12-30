@@ -1,0 +1,161 @@
+{
+ "id": "renal-segments",
+ "ta2": null,
+ "synonyms": [
+  "segments rénaux",
+  "segmentation artérielle du rein"
+ ],
+ "description": [
+  {
+   "text": "Le rein compte cinq segments artériels : supérieur, antérosupérieur, antéro-inférieur, inférieur et postérieur.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "kidney"
+   ]
+  },
+  {
+   "text": "Les artères segmentaires ne s'anastomosent pas entre elles, alors que les veines communiquent.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "renal-segmental-arteries"
+   ]
+  }
+ ],
+ "dimensions": [],
+ "origin": [],
+ "path": [],
+ "termination": [],
+ "arterial": [
+  {
+   "text": "Les quatre segments supérieur, antérosupérieur, antéro-inférieur et inférieur dépendent des branches antérieures.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    }
+   ],
+   "evidence": "image",
+   "targets": [
+    "renal-artery-anterior-division",
+    "renal-segmental-arteries"
+   ]
+  },
+  {
+   "text": "L'artère du segment postérieur prolonge la division postérieure, qui passe derrière le pelvis.",
+   "refs": [
+    {
+     "type": "atlas",
+     "plate": "312",
+     "page": 337
+    },
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "evidence": "label",
+   "targets": [
+    "renal-artery-posterior-division",
+    "renal-pelvis"
+   ]
+  }
+ ],
+ "venous": [],
+ "lymphatic": [],
+ "nerve": [],
+ "variants": [
+  {
+   "name": "Artère du segment supérieur née de la division antérieure",
+   "frequency": "54,6 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "population": "205 reins de cadavres, Inde"
+  },
+  {
+   "name": "Artère du segment postérieur née en continuité de la division postérieure",
+   "frequency": "85,8 %",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "population": "205 reins de cadavres, Inde"
+  }
+ ],
+ "surgicalRisks": [
+  {
+   "text": "Sans anastomose entre segments, la ligature d'une artère segmentaire prive son segment de sang.",
+   "refs": [
+    {
+     "type": "article",
+     "pmid": "37602117",
+     "doi": "10.7759/cureus.42165",
+     "read": "fulltext"
+    }
+   ],
+   "evidence": "text",
+   "targets": [
+    "renal-segmental-arteries"
+   ]
+  }
+ ],
+ "relations": {
+  "anterior": [],
+  "posterior": [],
+  "superior": [],
+  "inferior": [],
+  "medial": [],
+  "lateral": []
+ },
+ "plates": [
+  {
+   "plate": "312",
+   "page": 337
+  }
+ ],
+ "meshes": [],
+ "undocumented": [
+  "ta2",
+  "relations"
+ ],
+ "notApplicable": [
+  "origin",
+  "path",
+  "termination",
+  "dimensions",
+  "venous",
+  "lymphatic",
+  "nerve"
+ ],
+ "notes": [
+  "TA2 ne donne que les segments un à un (3371 à 3375) : pas d'identifiant pour l'ensemble.",
+  "Aucun maillage retenu pour le modèle masculin ni pour le modèle féminin."
+ ]
+}
